@@ -3,13 +3,13 @@
   <head>
     <?php
           $server_hostname = $_SERVER['HTTP_HOST'];
+          $scheme = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http';
           
           if ($server_hostname == 'localhost') {
               $url_path = 'http://localhost/rafiki/'; // Local server
-            } else {
-                $url_path = 'http://thedemolabs.com/demo/rafiki/'; 
-                // $url_path = 'https://nexiadigital.com/';
-            }
+          } else {
+              $url_path = $scheme . '://' . $server_hostname . '/rafiki/web/';
+          }
         ?>
 
     <meta charset="utf-8">
