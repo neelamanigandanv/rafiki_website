@@ -131,12 +131,12 @@
                         <button type="button" aria-label="Show services 4 to 6"></button>
                     </div>
                 </div>
-            <div class="col-12 rfb_ServiceTargetImage">
-                    <img src="<?=$url_path?>assets/images/service-every-journey-transaction.jpg" alt="For Every Journey, Every Transaction">
-            </div>
 			</div>
 		</div>
 	</div>
+</section>
+<section class="rfb_ServiceTargetImage" aria-label="For Every Journey, Every Transaction">
+    <img src="<?=$url_path?>assets/images/service-every-journey-transaction-banner.jpeg" alt="For Every Journey, Every Transaction" loading="lazy">
 </section>
 
 <section class="rfb_HomeServices rfb_ServiceCustomerRange" aria-labelledby="rfbServiceCustomerRangeTitle">
@@ -149,37 +149,37 @@
         <div class="rfb_ServiceCustomerRange__viewport">
             <div class="rfb_ServiceCustomerRange__track" role="list" aria-label="Customer types">
                 <article class="rfb_ServiceCustomerRange__card" role="listitem">
-                    <img src="<?=$url_path?>assets/images/service-bank-agency-detail.png" alt="Business professionals meeting across a table" loading="lazy">
+                    <img src="<?=$url_path?>assets/images/customer-corporate-team.png" alt="Corporate colleagues collaborating over a laptop in an office" loading="lazy">
                     <div class="rfb_ServiceCustomerRange__content">
                         <h3>Corporates</h3>
                     </div>
                 </article>
-                <article class="rfb_ServiceCustomerRange__card" role="listitem">
-                    <img src="<?=$url_path?>assets/images/a-diverse-global-team.png" alt="Colleagues collaborating around a laptop" loading="lazy">
+                <article class="rfb_ServiceCustomerRange__card rfb_ServiceCustomerRange__card--manufacturing" role="listitem">
+                    <img src="<?=$url_path?>assets/images/customer-sme-manufacturing.jpeg" alt="Factory workers in safety equipment on a production floor" loading="lazy">
                     <div class="rfb_ServiceCustomerRange__content">
                         <h3>SME/MSME &ndash; Manufacturing</h3>
                     </div>
                 </article>
                 <article class="rfb_ServiceCustomerRange__card" role="listitem">
-                    <img src="<?=$url_path?>assets/images/branch-network.jpg" alt="Dar es Salaam commercial waterfront and city buildings" loading="lazy">
+                    <img src="<?=$url_path?>assets/images/customer-mining-operations.png" alt="Excavator loading a haul truck at an open-pit mine" loading="lazy">
                     <div class="rfb_ServiceCustomerRange__content">
                         <h3>Mining</h3>
                     </div>
                 </article>
                 <article class="rfb_ServiceCustomerRange__card" role="listitem">
-                    <img src="<?=$url_path?>assets/images/global-network.webp" alt="Business leader holding a globe" loading="lazy">
+                    <img src="<?=$url_path?>assets/images/customer-import-export-trade.png" alt="Trade professionals reviewing cargo shipments at a port" loading="lazy">
                     <div class="rfb_ServiceCustomerRange__content">
                         <h3>Importers, exporters and eligible traders / commercial customers</h3>
                     </div>
                 </article>
                 <article class="rfb_ServiceCustomerRange__card" role="listitem">
-                    <img src="<?=$url_path?>assets/images/service-buy-detail.png" alt="Hands exchanging foreign currency banknotes" loading="lazy">
+                    <img src="<?=$url_path?>assets/images/customer-retail-foreign-exchange.jpeg" alt="Customers exchanging foreign currency across a counter" loading="lazy">
                     <div class="rfb_ServiceCustomerRange__content">
                         <h3>Retail customers exchanging foreign currency</h3>
                     </div>
                 </article>
                 <article class="rfb_ServiceCustomerRange__card" role="listitem">
-                    <img src="<?=$url_path?>assets/images/blog-2.png" alt="Traveller arriving in a city with luggage" loading="lazy">
+                    <img src="<?=$url_path?>assets/images/customer-transport-logistics-hospitality-tourism.webp" alt="Group travelers riding in a Sprinter van for hotel transportation" loading="lazy">
                     <div class="rfb_ServiceCustomerRange__content">
                         <h3>Transport, logistics, hospitality and tourism sector</h3>
                     </div>
@@ -371,7 +371,7 @@ document.addEventListener("DOMContentLoaded", () => {
     galleryTrack.classList.remove("is-aligning");
   };
 
-  const alignFeaturedCard = (card) => {
+  const alignFeaturedCard = (card, startLeft) => {
     const alignCard = () => {
       const trackBounds = galleryTrack.getBoundingClientRect();
       const cardLeft = card.getBoundingClientRect().left - trackBounds.left + galleryTrack.scrollLeft;
@@ -380,17 +380,25 @@ document.addEventListener("DOMContentLoaded", () => {
 
     isAligningFeaturedCard = true;
     galleryTrack.classList.add("is-aligning");
-    alignCard();
     if (prefersReducedMotion.matches) {
+      alignCard();
       galleryTrack.classList.remove("is-aligning");
       isAligningFeaturedCard = false;
       return;
     }
 
+    const trackBounds = galleryTrack.getBoundingClientRect();
+    const cardLeft = card.getBoundingClientRect().left - trackBounds.left + galleryTrack.scrollLeft;
+    galleryTrack.scrollLeft = cardLeft - startLeft;
     const startedAt = performance.now();
     const keepCardAligned = (timestamp) => {
-      alignCard();
-      if (timestamp - startedAt < 400) {
+      const progress = Math.min((timestamp - startedAt) / 400, 1);
+      const easedProgress = 1 - Math.pow(1 - progress, 3);
+      const targetLeft = startLeft * (1 - easedProgress);
+      const trackBounds = galleryTrack.getBoundingClientRect();
+      const cardLeft = card.getBoundingClientRect().left - trackBounds.left + galleryTrack.scrollLeft;
+      galleryTrack.scrollLeft = cardLeft - targetLeft;
+      if (progress < 1) {
         galleryAlignFrame = window.requestAnimationFrame(keepCardAligned);
         return;
       }
@@ -409,10 +417,12 @@ document.addEventListener("DOMContentLoaded", () => {
     const index = getNearestCardIndex();
     setActiveIndicator(index >= indicatorCardIndexes[2] ? 2 : Math.floor(index / 2));
     if (!galleryCards[index].classList.contains("rfb_ServiceGallery__item--featured")) {
+      const trackBounds = galleryTrack.getBoundingClientRect();
+      const startLeft = galleryCards[index].getBoundingClientRect().left - trackBounds.left;
       galleryCards.forEach((card, cardIndex) => {
         card.classList.toggle("rfb_ServiceGallery__item--featured", cardIndex === index);
       });
-      alignFeaturedCard(galleryCards[index]);
+      alignFeaturedCard(galleryCards[index], startLeft);
     }
   };
 
@@ -422,11 +432,13 @@ document.addEventListener("DOMContentLoaded", () => {
       window.clearTimeout(galleryScrollTimer);
       const cardIndex = indicatorCardIndexes[index];
       const selectedCard = galleryCards[cardIndex];
+      const trackBounds = galleryTrack.getBoundingClientRect();
+      const startLeft = selectedCard.getBoundingClientRect().left - trackBounds.left;
       galleryCards.forEach((card, itemIndex) => {
         card.classList.toggle("rfb_ServiceGallery__item--featured", itemIndex === cardIndex);
       });
       setActiveIndicator(index);
-      alignFeaturedCard(selectedCard);
+      alignFeaturedCard(selectedCard, startLeft);
     });
   });
 

@@ -618,7 +618,7 @@ p.f-18{
 	}
 }
 .rfb_ServiceNews{
-	background-color: transparent;
+	background-color: #FFFBF5;
 }
 .rfb_ServiceNews .rfb_Customtitle,
 .rfb_ServiceNews .rfb_NewsCard,
@@ -847,8 +847,10 @@ p.f-18{
 	}
 }
 .rfb_ServiceCustomerRange{
-	padding: 48px 0;
+	padding-top: 48px;
+	padding-bottom: 48px;
 	overflow: hidden;
+	background-color: #FFFBF5;
 }
 .rfb_ServiceCustomerRange__viewport{
 	overflow: hidden;
@@ -862,36 +864,51 @@ p.f-18{
 	transition: transform .4s ease;
 }
 .rfb_ServiceCustomerRange__card{
+	position: relative;
 	flex: 0 0 calc((100% - 72px) / 4);
+	height: 320px;
 	overflow: hidden;
-	border-radius: 14px;
-	background: #fff;
-	box-shadow: 0 8px 24px rgba(21, 18, 32, .12);
+	border-radius: 0;
+	background: #28231f;
+}
+.rfb_ServiceCustomerRange__card::after{
+	position: absolute;
+	z-index: 1;
+	inset: 0;
+	background: linear-gradient(180deg, rgba(0, 0, 0, .04) 28%, rgba(0, 0, 0, .78) 100%);
+	content: "";
 }
 .rfb_ServiceCustomerRange__card > img{
+	position: absolute;
+	inset: 0;
 	display: block;
 	width: 100%;
-	height: 184px;
+	height: 100%;
 	margin: 0;
 	object-fit: cover;
 	transition: transform .35s ease;
 }
 .rfb_ServiceCustomerRange__card:hover > img{
-	transform: scale(1.04);
+	transform: scale(1.05);
+}
+.rfb_ServiceCustomerRange__card--manufacturing > img{
+	object-position: center 28%;
 }
 .rfb_ServiceCustomerRange__content{
-	display: flex;
-	min-height: 112px;
-	align-items: flex-start;
-	padding: 20px;
-	background: #fff;
+	position: absolute;
+	z-index: 2;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	padding: 56px 20px 20px;
 }
 .rfb_ServiceCustomerRange__content h3{
 	margin: 0;
-	color: #151220;
+	color: #fff;
 	font-size: 19px;
 	font-weight: 600;
 	line-height: 1.35;
+	text-shadow: 0 1px 3px rgba(0, 0, 0, .35);
 }
 .rfb_ServiceCustomerRange__indicators{
 	display: flex;
@@ -950,24 +967,21 @@ p.f-18{
 }
 @media (max-width: 575.98px){
 	.rfb_ServiceCustomerRange{
-		padding: 36px 0;
+		padding-top: 36px;
+		padding-bottom: 36px;
 	}
 	.rfb_ServiceCustomerRange__track{
 		gap: 16px;
 	}
 	.rfb_ServiceCustomerRange__card{
 		flex-basis: 100%;
-	}
-	.rfb_ServiceCustomerRange__card > img{
-		height: 200px;
-	}
-	.rfb_ServiceCustomerRange__content{
-		min-height: 96px;
+		height: 300px;
 	}
 }
 @media (prefers-reduced-motion: reduce){
 	.rfb_ServiceCustomerRange__track,
 	.rfb_ServiceCustomerRange__card > img,
+	.rfb_ServiceCustomerRange__card::after,
 	.rfb_ServiceCustomerRange__indicators button::before{
 		transition: none;
 	}
@@ -3718,16 +3732,19 @@ form h3, .modal-dialog-side h3 {
 	outline-offset: 3px;
 }
 .rfb_ServiceTargetImage{
-	display: flex;
-	justify-content: center;
-	margin-top: 32px;
+	display: block;
+	width: 100%;
+	margin-top: 0;
+	padding: 0 0 32px;
+}
+#service-overview{
+	padding-top: 40px;
+	padding-bottom: 64px;
 }
 .rfb_ServiceTargetImage img{
 	display: block;
 	width: 100%;
-	height: 420px;
-	object-fit: cover;
-	object-position: center 40%;
+	height: auto;
 }
 @media (max-width: 991.98px){
 	.rfb_ServiceGallery__track::after{
@@ -3740,11 +3757,12 @@ form h3, .modal-dialog-side h3 {
 	.rfb_ServiceGallery__item--featured{
 		flex-basis: 54%;
 	}
-	.rfb_ServiceTargetImage img{
-		height: 320px;
-	}
 }
 @media (max-width: 575.98px){
+	#service-overview{
+		padding-top: 24px;
+		padding-bottom: 48px;
+	}
 	.rfb_ServiceGallery__track{
 		gap: 12px;
 	}
@@ -3763,9 +3781,6 @@ form h3, .modal-dialog-side h3 {
 		bottom: 18px;
 		left: 18px;
 		font-size: 22px;
-	}
-	.rfb_ServiceTargetImage img{
-		height: 220px;
 	}
 }
 @media (prefers-reduced-motion: reduce){
