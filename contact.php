@@ -102,36 +102,36 @@
                         <li>
                             <span>01</span>
                             <div>
-                                <h4>Choose a service</h4>
-                                <p>Select the service you need help with.</p>
+                                <h4>Corporate forex</h4>
+                                <p>Get help with account-to-account foreign exchange enquiries.</p>
                             </div>
                         </li>
                         <li>
                             <span>02</span>
                             <div>
-                                <h4>Share your details</h4>
-                                <p>Add your name, phone number and email.</p>
+                                <h4>Currency exchange</h4>
+                                <p>Ask about counter, digital and cash currency exchange services.</p>
                             </div>
                         </li>
                         <li>
                             <span>03</span>
                             <div>
-                                <h4>Explain your enquiry</h4>
-                                <p>Tell us what you need in a few words.</p>
+                                <h4>Agency banking</h4>
+                                <p>Get guidance on our agency banking services.</p>
                             </div>
                         </li>
                         <li>
                             <span>04</span>
                             <div>
-                                <h4>Review your details</h4>
-                                <p>Check that your contact information is correct.</p>
+                                <h4>FX advisory</h4>
+                                <p>Discuss your foreign exchange requirements with our team.</p>
                             </div>
                         </li>
                         <li>
                             <span>05</span>
                             <div>
-                                <h4>Submit your enquiry</h4>
-                                <p>Agree to the privacy policy and send your request.</p>
+                                <h4>Branch information</h4>
+                                <p>Ask about our Dar es Salaam and Zanzibar locations.</p>
                             </div>
                         </li>
                     </ol>
