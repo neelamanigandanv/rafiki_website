@@ -495,17 +495,18 @@ p.f-18{
 }
 .rfb_HomeServices{
 	background-color: #8A7333;
-	color: #fff;
+	color: #FFF8E7;
 }
 .rfb_HomeServices .rfb_HomeServicesIntro h2,
 .rfb_HomeServices .rfb_HomeServicesIntro p{
-	color: #151220;
+	color: #FFF8E7;
 }
 .bg-fffbf5.rfb_HomeBlogs{
 	background-color: #8A7333;
+	color: #FFF8E7;
 }
 .rfb_HomeBlogs .rfb_Customtitle{
-	color: #fff;
+	color: #FFF8E7;
 }
 .rfb_HomeFooterCta__title{
 	margin-bottom: 12px;
@@ -534,7 +535,7 @@ p.f-18{
 	display: flex;
 	flex-direction: column;
 	height: 100%;
-	color: #fff;
+	color: #FFF8E7;
 }
 .rfb_HomeBlogs .rfb_NewsCard__imageStage{
 	display: flex;
@@ -558,13 +559,13 @@ p.f-18{
 }
 .rfb_HomeBlogs .rfb_NewsCard h3{
 	margin-bottom: 14px;
-	color: #fff;
+	color: #FFF8E7;
 	font-size: 19px;
 	line-height: 1.45;
 }
 .rfb_HomeBlogs .rfb_NewsCard p{
 	margin-bottom: 16px;
-	color: #fff;
+	color: #FFF8E7;
 	font-size: 15px;
 	line-height: 1.55;
 }
@@ -573,7 +574,7 @@ p.f-18{
 	align-items: center;
 	gap: 8px;
 	margin-top: auto;
-	color: #fff;
+	color: #FFF8E7;
 	font-size: 15px;
 	text-decoration: underline;
 }
@@ -750,13 +751,18 @@ p.f-18{
 .rfb_HomeServices h2,
 .rfb_HomeServices h3,
 .rfb_HomeServices p{
-	color: #fff;
+	color: #FFF8E7;
 }
 .rfb_HomeServices .rfb_Servicecard__link{
 	display: block;
 	height: 100%;
-	color: #fff;
+	color: #FFF8E7;
 	text-decoration: none;
+}
+.rfb_HomeServices .rfb_Servicecard__content h3,
+.rfb_HomeServices .rfb_Servicecard__content p,
+.rfb_HomeServices .rfb_Servicecard__content .rfb_Servicecard__action{
+	color: #fff;
 }
 .rfb_HomeServices .rfb_Servicecard{
 	position: relative;
@@ -851,6 +857,9 @@ p.f-18{
 	padding-bottom: 48px;
 	overflow: hidden;
 	background-color: #FFFBF5;
+}
+.rfb_ServiceCustomerRange .rfb_HomeServicesIntro h2{
+	color: #000;
 }
 .rfb_ServiceCustomerRange__viewport{
 	overflow: hidden;
@@ -988,9 +997,10 @@ p.f-18{
 }
 .rfb_CareerReasons{
 	background-color: #8A7333;
+	color: #FFF8E7;
 }
 .rfb_CareerReasons .rfb_Bluetext{
-	color: #000;
+	color: #FFF8E7;
 }
 .rfb_CareerReasons__card{
 	position: relative;
@@ -1022,17 +1032,17 @@ p.f-18{
 	position: relative;
 	z-index: 2;
 	padding: 24px;
-	color: #fff;
+	color: #FFF8E7;
 }
 .rfb_CareerReasons__content h3{
 	margin-bottom: 10px;
-	color: #fff;
+	color: #FFF8E7;
 	font-size: 22px;
 	line-height: 1.3;
 }
 .rfb_CareerReasons__content p{
 	margin: 0;
-	color: #fff;
+	color: #FFF8E7;
 	font-size: 15px;
 	line-height: 1.55;
 }
@@ -1518,7 +1528,7 @@ p.f-18{
 }
 .rfb_PurposeSection{
 	background-color: #8A7333;
-	color: #E8DDBF;
+	color: #FFF8E7;
 }
 .rfb_PurposeLayout{
 	width: 100%;
@@ -1557,7 +1567,7 @@ p.f-18{
 }
 .rfb_PurposePoint > i{
 	margin-top: 4px;
-	color: #F5EEDC;
+	color: #FFF8E7;
 	font-size: 22px;
 }
 .rfb_PurposePoint h3{
@@ -1569,7 +1579,7 @@ p.f-18{
 }
 .rfb_PurposePoint p{
 	margin: 0;
-	color: #E8DDBF;
+	color: #FFF8E7;
 	font-size: 16px;
 	font-weight: 400;
 	line-height: 1.55;
@@ -1778,9 +1788,13 @@ p.f-18{
 .rfb_CsrSection{
 	background-color: #8A7333;
 	padding-top: 32px;
+	color: #FFF8E7;
 }
 .rfb_CsrSection .rfb_Customtitle.mb-20{
 	margin-bottom: 5px;
+}
+.rfb_CsrSection p.f-18{
+	color: #FFF8E7;
 }
 @media (min-width: 992px){
 	.rfb_CsrSection{
@@ -3736,6 +3750,7 @@ form h3, .modal-dialog-side h3 {
 	width: 100%;
 	margin-top: 0;
 	padding: 0 0 32px;
+	background-color: #FFFBF5;
 }
 #service-overview{
 	padding-top: 40px;
