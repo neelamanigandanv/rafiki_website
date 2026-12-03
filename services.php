@@ -21,14 +21,13 @@
                 <p class="rfb_Largepara">
                     Rafiki Forex Bureau Limited provides <span class="rfb_Bluetext"><i>accessible, secure and reliable foreign exchange services</i></span> in Dar es Salaam and Zanzibar. Transactions are subject to applicable identification, due diligence, currency availability and regulatory requirements.
                 </p>
-                <a class="btn rfb_Border_Custombtn" href="contact.php">Contact our team</a>
                 
             </div>
 		</div>
 	</div>
 </section>
 
-<section class="bg-fffbf5">
+<section class="bg-fffbf5" id="service-overview">
 	<div class="container-fluid">		
 		<div class="row justify-content-between">
             <div class="col-12 col-lg-9 col-xl-8">
@@ -88,207 +87,158 @@
                             </a>
                         </li>
                     </ol>
+                    <ol class="rfb_ServiceGallery__track" aria-label="Explore our services">
+                        <li id="service-post-intro" class="rfb_ServiceGallery__item rfb_ServiceGallery__item--featured">
+                            <div class="rfb_ServiceGallery__card">
+                                <img src="<?=$url_path?>assets/images/service-bank-agency-detail.png" alt="">
+                                <span>Corporate Forex Account-to-Account</span>
+                            </div>
+                        </li>
+                        <li id="service-post-0" class="rfb_ServiceGallery__item">
+                            <div class="rfb_ServiceGallery__card">
+                                <img src="<?=$url_path?>assets/images/service-buy-detail.png" alt="">
+                                <span>Cash at the Counter</span>
+                            </div>
+                        </li>
+                        <li id="service-post-2" class="rfb_ServiceGallery__item">
+                            <div class="rfb_ServiceGallery__card">
+                                <img src="<?=$url_path?>assets/images/service-sell.png" alt="">
+                                <span>Digital and Cash Currency Exchange</span>
+                            </div>
+                        </li>
+                        <li id="service-post-1" class="rfb_ServiceGallery__item">
+                            <div class="rfb_ServiceGallery__card">
+                                <img src="<?=$url_path?>assets/images/bank-agency.png" alt="">
+                                <span>Agency Banking</span>
+                            </div>
+                        </li>
+                        <li id="service-post-3" class="rfb_ServiceGallery__item">
+                            <div class="rfb_ServiceGallery__card">
+                                <img src="<?=$url_path?>assets/images/broker-trust.webp" alt="">
+                                <span>Foreign Exchange Advisory</span>
+                            </div>
+                        </li>
+                        <li id="service-post-4" class="rfb_ServiceGallery__item">
+                            <div class="rfb_ServiceGallery__card">
+                                <img src="<?=$url_path?>assets/images/superior-platforms.png" alt="">
+                                <span>Proposed Services</span>
+                            </div>
+                        </li>
+                    </ol>
+                    <div class="rfb_ServiceGallery__indicators" role="group" aria-label="Choose a group of services">
+                        <button class="active" type="button" aria-label="Show services 1 to 3" aria-current="true"></button>
+                        <button type="button" aria-label="Show services 3 to 5"></button>
+                        <button type="button" aria-label="Show services 4 to 6"></button>
+                    </div>
                 </div>
-			</div>
-			<div class="col-lg-12 col-12 single-post_content-col">
-                <div class="post-details service-approach service-content">                    
-                        <div id="service-post-intro" class="service-post-section active" role="tabpanel">
-                            <div class="row justify-content-between">                                
-                                <div class="col-lg-5">
-                                    <div class="service-approach-title ">
-	                                    <div class="tab-icon-title-wrap">
-	                                        <span class="icon-box"><img class="icon" src="assets/images/icon-buy-tab.svg">
-	                                        </span>
-	                                        <h3>Corporate Forex Account-to-Account</h3>
-	                                    </div>
-                                        <p>Direct foreign currency buying and selling between eligible corporate accounts.</p>
-
-                                        <ul>
-                                        	<li><img src="assets/images/ticklist.svg"> Buy and sell foreign currency direct</li>
-                                        	<li><img src="assets/images/ticklist.svg"> For eligible corporate accounts</li>
-                                        	<li><img src="assets/images/ticklist.svg"> Identification and due diligence apply</li>
-                                        	<li><img src="assets/images/ticklist.svg"> Subject to currency availability and regulations</li>
-                                        </ul>
-                                        <a class="btn rfb_Tab_Viewmore_Btn" href="contact.php">Enquire now</a>
-                                    </div>
-                                    <img class="img-fluid d-lg-none w-75" src="<?=$url_path?>assets/images/service-bank-agency-detail.png" alt="Corporate clients discussing a foreign exchange transaction">
-                                </div>
-                                <div class="col-lg-7 text-center d-none d-lg-block">
-                                    <img class="fullheight-img" src="<?=$url_path?>assets/images/service-bank-agency-detail.png" alt="Corporate clients discussing a foreign exchange transaction">
-                                </div>
-                            </div>
-                        </div>
-
-                        <div id="service-post-0" class="service-post-section" role="tabpanel">
-                            <div class="row justify-content-between">
-                                <div class="col-lg-7 text-center d-none d-lg-block">
-                                    <img class="fullheight-img" src="<?=$url_path?>assets/images/service-buy-detail.png" alt="Foreign currency being exchanged at a service counter">
-                                </div>
-                                <div class="col-lg-5">
-                                    <div class="service-approach-title ">
-	                                    <div class="tab-icon-title-wrap">
-	                                        <span class="icon-box">
-                                                <img class="icon" src="assets/images/icon-sell-tab.svg">
-	                                        </span>
-	                                        <h3>Cash at the Counter</h3>
-	                                    </div>
-                                        <p>Foreign currency exchange for tourists and other eligible visitors.</p>
-
-
-                                        <ul>
-                                        	<li><img src="assets/images/ticklist.svg"> Foreign currency exchange at the counter</li>
-                                        	<li><img src="assets/images/ticklist.svg"> For tourists and eligible visitors</li>
-                                        	<li><img src="assets/images/ticklist.svg"> Subject to currency availability</li>
-                                        	<li><img src="assets/images/ticklist.svg"> Identification and due diligence apply</li>
-                                        </ul>
-                                        <a class="btn rfb_Tab_Viewmore_Btn" href="contact.php">Enquire now</a>
-                                    </div>
-                                    <img class="img-fluid d-lg-none w-75" src="<?=$url_path?>assets/images/service-buy-detail.png" alt="Foreign currency being exchanged at a service counter">
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div id="service-post-2" class="service-post-section" role="tabpanel">
-                            <div class="row justify-content-between">
-                                <div class="col-lg-7 text-center d-none d-lg-block">
-                                    <img class="fullheight-img" src="<?=$url_path?>assets/images/service-sell.png" alt="Cash and foreign currency prepared for exchange">
-                                </div>
-                                <div class="col-lg-5">
-                                    <div class="service-approach-title">
-                                        <div class="tab-icon-title-wrap">
-                                            <span class="icon-box"><img class="icon" src="assets/images/icon-buy-tab.svg" alt=""></span>
-                                            <h3>Digital and Cash Currency Exchange</h3>
-                                        </div>
-                                        <p>Currency exchange for local residents and business customers.</p>
-                                        <ul>
-                                            <li><img src="assets/images/ticklist.svg" alt=""> Exchange services for local residents</li>
-                                            <li><img src="assets/images/ticklist.svg" alt=""> Support for business customers</li>
-                                            <li><img src="assets/images/ticklist.svg" alt=""> Digital and cash service options</li>
-                                            <li><img src="assets/images/ticklist.svg" alt=""> Subject to due diligence and regulations</li>
-                                        </ul>
-                                        <a class="btn rfb_Tab_Viewmore_Btn" href="contact.php">Enquire now</a>
-                                    </div>
-                                    <img class="img-fluid d-lg-none w-75" src="<?=$url_path?>assets/images/service-sell.png" alt="Cash and foreign currency prepared for exchange">
-                                </div>
-                            </div>
-                        </div>
-                        <div id="service-post-1" class="service-post-section" role="tabpanel">
-                            <div class="row justify-content-between">                                
-                                <div class="col-lg-5">
-                                    <div class="service-approach-title ">
-	                                    <div class="tab-icon-title-wrap">
-	                                        <span class="icon-box">
-                                                <img class="icon" src="assets/images/icon-agency-banking-tab.svg">
-	                                        </span>
-	                                        <h3>Agency Banking (Wakala)</h3>
-	                                    </div>
-                                        <p>Agency banking services through Wakala at Rafiki branches.</p>
-
-
-                                        <ul>
-                                        	<li><img src="assets/images/ticklist.svg"> Wakala services at Rafiki branches</li>
-                                        	<li><img src="assets/images/ticklist.svg"> Convenient access through our branches</li>
-                                        	<li><img src="assets/images/ticklist.svg"> Subject to applicable identification</li>
-                                        	<li><img src="assets/images/ticklist.svg"> Regulatory requirements apply</li>
-                                        </ul>
-                                        <a class="btn rfb_Tab_Viewmore_Btn" href="contact.php">Enquire now</a>
-                                    </div>
-                                    <img class="img-fluid d-lg-none w-75" src="<?=$url_path?>assets/images/bank-agency.png" alt="Rafiki banking professional inside a branch">
-                                </div>
-                                <div class="col-lg-7 text-center d-none d-lg-block">
-                                    <img class="fullheight-img" src="<?=$url_path?>assets/images/bank-agency.png" alt="Rafiki banking professional inside a branch">
-                                </div>
-                                
-                            </div>
-                        </div>
-                        <div id="service-post-3" class="service-post-section" role="tabpanel">
-                            <div class="row justify-content-between">
-                                <div class="col-lg-7 text-center d-none d-lg-block">
-                                    <img class="fullheight-img" src="<?=$url_path?>assets/images/broker-trust.webp" alt="Financial professional reviewing currency-market information">
-                                </div>
-                                <div class="col-lg-5">
-                                    <div class="service-approach-title">
-                                        <div class="tab-icon-title-wrap">
-                                            <span class="icon-box"><img class="icon" src="assets/images/icon-agency-banking-tab.svg" alt=""></span>
-                                            <h3>Foreign Exchange Advisory</h3>
-                                        </div>
-                                        <p>Corporate customer relationship management and support with transaction enquiries.</p>
-                                        <ul>
-                                            <li><img src="assets/images/ticklist.svg" alt=""> Corporate relationship support</li>
-                                            <li><img src="assets/images/ticklist.svg" alt=""> Assistance with transaction enquiries</li>
-                                            <li><img src="assets/images/ticklist.svg" alt=""> Professional customer service</li>
-                                            <li><img src="assets/images/ticklist.svg" alt=""> Applicable regulatory requirements apply</li>
-                                        </ul>
-                                        <a class="btn rfb_Tab_Viewmore_Btn" href="contact.php">Enquire now</a>
-                                    </div>
-                                    <img class="img-fluid d-lg-none w-75" src="<?=$url_path?>assets/images/broker-trust.webp" alt="Financial professional reviewing currency-market information">
-                                </div>
-                            </div>
-                        </div>
-                        <div id="service-post-4" class="service-post-section" role="tabpanel">
-                            <div class="row justify-content-between">
-                                <div class="col-lg-5">
-                                    <div class="service-approach-title">
-                                        <div class="tab-icon-title-wrap">
-                                            <span class="icon-box"><img class="icon" src="assets/images/icon-buy-tab.svg" alt=""></span>
-                                            <h3>Proposed Services</h3>
-                                        </div>
-                                        <p>Additional services are planned and will be introduced subject to regulatory approval.</p>
-                                        <ul>
-                                            <li><img src="assets/images/ticklist.svg" alt=""> Payment Service Provider</li>
-                                            <li><img src="assets/images/ticklist.svg" alt=""> Forex Travel Card</li>
-                                            <li><img src="assets/images/ticklist.svg" alt=""> Bank Assurance</li>
-                                            <li><img src="assets/images/ticklist.svg" alt=""> Coming soon, subject to regulatory approval</li>
-                                        </ul>
-                                        <a class="btn rfb_Tab_Viewmore_Btn" href="contact.php">Contact us</a>
-                                    </div>
-                                    <img class="img-fluid d-lg-none w-75" src="<?=$url_path?>assets/images/superior-platforms.png" alt="Customer using a payment card">
-                                </div>
-                                <div class="col-lg-7 text-center d-none d-lg-block">
-                                    <img class="fullheight-img" src="<?=$url_path?>assets/images/superior-platforms.png" alt="Customer using a payment card">
-                                </div>
-                            </div>
-                        </div>
-                        
-            	</div>
+            <div class="col-12 rfb_ServiceTargetImage">
+                    <img src="<?=$url_path?>assets/images/service-every-journey-transaction.jpg" alt="For Every Journey, Every Transaction">
             </div>
+			</div>
 		</div>
 	</div>
 </section>
 
-<section class="bg-fffbf5">
+<section class="rfb_HomeServices rfb_ServiceCustomerRange" aria-labelledby="rfbServiceCustomerRangeTitle">
     <div class="container-fluid">
-        <div class="row justify-content-between">
-            <div class="col-12">
-                <h2>Why Choose Rafiki?</h2>
-            </div>
-            <div class="col-12">
-                <div class="rfb_Testimonialwrap">
-                    <div class="row g-5 align-items-center">
-                        <div class="col-lg-4">
-                            <img class="img-fluid" src="assets/images/testimonail-img.png">
-                        </div>
-                        <div class="col-lg-8">
-                            <svg class="quote" width="35" height="24" viewBox="0 0 35 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8.6846 10.9144C10.6797 10.9144 12.2641 11.5012 13.4377 12.6748C14.6504 13.8093 15.2567 15.3545 15.2567 17.3105C15.2567 19.2274 14.6112 20.8313 13.3203 22.1222C12.0293 23.3741 10.1711 24 7.74572 24C5.24205 24 3.32518 23.1589 1.99511 21.4768C0.665036 19.7555 0 17.5844 0 14.9633C0 12.4597 0.586797 10.2298 1.76039 8.27384C2.93399 6.27873 4.4401 4.59658 6.27873 3.22739C8.15648 1.81907 10.0733 0.743278 12.0293 0L13.3203 2.81662C11.912 3.32518 10.5623 4.06846 9.27139 5.04645C8.01956 6.02445 6.98288 7.15893 6.16137 8.44988C5.37897 9.70171 4.96822 10.9927 4.9291 12.3227C5.08558 12.0098 5.49633 11.6968 6.16137 11.3839C6.86553 11.0709 7.7066 10.9144 8.6846 10.9144ZM27.8729 10.9144C29.868 10.9144 31.4523 11.5012 32.6259 12.6748C33.8386 13.8093 34.445 15.3545 34.445 17.3105C34.445 19.2274 33.7995 20.8313 32.5086 22.1222C31.2176 23.3741 29.3594 24 26.934 24C24.4303 24 22.5134 23.1589 21.1834 21.4768C19.8533 19.7555 19.1883 17.5844 19.1883 14.9633C19.1883 12.4597 19.7751 10.2298 20.9487 8.27384C22.1222 6.27873 23.6284 4.59658 25.467 3.22739C27.3447 1.81907 29.2616 0.743278 31.2176 0L32.5086 2.81662C31.1002 3.32518 29.7506 4.06846 28.4597 5.04645C27.2078 6.02445 26.1711 7.15893 25.3496 8.44988C24.5672 9.70171 24.1565 10.9927 24.1174 12.3227C24.2738 12.0098 24.6846 11.6968 25.3496 11.3839C26.0538 11.0709 26.8949 10.9144 27.8729 10.9144Z" fill="currentColor"></path></svg>
-                            <p class="words">We go beyond currency exchange. We offer a complete experience built on trust, efficiency and customer care.</p>
-
-                            <p class="author">Rafiki Forex Bureau Limited</p>
-                        </div>
-                    </div>
-                </div>
+        <div class="row justify-content-between mb-lg-32 rfb_HomeServicesIntro">
+            <div class="col-12 col-lg-8">
+                <h2 class="rfb_Customtitle" id="rfbServiceCustomerRangeTitle">We Serve a Wide Range of Customers</h2>
             </div>
         </div>
+        <div class="rfb_ServiceCustomerRange__viewport">
+            <div class="rfb_ServiceCustomerRange__track" role="list" aria-label="Customer types">
+                <article class="rfb_ServiceCustomerRange__card" role="listitem">
+                    <img src="<?=$url_path?>assets/images/service-bank-agency-detail.png" alt="Business professionals meeting across a table" loading="lazy">
+                    <div class="rfb_ServiceCustomerRange__content">
+                        <h3>Corporates</h3>
+                    </div>
+                </article>
+                <article class="rfb_ServiceCustomerRange__card" role="listitem">
+                    <img src="<?=$url_path?>assets/images/a-diverse-global-team.png" alt="Colleagues collaborating around a laptop" loading="lazy">
+                    <div class="rfb_ServiceCustomerRange__content">
+                        <h3>SME/MSME &ndash; Manufacturing</h3>
+                    </div>
+                </article>
+                <article class="rfb_ServiceCustomerRange__card" role="listitem">
+                    <img src="<?=$url_path?>assets/images/branch-network.jpg" alt="Dar es Salaam commercial waterfront and city buildings" loading="lazy">
+                    <div class="rfb_ServiceCustomerRange__content">
+                        <h3>Mining</h3>
+                    </div>
+                </article>
+                <article class="rfb_ServiceCustomerRange__card" role="listitem">
+                    <img src="<?=$url_path?>assets/images/global-network.webp" alt="Business leader holding a globe" loading="lazy">
+                    <div class="rfb_ServiceCustomerRange__content">
+                        <h3>Importers, exporters and eligible traders / commercial customers</h3>
+                    </div>
+                </article>
+                <article class="rfb_ServiceCustomerRange__card" role="listitem">
+                    <img src="<?=$url_path?>assets/images/service-buy-detail.png" alt="Hands exchanging foreign currency banknotes" loading="lazy">
+                    <div class="rfb_ServiceCustomerRange__content">
+                        <h3>Retail customers exchanging foreign currency</h3>
+                    </div>
+                </article>
+                <article class="rfb_ServiceCustomerRange__card" role="listitem">
+                    <img src="<?=$url_path?>assets/images/blog-2.png" alt="Traveller arriving in a city with luggage" loading="lazy">
+                    <div class="rfb_ServiceCustomerRange__content">
+                        <h3>Transport, logistics, hospitality and tourism sector</h3>
+                    </div>
+                </article>
+            </div>
+        </div>
+        <div class="rfb_ServiceCustomerRange__indicators" role="group" aria-label="Choose a group of customers"></div>
     </div>
 </section>
 
-<section class="bg-292a2b position-relative">
+<section class="rfb_HomeBlogs rfb_ServiceNews">
+	<div class="container-fluid">
+		<div class="row mb-32">
+			<div class="col-12 col-lg-6">
+				<h2 class="rfb_Customtitle mb-32 mb-lg-32">News &amp; Insights</h2>
+			</div>
+		</div>
+		<div class="row g-4 rfb_NewsGrid">
+			<div class="col-12 col-md-6 col-lg-4">
+				<article class="rfb_NewsCard rfb_NewsCard--short">
+					<div class="rfb_NewsCard__imageStage">
+						<img src="assets/images/blog-1.png" alt="Customer being assisted at a currency exchange counter">
+					</div>
+					<h3>Lorem ipsum dolor sit consectetur adipiscing elit consectetur 1</h3>
+					<p>Lorem ipsum dolor sit consectetur adipis 1...</p>
+					<a href="insight-details.php" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+				</article>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4">
+				<article class="rfb_NewsCard rfb_NewsCard--medium">
+					<div class="rfb_NewsCard__imageStage">
+						<img src="assets/images/blog-2.png" alt="Traveler walking through a city">
+					</div>
+					<h3>Lorem ipsum dolor sit consectetur adipiscing elit consectetur 2</h3>
+					<p>Lorem ipsum dolor sit consectetur adipis 2...</p>
+					<a href="insight-details.php" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+				</article>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4">
+				<article class="rfb_NewsCard rfb_NewsCard--tall">
+					<div class="rfb_NewsCard__imageStage">
+						<img src="assets/images/blog-3.png" alt="Hands exchanging a US dollar bill">
+					</div>
+					<h3>Lorem ipsum dolor sit consectetur adipiscing elit consectetur 3</h3>
+					<p>Lorem ipsum dolor sit consectetur adipis 3...</p>
+					<a href="insight-details.php" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+				</article>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="bg-292a2b position-relative rfb_HomeFooterCta">
     <div class="container-fluid">
         <div class="row align-items-center">
             <div class="col-12 col-lg-6">
-                <!-- <span class="rfb_Highlighter">Case Study</span> -->
-                <h2 class="rfb_Customtitle mb-12">Make your foreign currency exchange convenient, secure and hassle-free.</h2>
-                <a class="btn rfb_Border_Custombtn" href="contact.php">Contact us</a>
-                <!-- <p class="rfb_Largepara">Flexible workspace to power your people, productivity, and business.</p> -->
+                <h2 class="rfb_Customtitle rfb_HomeFooterCta__title">Talk to Our Team</h2>
+                <p class="rfb_HomeFooterCta__copy">Contact our team today to learn how we can help you make better forex decisions.</p>
+                <a class="btn rfb_Border_Custombtn rfb_HomeFooterCta__button" href="contact.php">Contact us</a>
             </div>
 			<div class="col-12 col-lg-6">
                     <img class="img-fluid invisible" src="assets/images/service-bank-agency-detail.png">
@@ -377,36 +327,203 @@
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
-  const sections = Array.from(document.querySelectorAll(".service-post-section"));
-  const navLinks = Array.from(document.querySelectorAll("#myTab .nav-link"));
-  const tabs = document.querySelector(".rfb_ServiceTabs");
+  const galleryTrack = document.querySelector(".rfb_ServiceGallery__track");
+  const galleryCards = Array.from(document.querySelectorAll(".rfb_ServiceGallery__item"));
+  const indicators = Array.from(document.querySelectorAll(".rfb_ServiceGallery__indicators button"));
+  const customerTrack = document.querySelector(".rfb_ServiceCustomerRange__track");
+  const customerCards = Array.from(document.querySelectorAll(".rfb_ServiceCustomerRange__card"));
+  const customerIndicators = document.querySelector(".rfb_ServiceCustomerRange__indicators");
+  const indicatorCardIndexes = [0, 2, 3];
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let galleryScrollTimer;
+  let galleryAlignFrame;
+  let isAligningFeaturedCard = false;
 
-  const setActiveLink = (sectionId) => {
-    navLinks.forEach((link) => {
-      link.classList.toggle("active", link.getAttribute("href") === `#${sectionId}`);
-    });
-  };
-
-  const updateActiveLink = () => {
-    const activationLine = (tabs ? tabs.getBoundingClientRect().bottom : 0) + 24;
-    let activeSection = sections[0];
-
-    sections.forEach((section) => {
-      if (section.getBoundingClientRect().top <= activationLine) {
-        activeSection = section;
+  const setActiveIndicator = (index) => {
+    indicators.forEach((indicator, indicatorIndex) => {
+      const isActive = indicatorIndex === index;
+      indicator.classList.toggle("active", isActive);
+      if (isActive) {
+        indicator.setAttribute("aria-current", "true");
+      } else {
+        indicator.removeAttribute("aria-current");
       }
     });
-
-    if (activeSection) setActiveLink(activeSection.id);
   };
 
-  navLinks.forEach((link) => {
-    link.addEventListener("click", () => setActiveLink(link.getAttribute("href").slice(1)));
+  const getNearestCardIndex = () => {
+    const trackBounds = galleryTrack.getBoundingClientRect();
+    return galleryCards.reduce((closestIndex, card, cardIndex) => {
+      const cardLeft = card.getBoundingClientRect().left - trackBounds.left;
+      const closestLeft = galleryCards[closestIndex].getBoundingClientRect().left - trackBounds.left;
+      return Math.abs(cardLeft) < Math.abs(closestLeft)
+        ? cardIndex
+        : closestIndex;
+    }, 0);
+  };
+
+  const stopFeaturedAlignment = () => {
+    if (galleryAlignFrame) {
+      window.cancelAnimationFrame(galleryAlignFrame);
+      galleryAlignFrame = null;
+    }
+    isAligningFeaturedCard = false;
+    galleryTrack.classList.remove("is-aligning");
+  };
+
+  const alignFeaturedCard = (card) => {
+    const alignCard = () => {
+      const trackBounds = galleryTrack.getBoundingClientRect();
+      const cardLeft = card.getBoundingClientRect().left - trackBounds.left + galleryTrack.scrollLeft;
+      galleryTrack.scrollLeft = cardLeft;
+    };
+
+    isAligningFeaturedCard = true;
+    galleryTrack.classList.add("is-aligning");
+    alignCard();
+    if (prefersReducedMotion.matches) {
+      galleryTrack.classList.remove("is-aligning");
+      isAligningFeaturedCard = false;
+      return;
+    }
+
+    const startedAt = performance.now();
+    const keepCardAligned = (timestamp) => {
+      alignCard();
+      if (timestamp - startedAt < 400) {
+        galleryAlignFrame = window.requestAnimationFrame(keepCardAligned);
+        return;
+      }
+      alignCard();
+      galleryTrack.classList.remove("is-aligning");
+      isAligningFeaturedCard = false;
+      galleryAlignFrame = null;
+    };
+    galleryAlignFrame = window.requestAnimationFrame(keepCardAligned);
+  };
+
+  const updateGallery = () => {
+    if (isAligningFeaturedCard) {
+      return;
+    }
+    const index = getNearestCardIndex();
+    setActiveIndicator(index >= indicatorCardIndexes[2] ? 2 : Math.floor(index / 2));
+    if (!galleryCards[index].classList.contains("rfb_ServiceGallery__item--featured")) {
+      galleryCards.forEach((card, cardIndex) => {
+        card.classList.toggle("rfb_ServiceGallery__item--featured", cardIndex === index);
+      });
+      alignFeaturedCard(galleryCards[index]);
+    }
+  };
+
+  indicators.forEach((indicator, index) => {
+    indicator.addEventListener("click", () => {
+      stopFeaturedAlignment();
+      window.clearTimeout(galleryScrollTimer);
+      const cardIndex = indicatorCardIndexes[index];
+      const selectedCard = galleryCards[cardIndex];
+      galleryCards.forEach((card, itemIndex) => {
+        card.classList.toggle("rfb_ServiceGallery__item--featured", itemIndex === cardIndex);
+      });
+      setActiveIndicator(index);
+      alignFeaturedCard(selectedCard);
+    });
   });
-  window.addEventListener("scroll", updateActiveLink, { passive: true });
-  window.addEventListener("hashchange", updateActiveLink);
-  window.addEventListener("resize", updateActiveLink);
-  updateActiveLink();
+
+  const scheduleGalleryUpdate = () => {
+    if (isAligningFeaturedCard) {
+      return;
+    }
+    window.clearTimeout(galleryScrollTimer);
+    galleryScrollTimer = window.setTimeout(updateGallery, 180);
+  };
+
+  galleryTrack.addEventListener("scroll", scheduleGalleryUpdate, { passive: true });
+  galleryTrack.addEventListener("scrollend", () => {
+    if (isAligningFeaturedCard) {
+      return;
+    }
+    window.clearTimeout(galleryScrollTimer);
+    updateGallery();
+  });
+  galleryTrack.addEventListener("wheel", (event) => {
+    if (event.deltaX !== 0 || (event.shiftKey && event.deltaY !== 0)) {
+      event.preventDefault();
+    }
+  }, { passive: false });
+
+  if (customerTrack && customerCards.length && customerIndicators) {
+    let visibleCustomerCount = 0;
+    let currentCustomerPage = 0;
+
+    const getCurrentCustomerStart = () => {
+      if (!visibleCustomerCount) {
+        return 0;
+      }
+      const pageCount = Math.ceil(customerCards.length / visibleCustomerCount);
+      return currentCustomerPage === pageCount - 1
+        ? Math.max(0, customerCards.length - visibleCustomerCount)
+        : currentCustomerPage * visibleCustomerCount;
+    };
+
+    const renderCustomerCarousel = () => {
+      const previousStart = getCurrentCustomerStart();
+      visibleCustomerCount = window.matchMedia("(max-width: 575.98px)").matches
+        ? 1
+        : window.matchMedia("(max-width: 991.98px)").matches
+          ? 2
+          : 4;
+
+      const pageCount = Math.ceil(customerCards.length / visibleCustomerCount);
+      currentCustomerPage = Math.min(
+        Math.floor(previousStart / visibleCustomerCount),
+        pageCount - 1
+      );
+      customerIndicators.replaceChildren();
+
+      for (let page = 0; page < pageCount; page += 1) {
+        const start = page === pageCount - 1
+          ? Math.max(0, customerCards.length - visibleCustomerCount)
+          : page * visibleCustomerCount;
+        const end = Math.min(start + visibleCustomerCount, customerCards.length);
+        const indicator = document.createElement("button");
+        indicator.type = "button";
+        indicator.setAttribute("aria-label", `Show customers ${start + 1} to ${end}`);
+        indicator.addEventListener("click", () => {
+          currentCustomerPage = page;
+          updateCustomerCarousel();
+        });
+        customerIndicators.appendChild(indicator);
+      }
+
+      updateCustomerCarousel();
+    };
+
+    const updateCustomerCarousel = () => {
+      const pageCount = Math.ceil(customerCards.length / visibleCustomerCount);
+      const start = currentCustomerPage === pageCount - 1
+        ? Math.max(0, customerCards.length - visibleCustomerCount)
+        : currentCustomerPage * visibleCustomerCount;
+      const gap = parseFloat(window.getComputedStyle(customerTrack).gap) || 0;
+      const cardStep = customerCards[0].getBoundingClientRect().width + gap;
+      customerTrack.style.transform = `translateX(-${start * cardStep}px)`;
+
+      Array.from(customerIndicators.children).forEach((indicator, index) => {
+        const isActive = index === currentCustomerPage;
+        indicator.classList.toggle("active", isActive);
+        if (isActive) {
+          indicator.setAttribute("aria-current", "true");
+        } else {
+          indicator.removeAttribute("aria-current");
+        }
+      });
+    };
+
+    renderCustomerCarousel();
+    window.addEventListener("resize", renderCustomerCarousel);
+  }
+
+  window.requestAnimationFrame(updateGallery);
 });
 
 </script>

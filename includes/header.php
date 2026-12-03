@@ -29,7 +29,7 @@
 <script src="<?=$url_path?>assets/js/swiper-bundle.min.js"></script>
 <link rel=stylesheet href="<?=$url_path?>assets/css/all.min.css" async>
     <link href="<?=$url_path?>assets/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="<?=$url_path?>assets/css/style.css">
+    <link rel="stylesheet" href="<?=$url_path?>assets/css/style.css?v=<?=filemtime(__DIR__ . '/../assets/css/style.css')?>">
 
 
 <nav class="navbar navbar-expand-lg rfb_Navbar_Main fixed-top">

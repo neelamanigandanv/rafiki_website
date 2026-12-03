@@ -14,14 +14,11 @@
 	</div>
 </section>
 
-<section class="bg-fffbf5">
+<section class="bg-fffbf5 rfb_ContactIntro">
 	<div class="container-fluid">
 		<div class="row g-5 align-items-center">
 			<div class="col-12 col-lg-9 col-xl-8">
-                <!-- <span class="rfb_Highlighter">Our Mission</span> -->
-                <p class="rfb_Largepara">
-                    Lorem ipsum dolor sit amet <span class="rfb_Bluetext"> <i>flexible, trading solutions</i></span> Duis aute irure dolor in reprehenderit in velit esse cillum dolore eu fugiat nulla pariatur.
-                </p>
+                <p class="rfb_Largepara">Our team is here to help with your foreign exchange and agency banking needs. Share your enquiry and we’ll guide you to the right service.</p>
             </div>
 		</div>
 	</div>
@@ -29,39 +26,52 @@
 
 <section class="bg-fffbf5 rfb_Contactwrap pt-0">
     <div class="container-fluid">
-        <div class="row justify-content-between">
+        <div class="row g-4 justify-content-between rfb_ContactLayout">
             <div class="col-12 col-lg-6">
-                <div class="rfb_Contactwrapitem">
+                <div class="rfb_Contactwrapitem rfb_ContactFormCard">
 
-                    <form class="white contact-form" id="contactForm">
+                    <form class="white contact-form rfb_ContactForm" id="contactForm">
                             <div class="row">
                                 
                                 <div class="col-lg-12">
                                     <div class="form-floating mb-3">
-                                      <input type="text" class="form-control" name="name" id="name" placeholder="Jhon">
+                                      <input type="text" class="form-control" name="name" id="name" placeholder="Your name">
                                         <div class="error" id="name-error"></div>
-                                      <label for="name">Name<span class="important">*</span></label>
+                                      <label for="name">Name <span class="important">*</span></label>
                                     </div>
                                 </div>
                                 <div class="col-lg-12">
                                     <div class="form-floating mb-3">
-                                      <input type="text" class="form-control" id="phone" placeholder="9656832156">
+                                      <input type="tel" class="form-control" name="phone" id="phone" placeholder="Your phone number">
                                         <div class="error" id="phone-error"></div>
-                                      <label for="phone">Phone<span class="important">*</span></label>
+                                      <label for="phone">Phone <span class="important">*</span></label>
                                     </div>
                                 </div>
                                 <div class="col-lg-12">
                                     <div class="form-floating mb-3">
-                                      <input type="text" class="form-control" name="email" id="email" placeholder="name@example.com">
+                                      <input type="email" class="form-control" name="email" id="email" placeholder="name@example.com">
                                         <div class="error" id="email-error"></div>
-                                      <label for="email">Email address<span class="important">*</span></label>
+                                      <label for="email">Email address <span class="important">*</span></label>
                                     </div>
                                 </div>
                                 <div class="col-lg-12">
-                                    <div class="form-floating mb-4">
-                                      <input type="text" class="form-control" id="message" placeholder="your message">
+                                    <div class="form-floating mb-3">
+                                      <select class="form-select" id="service" name="service" required>
+                                        <option value="" selected disabled hidden></option>
+                                        <option value="corporate-forex">Corporate Forex: Account-to-Account</option>
+                                        <option value="cash-at-counter">Counter Foreign Exchange Services</option>
+                                        <option value="digital-cash-exchange">Digital and Cash Currency Exchange</option>
+                                        <option value="agency-banking">Agency Banking Services (Wakala)</option>
+                                        <option value="fx-advisory">Foreign Exchange (FX) Advisory</option>
+                                      </select>
+                                      <label for="service">Service of interest <span class="important">*</span></label>
+                                    </div>
+                                </div>
+                                <div class="col-lg-12">
+                                    <div class="form-floating mb-3">
+                                      <textarea class="form-control rfb_ContactMessage" name="message" id="message" placeholder="Tell us more about your enquiry"></textarea>
                                         <div class="error" id="message-error"></div>
-                                      <label for="message">Tell us more about your idea</label>
+                                      <label for="message">Tell us more about your enquiry</label>
                                     </div>
                                 </div>
                                 <div class="col-lg-12">
@@ -81,26 +91,51 @@
                     </form>
                 </div>
             </div>
-            <div class="col-12 col-lg-5">
-                <div class="rfb_Contactwrapitem ">
-                    <img style="height: 260px; object-fit: cover;" class="w-100 mb-16" src="assets/images/rafiki-office.webp">
-                    <h3>Rafiki Forex Bureau</h3>
-                    <ul>
+            <div class="col-12 col-lg-6">
+                <aside class="rfb_ContactGuide">
+                    <div class="rfb_ContactGuide__intro">
+                        <span class="rfb_ContactGuide__eyebrow">How We Can Help</span>
+                        <h3>Let’s find the right solution</h3>
+                        <p>We’re here to help with foreign exchange, agency banking and FX advisory enquiries.</p>
+                    </div>
+                    <ol class="rfb_ContactGuide__steps">
                         <li>
-                            <img class="icon" src="assets/images/address-ico.svg">
-                             Tanzania, Africa <br>
-                            Lorem ipsum <br>
-                            dolor sit amet
+                            <span>01</span>
+                            <div>
+                                <h4>Choose a service</h4>
+                                <p>Select the service you need help with.</p>
+                            </div>
                         </li>
                         <li>
-                            <img class="icon" src="assets/images/phone-ico.svg">
-                            0123456789
+                            <span>02</span>
+                            <div>
+                                <h4>Share your details</h4>
+                                <p>Add your name, phone number and email.</p>
+                            </div>
                         </li>
                         <li>
-                            <img class="icon" src="assets/images/mail-ico.svg">
-                            example@gmail.com
+                            <span>03</span>
+                            <div>
+                                <h4>Explain your enquiry</h4>
+                                <p>Tell us what you need in a few words.</p>
+                            </div>
                         </li>
-                    </ul>
+                        <li>
+                            <span>04</span>
+                            <div>
+                                <h4>Review your details</h4>
+                                <p>Check that your contact information is correct.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span>05</span>
+                            <div>
+                                <h4>Submit your enquiry</h4>
+                                <p>Agree to the privacy policy and send your request.</p>
+                            </div>
+                        </li>
+                    </ol>
+                </aside>
                 </div>
                 
             </div>
@@ -108,6 +143,48 @@
 
         </div>
     </div>
+</section>
+
+<section class="bg-fffbf5 rfb_BranchNetwork rfb_BranchNetwork--contact">
+	<div class="container-fluid">
+		<div class="row g-3 rfb_BranchLocations">
+			<div class="col-12 col-md-6">
+				<article class="rfb_BranchCard">
+					<img src="assets/images/branch-dar-es-salaam.jpg" alt="Dar es Salaam skyline and waterfront">
+					<div class="rfb_BranchCardContent">
+						<h3>Dar es Salaam</h3>
+						<p>2098/05, Sea View, Obama Drive, Dar Es Salaam, Tanzania</p>
+					</div>
+				</article>
+			</div>
+			<div class="col-12 col-md-6">
+				<article class="rfb_BranchCard">
+					<img src="assets/images/branch-zanzibar.jpg" alt="Zanzibar waterfront and historic buildings">
+					<div class="rfb_BranchCardContent">
+						<h3>Zanzibar</h3>
+						<p>Muzzamil Centre, Zanzibar, Tanzania</p>
+					</div>
+				</article>
+			</div>
+		</div>
+		<div class="rfb_BranchExpansion">
+			<h3>Planned Expansion <span>(subject to approval and market demand)</span></h3>
+			<div class="row g-4 rfb_BranchExpansionLocations">
+				<div class="col-12 col-md-4">
+					<h4><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Arusha</h4>
+					<p>Market research and feasibility study</p>
+				</div>
+				<div class="col-12 col-md-4">
+					<h4><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Mwanza</h4>
+					<p>Market research and feasibility study</p>
+				</div>
+				<div class="col-12 col-md-4">
+					<h4><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Tunduma</h4>
+					<p>Market research and feasibility study</p>
+				</div>
+			</div>
+		</div>
+	</div>
 </section>
 
 <?php include 'includes/footer.php'; ?>

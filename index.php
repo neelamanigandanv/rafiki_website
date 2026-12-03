@@ -291,7 +291,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <section class="rfb_HomeCareer">
 	<div class="container-fluid">
-		<div class="row align-items-center justify-content-between g-5">
+		<div class="row align-items-center justify-content-between g-4 rfb_HomeCareer__row">
 			<div class="col-12 col-lg-5">
 				<span class="rfb_Highlighter">Careers</span>
 				<h2 class="rfb_Customtitle mb-8 mb-lg-20">Join the Team. <span class="rfb_Bluetext">Shape the Future.</span></h2>

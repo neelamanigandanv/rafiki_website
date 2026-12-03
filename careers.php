@@ -90,88 +90,74 @@
 	</div>
 </section>
 
-<section class="bg-fffbf5">
+<section class="rfb_CareerReasons">
 	<div class="container-fluid">
 		<div class="row justify-content-between mb-24">
             <div class="col-12 col-lg-6 col-xl-6">                
                 <h2 class="rfb_Customtitle">Join the company that is leading the <span class="rfb_Bluetext"> way forward</span> in Forex industry</h2>
                 <!-- <p class="mb-0">Incredible things happen when people feel supported, included, and excited to show up every day. Here’s what drives our culture:</p> -->
             </div>
-            
-        </div>
-		<div class="row g-5 align-items-center mb-50">
-			<div class="col-12 col-lg-3">
-				<img class="img-fluid" src="assets/images/career-value-1.png">
-			</div>
-			<div class="col-12 col-lg-3">
-				<img class="img-fluid" src="assets/images/career-value-2.png">
-			</div>
-			<div class="col-12 col-lg-3">
-				<img class="img-fluid" src="assets/images/career-value-3.png">
-			</div>
-			<div class="col-12 col-lg-3">
-				<img class="img-fluid" src="assets/images/career-value-4.png">
-			</div>
 		</div>
-			
-		<div class="row g-5">
+		<div class="row g-4">
 			<div class="col-12 col-lg-4">
-				<div class="rfb_Servicecard">
-                        <h3>Build a better future</h3>
-                        <p>Work with a team that is setting a new standard for innovation in healthcare. If you want to tackle big challenges while making a difference, join us.</p>
-				</div>
+                <article class="rfb_CareerReasons__card">
+                	<img class="rfb_CareerReasons__image" src="assets/images/career-value-1.png" alt="">
+                	<div class="rfb_CareerReasons__content">
+                		<h3>Build a better future</h3>
+                	</div>
+                </article>
 			</div>
 			<div class="col-12 col-lg-4">
-				<div class="rfb_Servicecard">
-                        <h3>Embrace diversity</h3>
-                        <p>United in our commitment to building a better future, we offer a place where everyone, regardless of gender, race, religion, age, ethnicity, identity, or background can succeed.</p>
-				</div>
+                <article class="rfb_CareerReasons__card">
+                	<img class="rfb_CareerReasons__image" src="assets/images/career-value-2.png" alt="">
+                	<div class="rfb_CareerReasons__content">
+                		<h3>Embrace diversity</h3>
+                	</div>
+                </article>
 			</div>
 			<div class="col-12 col-lg-4">
-				<div class="rfb_Servicecard">
-                        <h3>Redefine an industry</h3>
-                        <p>Transforming an industry is challenging, but it is also rewarding. At Notable, our employees are energized by our big vision and are motivated to make an impact.</p>
-				</div>
+                <article class="rfb_CareerReasons__card">
+                	<img class="rfb_CareerReasons__image" src="assets/images/career-value-3.png" alt="">
+                	<div class="rfb_CareerReasons__content">
+                		<h3>Redefine an industry</h3>
+                	</div>
+                </article>
 			</div>
 		</div>
 	</div>
 </section>
 
-<section class="bg-fffbf5">
-    <div class="container-fluid">
-        <div class="row justify-content-between mb-24">
-            <div class="col-12 col-lg-6 col-xl-6">                
-                <h2 class="rfb_Customtitle">Why work at <span class="rfb_Bluetext">Rafiki?</span></h2>
-				<p class="mb-40">Lorem ipsum dolor sit amet, consectetur. consectetur adipiscing elit. Vestibulum vel lacus at neque ullamcorper convallis.</p>
-            </div>
-        </div>
-        <div class="row g-5">
-        	<div class="col-lg-3">
-        		<div class="why-work-card">
-        			<img class="icon" src="assets/images/icons/competitive-compensation-1.svg">
-        			<h3>Competitive <br> compensation</h3>
-        		</div>
-        	</div>
-        	<div class="col-lg-3">
-        		<div class="why-work-card">
-        			<img class="icon" src="assets/images/icons/company-health-insurance.svg">
-        			<h3>Company Health <br> Insurance</h3>
-        		</div>
-        	</div>
-        	<div class="col-lg-3">
-        		<div class="why-work-card">
-        			<img class="icon" src="assets/images/icons/top-of-line-equipment.svg">
-        			<h3>Top of the line <br> equipment</h3>
-        		</div>
-        	</div>
-        	<div class="col-lg-3">
-        		<div class="why-work-card">
-        			<img class="icon" src="assets/images/icons/flexible-vacation-policy.svg">
-        			<h3>Flexible Vacation <br> Policy</h3>
-        		</div>
-        	</div>
-        </div>
-    </div>
+<section class="rfb_CareerWhy">
+	<div class="container-fluid">
+		<div class="row g-5">
+			<div class="col-12 col-lg-5">
+				<div class="rfb_CareerWhy__intro">
+					<h2 class="rfb_Customtitle">Why work at <span class="rfb_Bluetext">Rafiki?</span></h2>
+					<p>Lorem ipsum dolor sit amet, consectetur. consectetur adipiscing elit. Vestibulum vel lacus at neque ullamcorper convallis.</p>
+				</div>
+			</div>
+			<div class="col-12 col-lg-7">
+				<div class="rfb_CareerWhy__list">
+					<article class="rfb_CareerWhy__card">
+						<span class="rfb_CareerWhy__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M15 9.5c0-1.1-1.3-2-3-2s-3 .9-3 2 1.3 2 3 2 3 .9 3 2-1.3 2-3 2-3-.9-3-2"></path><path d="M12 6.5v11"></path></svg></span>
+						<h3>Competitive compensation</h3>
+					</article>
+					<article class="rfb_CareerWhy__card">
+						<span class="rfb_CareerWhy__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3 19 6v5c0 4.7-3 8-7 10-4-2-7-5.3-7-10V6l7-3Z"></path><path d="m9 12 2 2 4-4"></path></svg></span>
+						<h3>Company Health Insurance</h3>
+					</article>
+					<article class="rfb_CareerWhy__card">
+						<span class="rfb_CareerWhy__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="4" y="4" width="16" height="13" rx="1.5"></rect><path d="M2.5 20h19l-1.5-3h-16l-1.5 3Z"></path></svg></span>
+						<h3>Top of the line equipment</h3>
+					</article>
+					<article class="rfb_CareerWhy__card">
+						<span class="rfb_CareerWhy__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="4" y="5" width="16" height="16" rx="2"></rect><path d="M8 3v4M16 3v4M4 10h16"></path><path d="m9 15 2 2 4-4"></path></svg></span>
+						<h3>Flexible Vacation Policy</h3>
+					</article>
+				</div>
+			</div>
+		</div>
+	</div>
 </section>
 
 
@@ -388,46 +374,68 @@
     </div>
 </section>
 
-<section class="bg-fffbf5">
+<section class="rfb_CareerBenefits">
 	<div class="container-fluid">
-		<div class="row justify-content-between">
-			<div class="col-12 col-lg-6 col-xl-6 mb-24">
-				<!-- <span class="rfb_Highlighter">Our Values</span> -->
-				<h2 class="rfb_Customtitle mb-12">Company Benefits</h2>
+		<div class="row align-items-center g-5">
+			<div class="col-12 col-lg-7">
+				<div class="rfb_CareerBenefits__intro">
+					<h2 class="rfb_Customtitle">Company Benefits</h2>
+					<h3>Support for your work and life</h3>
+					<p>From time to recharge to support for your family, explore the benefits available to our team.</p>
+				</div>
+				<div class="rfb_CareerBenefits__list">
+					<article class="rfb_CareerBenefits__item">
+						<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/take-time-off.svg" alt="" aria-hidden="true"></span>
+						<div>
+							<h4>Unlimited time off</h4>
+							<p>Take time off when you need it.</p>
+						</div>
+					</article>
+					<article class="rfb_CareerBenefits__item">
+						<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/care-for-your-family.svg" alt="" aria-hidden="true"></span>
+						<div>
+							<h4>Caregiver leave</h4>
+							<p>Primary caregiver leave to care for your family.</p>
+						</div>
+					</article>
+					<article class="rfb_CareerBenefits__item">
+						<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/comprehensive-coverage.svg" alt="" aria-hidden="true"></span>
+						<div>
+							<h4>Health coverage</h4>
+							<p>Comprehensive medical, dental, and vision insurance.</p>
+						</div>
+					</article>
+					<article class="rfb_CareerBenefits__item">
+						<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/competitive-compensation.svg" alt="" aria-hidden="true"></span>
+						<div>
+							<h4>Competitive compensation</h4>
+							<p>Includes 401(k), tuition assistance, and HSA contribution.</p>
+						</div>
+					</article>
+					<article class="rfb_CareerBenefits__item">
+						<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/support-your-community.svg" alt="" aria-hidden="true"></span>
+						<div>
+							<h4>Volunteer time off</h4>
+							<p>Support your community with time to volunteer.</p>
+						</div>
+					</article>
+					<article class="rfb_CareerBenefits__item">
+						<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/hybrid-work-model.svg" alt="" aria-hidden="true"></span>
+						<div>
+							<h4>Hybrid work model</h4>
+							<p>Split time between the office and home.</p>
+						</div>
+					</article>
+				</div>
 			</div>
-			<div class="col-12">
-				<div class="ndl_Found_Value-2">
-					<div class="item">
-				        <img class="icon" src="assets/images/icons/take-time-off.svg">
-						<h3>Take time off when you need it, with unlimited time off</h3>
-						<!-- <p>As preferences vary, we aim for satisfaction with the outcomes only when you are content.</p> -->
-					</div>
-					<div class="item">
-				        <img class="icon" src="assets/images/icons/care-for-your-family.svg">
-						<h3>Care for your family with primary caregiver leave</h3>
-						<!-- <p>We consistently generate top-tier outcomes promptly, striving to present our finest work.</p> -->
-					</div>
-					<div class="item">
-				        <img class="icon" src="assets/images/icons/comprehensive-coverage.svg">
-						<h3>Comprehensive coverage across medical, dental, and vision insurance</h3>
-						<!-- <p>We refuse to settle for the ordinary and relentlessly pursue innovation.</p> -->
-					</div>
-					<div class="item">
-				        <img class="icon" src="assets/images/icons/competitive-compensation.svg">
-						<h3>Competitive compensation, 401(k), tuition assistance, HSA contribution</h3>
-						<!-- <p>As preferences vary, we aim for satisfaction with the outcomes only when you are content.</p> -->
-					</div>
-					<div class="item">
-				        <img class="icon" src="assets/images/icons/support-your-community.svg">
-						<h3>Support your community with volunteer time off</h3>
-						<!-- <p>As preferences vary, we aim for satisfaction with the outcomes only when you are content.</p> -->
-					</div>
-					<div class="item">
-				        <img class="icon" src="assets/images/icons/hybrid-work-model.svg">
-						<h3>Our hybrid work model allows our All-Stars to split time between the office and home.</h3>
-						<!-- <p>As preferences vary, we aim for satisfaction with the outcomes only when you are content.</p> -->
-					</div>
-					
+			<div class="col-12 col-lg-5">
+				<div class="rfb_CareerBenefits__gallery" aria-label="Rafiki team at work">
+					<img src="assets/images/career-bnr-1.png" alt="Colleagues working together around a laptop" loading="lazy">
+					<img src="assets/images/career-bnr-2.png" alt="Team member sharing ideas with a colleague" loading="lazy">
+					<img src="assets/images/career-bnr-3.png" alt="Colleague working on a laptop" loading="lazy">
+					<img src="assets/images/career-bnr-4.png" alt="Colleagues discussing work together" loading="lazy">
+					<img src="assets/images/career-bnr-5.png" alt="Cash being handled at a service counter" loading="lazy">
+					<img src="assets/images/career-value-4.png" alt="Team collaborating around a table" loading="lazy">
 				</div>
 			</div>
 		</div>
