@@ -18,7 +18,7 @@
 		<div class="row g-5 align-items-center">
 			<div class="col-12 col-lg-9 col-xl-8">
                 <!-- <span class="rfb_Highlighter">Our Mission</span> -->
-                <p class="rfb_Largepara">
+                <p class="rfb_Largepara rfb_ServiceIntro">
                     Rafiki Forex Bureau Limited provides <span class="rfb_Bluetext"><i>accessible, secure and reliable foreign exchange services</i></span> in Dar es Salaam and Zanzibar. Transactions are subject to applicable identification, due diligence, currency availability and regulatory requirements.
                 </p>
                 
@@ -136,7 +136,18 @@
 	</div>
 </section>
 <section class="rfb_ServiceTargetImage" aria-label="For Every Journey, Every Transaction">
-    <img src="<?=$url_path?>assets/images/service-every-journey-transaction-banner.jpeg" alt="For Every Journey, Every Transaction" loading="lazy">
+    <div class="rfb_ServiceTargetImage__visual">
+        <img src="<?=$url_path?>assets/images/service-every-journey-transaction-banner-v2.jpeg" alt="Traveler overlooking a city waterfront." loading="lazy">
+        <div class="rfb_ServiceTargetImage__composition">
+            <div class="rfb_ServiceTargetImage__branding">
+                <img class="rfb_ServiceTargetImage__logo" src="<?=$url_path?>assets/images/rafiki-logo.svg" alt="Rafiki">
+                <div class="rfb_ServiceTargetImage__message" aria-hidden="true">
+                    <h2>For Every Journey,<br>Every Transaction.</h2>
+                    <span class="rfb_ServiceTargetImage__line"></span>
+                </div>
+            </div>
+        </div>
+    </div>
 </section>
 
 <section class="rfb_HomeServices rfb_ServiceCustomerRange" aria-labelledby="rfbServiceCustomerRangeTitle">

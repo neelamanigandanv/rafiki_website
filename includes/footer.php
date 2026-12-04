@@ -25,9 +25,9 @@
                         <ul class="rfb_Footlist">
                             <li>Company</li>
                             <li><a href="<?=$url_path?>about.php">About</a></li>
-                            <li><a href="<?=$url_path?>contact.php">Contact Us</a></li>
+                            <li><a href="<?=$url_path?>csr.php">CSR</a></li>
+                            <li><a href="<?=$url_path?>resources.php">Insights</a></li>
                             <li><a href="<?=$url_path?>careers.php">Careers</a></li>
-                            <li><a href="<?=$url_path?>resources.php">Resources</a></li>
                         </ul>
                     </div>
                     <div class="col-6 col-lg-4">
@@ -65,10 +65,11 @@
                 <hr class="rfb_Footrow">
             </div>
             <div class="col-12 col-lg-6 text-center text-lg-start">
-                <p class="rfb_Rightreserv">© 2025 Rafiki All Rights Reserved</p>
+                <p class="rfb_Rightreserv">© 2027 Rafiki All Rights Reserved</p>
             </div>
-            <div class="col-12 col-lg-6 text-center text-lg-end">
-                <a class="rfb_Privacylink" href="privacy-policy.php">Privacy and Terms</a>
+            <div class="col-12 col-lg-6 d-flex flex-wrap justify-content-center justify-content-lg-end gap-3">
+                <a class="rfb_Privacylink" href="<?=$url_path?>privacy-policy.php">Privacy Policy</a>
+                <a class="rfb_Privacylink" href="<?=$url_path?>terms-and-conditions.php">Terms &amp; Conditions</a>
             </div>
         </div>
     </div>

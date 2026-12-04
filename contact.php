@@ -78,7 +78,7 @@
                                     <div class="form-check mb-4">
                                       <input class="form-check-input" type="checkbox" value="" id="privacyEnable" onchange="document.getElementById('submitButton').disabled = !this.checked;">
                                       <label class="form-check-label" for="privacyEnable">
-                                        I have read, understood and agree with the <a href="<?=$url_path?>privacy-policy" target="_blank">privacy and data processing policy</a>
+                                        I have read the <a href="<?=$url_path?>privacy-policy.php" target="_blank" rel="noopener">Privacy Policy</a>
                                       </label>
                                     </div>
                                 </div>

@@ -22,13 +22,141 @@
         <div class="row justify-content-between">
             <div class="col-12 col-lg-9 col-xl-8">
                 <!-- <span class="ndl_Highlighter">Our Mission</span> -->
-                <p class="rfb_Largepara">
+                <p class="rfb_Largepara rfb_HomeIntro__paragraph">
                     Through its innovative approach, Rafiki is redefining the world of currency trading by creating <span class="rfb_Bluetext"> <i>smarter, faster, and transparent</i></span> trading experiences that empower investors, brokers, and institutions to thrive in the dynamic global financial market.
                 </p>
             </div>
         </div>
     </div>
 </section>
+
+<section class="rfb_HomeServices rfb_HomeServices--light rfb_OfferScroll" id="rfbOfferScroll">
+	<div class="rfb_OfferScroll__pin">
+		<div class="container-fluid">
+			<div class="row justify-content-between mb-lg-32 rfb_HomeServicesIntro rfb_OfferScroll__head" id="rfbOfferScrollHead">
+				<div class="col-12 col-lg-5">
+					<h2 class="rfb_Customtitle">What We Offer</h2>
+				</div>
+				<div class="col-12 col-lg-6">
+					<p class="f-18 mb-20">Explore Rafiki's foreign exchange, agency banking and advisory services. All transactions are subject to applicable identification, due diligence, currency availability and regulatory requirements.</p>
+					<!-- <a class="btn rfb_Border_Custombtn" href="#">View all</a> -->
+				</div>
+			</div>
+		</div>
+		<div class="rfb_OfferScroll__track" id="rfbOfferScrollTrack">
+			<div class="rfb_OfferScroll__item">
+				<a class="rfb_Servicecard__link" href="services.php#service-post-intro" aria-label="Explore Corporate Forex Account-to-Account">
+					<div class="rfb_Servicecard h-100">
+						<img class="rfb_Servicecard__image" src="assets/images/corprate%20forex%20account-to-account.svg" alt="Corporate forex account-to-account service illustration" width="630" height="371">
+						<div class="rfb_Servicecard__content">
+							<h3>Corporate Forex Account-to-Account</h3>
+							<p>Direct foreign currency buying and selling between eligible corporate accounts.</p>
+							<span class="rfb_Servicecard__action">Explore service <span aria-hidden="true">&rarr;</span></span>
+						</div>
+					</div>
+				</a>
+			</div>
+			<div class="rfb_OfferScroll__item">
+				<a class="rfb_Servicecard__link" href="services.php#service-post-0" aria-label="Explore Cash at the Counter">
+					<div class="rfb_Servicecard h-100">
+						<img class="rfb_Servicecard__image" src="assets/images/cash-at-customer.svg" alt="Cash at the counter service illustration" width="631" height="381">
+						<div class="rfb_Servicecard__content">
+							<h3>Cash at the Counter</h3>
+							<p>Foreign currency exchange for tourists and other eligible visitors at our branches.</p>
+							<span class="rfb_Servicecard__action">Explore service <span aria-hidden="true">&rarr;</span></span>
+						</div>
+					</div>
+				</a>
+			</div>
+			<div class="rfb_OfferScroll__item">
+				<a class="rfb_Servicecard__link" href="services.php#service-post-2" aria-label="Explore Digital and Cash Currency Exchange">
+					<div class="rfb_Servicecard h-100">
+						<img class="rfb_Servicecard__image" src="assets/images/digital-cash-%20currency-exchange.svg" alt="Digital and cash currency exchange service illustration" width="631" height="380">
+						<div class="rfb_Servicecard__content">
+							<h3>Digital and Cash Currency Exchange</h3>
+							<p>Currency exchange options for local residents and business customers.</p>
+							<span class="rfb_Servicecard__action">Explore service <span aria-hidden="true">&rarr;</span></span>
+						</div>
+					</div>
+				</a>
+			</div>
+			<div class="rfb_OfferScroll__item">
+				<a class="rfb_Servicecard__link" href="services.php#service-post-1" aria-label="Explore Agency Banking (Wakala)">
+					<div class="rfb_Servicecard h-100">
+						<img class="rfb_Servicecard__image" src="assets/images/agency-banking-wakala%201.svg" alt="Agency banking Wakala service illustration" width="631" height="381">
+						<div class="rfb_Servicecard__content">
+							<h3>Agency Banking (Wakala)</h3>
+							<p>Agency banking services available through Rafiki branches.</p>
+							<span class="rfb_Servicecard__action">Explore service <span aria-hidden="true">&rarr;</span></span>
+						</div>
+					</div>
+				</a>
+			</div>
+			<div class="rfb_OfferScroll__item">
+				<a class="rfb_Servicecard__link" href="services.php#service-post-3" aria-label="Explore Foreign Exchange Advisory">
+					<div class="rfb_Servicecard h-100">
+						<img class="rfb_Servicecard__image" src="assets/images/foreign-exchange-advisory%201.svg" alt="Foreign exchange advisory service illustration" width="631" height="381">
+						<div class="rfb_Servicecard__content">
+							<h3>Foreign Exchange Advisory</h3>
+							<p>Corporate relationship support and assistance with transaction enquiries.</p>
+							<span class="rfb_Servicecard__action">Explore service <span aria-hidden="true">&rarr;</span></span>
+						</div>
+					</div>
+				</a>
+			</div>
+			<div class="rfb_OfferScroll__item">
+				<a class="rfb_Servicecard__link" href="services.php#service-post-4" aria-label="Explore Proposed Services">
+					<div class="rfb_Servicecard h-100">
+						<img class="rfb_Servicecard__image" src="assets/images/proposed-services%20.svg" alt="Proposed services illustration" width="631" height="380">
+						<div class="rfb_Servicecard__content">
+							<h3>Proposed Services</h3>
+							<p>Payment Service Provider, Forex Travel Card and Bank Assurance services are coming soon, subject to regulatory approval.</p>
+							<span class="rfb_Servicecard__action">Explore service <span aria-hidden="true">&rarr;</span></span>
+						</div>
+					</div>
+				</a>
+			</div>
+		</div>
+	</div>
+</section>
+<script>
+(function(){
+	var sec=document.getElementById('rfbOfferScroll'),track=document.getElementById('rfbOfferScrollTrack'),head=document.getElementById('rfbOfferScrollHead');
+	if(!sec||!track||!head) return;
+	var mq=window.matchMedia('(max-width:760px)'),rm=window.matchMedia('(prefers-reduced-motion:reduce)');
+	var T=0,startX=0,ticking=false;
+	function pinned(){return !(mq.matches||rm.matches)}
+	function measure(){
+		sec.classList.toggle('is-static',!pinned());
+		if(!pinned()){sec.style.height='';track.style.transform='';return}
+		var pinW=sec.clientWidth;
+		var first=track.firstElementChild;
+		var styles=getComputedStyle(track);
+		var padLeft=parseFloat(styles.paddingLeft)||0;
+		startX=Math.max(0,(pinW-first.offsetWidth)/2-padLeft);
+		var endShift=Math.max(0,track.scrollWidth - pinW);
+		T=startX+endShift;
+		sec.style.height=(window.innerHeight+T)+'px';
+		update();
+	}
+	function update(){
+		ticking=false;
+		if(!pinned())return;
+		var top=sec.getBoundingClientRect().top;
+		var p=Math.min(1,Math.max(0,-top/Math.max(T,1)));
+		track.style.transform='translate3d('+(startX-p*T).toFixed(1)+'px,0,0)';
+	}
+	window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update)}},{passive:true});
+	window.addEventListener('resize',measure);
+	if(mq.addEventListener) mq.addEventListener('change',measure);
+	if('IntersectionObserver' in window){
+		var io=new IntersectionObserver(function(es){es.forEach(function(e){head.classList.toggle('is-in',e.isIntersecting)})},{threshold:0.5});
+		io.observe(head);
+	}else{head.classList.add('is-in')}
+	measure();
+	window.addEventListener('load',measure);
+})();
+</script>
 
 <section class="bg-fffbf5 position-relative rfb_HomeTrust">
     <div class="container-fluid">
@@ -73,97 +201,14 @@
                 </ul>
             </div>
             <div class="col-12 col-lg-6">
-                <img class="img-fluid" src="assets/images/agency-trust.png">
+                <div class="rfb_HomeTrust__visual">
+                    <img class="img-fluid" src="assets/images/trust-section2.svg">
+                    <p class="rfb_HomeTrust__tagline">
+                        <span>Your Trust. Our Priority.</span>
+                        <span class="rfb_HomeTrust__taglineLine" aria-hidden="true"></span>
+                    </p>
+                </div>
             </div>
-        </div>
-    </div>
-</section>
-
-<section class="rfb_HomeServices">
-    <div class="container-fluid">
-        <div class="row justify-content-between mb-lg-32 rfb_HomeServicesIntro">
-            <div class="col-12 col-lg-6 col-xl-6">
-                
-                <h2 class="rfb_Customtitle">What We Offer</h2>
-                <p class="f-18 mb-20">Explore Rafiki's foreign exchange, agency banking and advisory services. All transactions are subject to applicable identification, due diligence, currency availability and regulatory requirements.</p>
-                <!-- <a class="btn rfb_Border_Custombtn" href="#">View all</a> -->
-            </div>
-            
-        </div>
-        <div class="row g-4">
-            <div class="col-12 col-md-6 col-lg-4">
-                <a class="rfb_Servicecard__link" href="services.php#service-post-intro" aria-label="Explore Corporate Forex Account-to-Account">
-                    <div class="rfb_Servicecard h-100">
-                        <img class="rfb_Servicecard__image" src="assets/images/service-buy.png" alt="">
-                        <div class="rfb_Servicecard__content">
-                            <h3>Corporate Forex Account-to-Account</h3>
-                            <p>Direct foreign currency buying and selling between eligible corporate accounts.</p>
-                            <span class="rfb_Servicecard__action">Explore service <span aria-hidden="true">&rarr;</span></span>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="col-12 col-md-6 col-lg-4">
-                <a class="rfb_Servicecard__link" href="services.php#service-post-0" aria-label="Explore Cash at the Counter">
-                    <div class="rfb_Servicecard h-100">
-                        <img class="rfb_Servicecard__image" src="assets/images/service-sell.png" alt="">
-                        <div class="rfb_Servicecard__content">
-                            <h3>Cash at the Counter</h3>
-                            <p>Foreign currency exchange for tourists and other eligible visitors at our branches.</p>
-                            <span class="rfb_Servicecard__action">Explore service <span aria-hidden="true">&rarr;</span></span>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="col-12 col-md-6 col-lg-4">
-                <a class="rfb_Servicecard__link" href="services.php#service-post-2" aria-label="Explore Digital and Cash Currency Exchange">
-                    <div class="rfb_Servicecard h-100">
-                        <img class="rfb_Servicecard__image" src="assets/images/regulated-secure.png" alt="">
-                        <div class="rfb_Servicecard__content">
-                            <h3>Digital and Cash Currency Exchange</h3>
-                            <p>Currency exchange options for local residents and business customers.</p>
-                            <span class="rfb_Servicecard__action">Explore service <span aria-hidden="true">&rarr;</span></span>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="col-12 col-md-6 col-lg-4">
-                <a class="rfb_Servicecard__link" href="services.php#service-post-1" aria-label="Explore Agency Banking (Wakala)">
-                    <div class="rfb_Servicecard h-100">
-                        <img class="rfb_Servicecard__image" src="assets/images/bank-agency.png" alt="">
-                        <div class="rfb_Servicecard__content">
-                            <h3>Agency Banking (Wakala)</h3>
-                            <p>Agency banking services available through Rafiki branches.</p>
-                            <span class="rfb_Servicecard__action">Explore service <span aria-hidden="true">&rarr;</span></span>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="col-12 col-md-6 col-lg-4">
-                <a class="rfb_Servicecard__link" href="services.php#service-post-3" aria-label="Explore Foreign Exchange Advisory">
-                    <div class="rfb_Servicecard h-100">
-                        <img class="rfb_Servicecard__image" src="assets/images/expert-support.png" alt="">
-                        <div class="rfb_Servicecard__content">
-                            <h3>Foreign Exchange Advisory</h3>
-                            <p>Corporate relationship support and assistance with transaction enquiries.</p>
-                            <span class="rfb_Servicecard__action">Explore service <span aria-hidden="true">&rarr;</span></span>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="col-12 col-md-6 col-lg-4">
-                <a class="rfb_Servicecard__link" href="services.php#service-post-4" aria-label="Explore Proposed Services">
-                    <div class="rfb_Servicecard h-100">
-                        <img class="rfb_Servicecard__image" src="assets/images/global-network.webp" alt="">
-                        <div class="rfb_Servicecard__content">
-                            <h3>Proposed Services</h3>
-                            <p>Payment Service Provider, Forex Travel Card and Bank Assurance services are coming soon, subject to regulatory approval.</p>
-                            <span class="rfb_Servicecard__action">Explore service <span aria-hidden="true">&rarr;</span></span>
-                        </div>
-                    </div>
-                </a>
-            </div>
-
         </div>
     </div>
 </section>
@@ -176,77 +221,40 @@
                 <p class="f-18 mb-0">We compete not only on rates, but on the overall value we deliver to our customers.</p>
             </div>
         </div>
-        <div class="swiper rfb_AdvantageSlider" role="region" aria-roledescription="carousel" aria-label="Our competitive advantages">
-            <div class="swiper-wrapper">
-                <div class="swiper-slide">
-                    <article class="rfb_AdvantageSlide">
-                        <img src="assets/images/broker-trust.webp" alt="">
-                        <div class="rfb_AdvantageSlide__content">
-                            <h3>Trust Before Price</h3>
-                            <p>Transparent rates, clear transactions and full receipts help customers exchange with confidence.</p>
-                        </div>
-                    </article>
+        <div class="rfb_AdvantageGrid" aria-label="Our competitive advantages">
+            <article class="rfb_AdvantageSlide">
+                <img src="assets/images/trust%20before%20price.svg" alt="">
+                <div class="rfb_AdvantageSlide__content">
+                    <h3>Trust Before Price</h3>
                 </div>
-                <div class="swiper-slide">
-                    <article class="rfb_AdvantageSlide">
-                        <img src="assets/images/agency-trust.png" alt="">
-                        <div class="rfb_AdvantageSlide__content">
-                            <h3>Relationships, Not Just Walk-ins</h3>
-                            <p>We build long-term partnerships with hotels, tour operators, businesses and corporate clients.</p>
-                        </div>
-                    </article>
+            </article>
+            <article class="rfb_AdvantageSlide">
+                <img src="assets/images/relationship%2Cnot%20just%20walk%20in.svg" alt="">
+                <div class="rfb_AdvantageSlide__content">
+                    <h3>Relationships, Not Just Walk-ins</h3>
                 </div>
-                <div class="swiper-slide">
-                    <article class="rfb_AdvantageSlide">
-                        <img src="assets/images/be_smart_rock.webp" alt="">
-                        <div class="rfb_AdvantageSlide__content">
-                            <h3>Easy to Find and Contact</h3>
-                            <p>Customers can find and reach us through our branches, online presence, Google Maps, WhatsApp and support team.</p>
-                        </div>
-                    </article>
+            </article>
+            <article class="rfb_AdvantageSlide">
+                <img src="assets/images/easy%20to%20find%20and%20contact.svg" alt="">
+                <div class="rfb_AdvantageSlide__content">
+                    <h3>Easy to Find and Contact</h3>
                 </div>
-                <div class="swiper-slide">
-                    <article class="rfb_AdvantageSlide">
-                        <img src="assets/images/be_smart_rock.webp" alt="">
-                        <div class="rfb_AdvantageSlide__content">
-                            <h3>Consistent Service</h3>
-                            <p>Experienced banking professionals, efficient processes and attentive customer care at every touchpoint.</p>
-                        </div>
-                    </article>
+            </article>
+            <article class="rfb_AdvantageSlide">
+                <img src="assets/images/consistent%20service.svg" alt="">
+                <div class="rfb_AdvantageSlide__content">
+                    <h3>Consistent Service</h3>
                 </div>
-                <div class="swiper-slide">
-                    <article class="rfb_AdvantageSlide">
-                        <img src="assets/images/be_smart_rock.webp" alt="">
-                        <div class="rfb_AdvantageSlide__content">
-                            <h3>Local Knowledge</h3>
-                            <p>Our understanding of local and global foreign exchange markets helps us guide and advise customers.</p>
-                        </div>
-                    </article>
+            </article>
+            <article class="rfb_AdvantageSlide">
+                <img src="assets/images/local%20knowledge.svg" alt="">
+                <div class="rfb_AdvantageSlide__content">
+                    <h3>Local Knowledge</h3>
                 </div>
-            </div>
-        </div>
-        <div class="rfb_AdvantageControls" aria-label="Competitive advantage slider controls">
-            <div class="swiper-pagination rfb_AdvantagePagination"></div>
+            </article>
         </div>
     </div>
 </section>
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-    new Swiper(".rfb_AdvantageSlider", {
-        slidesPerView: 1,
-        slidesPerGroup: 1,
-        spaceBetween: 20,
-        pagination: {
-            el: ".rfb_AdvantagePagination",
-            clickable: true
-        },
-        breakpoints: {
-            768: { slidesPerView: 2 },
-            992: { slidesPerView: 3 }
-        }
-    });
-});
-</script>
 <section class="bg-fffbf5 rfb_HomeBlogs">
 	<div class="container-fluid">
 		<div class="row mb-32">
@@ -302,9 +310,9 @@ document.addEventListener("DOMContentLoaded", function () {
 			</div>
 			<div class="col-12 col-lg-6">
 				<div class="rfb_HomeCareerGallery">
-					<img class="rfb_HomeCareerGallery__image rfb_HomeCareerGallery__image--one" src="assets/images/career-value-1.png" alt="Rafiki team member working at a laptop" loading="lazy">
-					<img class="rfb_HomeCareerGallery__image rfb_HomeCareerGallery__image--two" src="assets/images/career-value-3.png" alt="Rafiki team member working on a tablet" loading="lazy">
-					<img class="rfb_HomeCareerGallery__image rfb_HomeCareerGallery__image--three" src="assets/images/a-diverse-global-team.png" alt="A diverse team collaborating at work" loading="lazy">
+					<img class="rfb_HomeCareerGallery__image rfb_HomeCareerGallery__image--one" src="assets/images/join-our-team1.svg" alt="Rafiki team member" loading="lazy">
+					<img class="rfb_HomeCareerGallery__image rfb_HomeCareerGallery__image--two" src="assets/images/join-our-team2.svg" alt="Rafiki team member" loading="lazy">
+					<img class="rfb_HomeCareerGallery__image rfb_HomeCareerGallery__image--three" src="assets/images/join-our%20team3.svg" alt="Rafiki team member" loading="lazy">
 				</div>
 			</div>
 		</div>

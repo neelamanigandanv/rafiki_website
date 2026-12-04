@@ -158,7 +158,7 @@
 							<i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
 						</button>
 					</div>
-					<div class="rfb_Ourteam_Slider" data-slides-desktop="4" data-slides-tablet="2.5" data-slides-tab-mob="1.8">
+					<div class="rfb_Ourteam_Slider" data-slides-desktop="3" data-slides-tablet="3" data-slides-tab-mob="1.8">
 				        <div class="swiper-wrapper">
 				            <div class="swiper-slide">
 				            	<article class="rfb_Team_Slide_Card" tabindex="0" aria-label="Mr Kalokora Ishengoma Bwesha, Chairman">
@@ -740,9 +740,9 @@
 			</div>
 			<div class="col-12 col-lg-6">
 				<div class="rfb_HomeCareerGallery">
-					<img class="rfb_HomeCareerGallery__image rfb_HomeCareerGallery__image--one" src="assets/images/career-value-1.png" alt="Rafiki team member working at a laptop" loading="lazy">
-					<img class="rfb_HomeCareerGallery__image rfb_HomeCareerGallery__image--two" src="assets/images/career-value-3.png" alt="Rafiki team member working on a tablet" loading="lazy">
-					<img class="rfb_HomeCareerGallery__image rfb_HomeCareerGallery__image--three" src="assets/images/a-diverse-global-team.png" alt="A diverse team collaborating at work" loading="lazy">
+					<img class="rfb_HomeCareerGallery__image rfb_HomeCareerGallery__image--one" src="assets/images/join-our-team1.svg" alt="Rafiki team member" loading="lazy">
+					<img class="rfb_HomeCareerGallery__image rfb_HomeCareerGallery__image--two" src="assets/images/join-our-team2.svg" alt="Rafiki team member" loading="lazy">
+					<img class="rfb_HomeCareerGallery__image rfb_HomeCareerGallery__image--three" src="assets/images/join-our%20team3.svg" alt="Rafiki team member" loading="lazy">
 				</div>
 			</div>
 		</div>

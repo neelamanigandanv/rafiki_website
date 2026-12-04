@@ -32,10 +32,12 @@
     <link rel="stylesheet" href="<?=$url_path?>assets/css/style.css?v=<?=filemtime(__DIR__ . '/../assets/css/style.css')?>">
 
 
-<nav class="navbar navbar-expand-lg rfb_Navbar_Main fixed-top">
+<?php $rfb_nav_light = in_array(basename($_SERVER['PHP_SELF']), ['privacy-policy.php', 'terms-and-conditions.php']); ?>
+<nav class="navbar navbar-expand-lg rfb_Navbar_Main fixed-top<?= $rfb_nav_light ? ' rfb_Navbar_Main--light' : '' ?>">
   <div class="container-fluid">
     <a class="navbar-brand" href="<?=$url_path?>index.php">
-      <img class="img-fluid" src="<?=$url_path?>assets/images/rafiki-logo.svg">
+      <img class="img-fluid rfb_Navbar_Main__logo rfb_Navbar_Main__logo--light-bg" src="<?=$url_path?>assets/images/rafiki-logo-dark.svg" alt="Rafiki">
+      <img class="img-fluid rfb_Navbar_Main__logo rfb_Navbar_Main__logo--dark-bg" src="<?=$url_path?>assets/images/rafiki-logo.svg" alt="Rafiki">
     </a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
@@ -118,10 +120,13 @@
           <a class="nav-link" href="<?=$url_path?>services.php">Services</a>
         </li>
         <li class="nav-item">
+          <a class="nav-link" href="<?=$url_path?>csr.php">CSR</a>
+        </li>
+        <li class="nav-item">
           <a class="nav-link" href="<?=$url_path?>careers.php">Careers</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="<?=$url_path?>resources.php">Resources</a>
+          <a class="nav-link" href="<?=$url_path?>resources.php">Insights</a>
         </li>
       </ul>
           <a class="nav-link-button" href="<?=$url_path?>contact.php"> Contact Us</a>
