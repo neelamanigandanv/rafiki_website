@@ -24,7 +24,7 @@
                     <div class="col-6 col-lg-4">
                         <ul class="rfb_Footlist">
                             <li>Company</li>
-                            <li><a href="<?=$url_path?>about.php">About Us</a></li>
+                            <li><a href="<?=$url_path?>about.php">About</a></li>
                             <li><a href="<?=$url_path?>contact.php">Contact Us</a></li>
                             <li><a href="<?=$url_path?>careers.php">Careers</a></li>
                             <li><a href="<?=$url_path?>resources.php">Resources</a></li>

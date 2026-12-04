@@ -170,6 +170,43 @@ h1, h2, h3, h4, h5, h6, h1 span, h2 span, h3 span, h4 span, h5 span, h6 span{
 	}
 }
 
+@media (max-width: 991.98px) {
+	.rfb_Navbar_Main .navbar-nav .nav-link{
+		color: #151515;
+	}
+	.rfb_Navbar_Main .navbar-nav .nav-link:hover,
+	.rfb_Navbar_Main .navbar-nav .nav-link:focus-visible{
+		color: #8A7333;
+	}
+	.rfb_Navbar_Main .nav-link-button{
+		display: inline-block;
+		color: #151515;
+		border-color: #8A7333;
+	}
+	.rfb_Navbar_Main .nav-link-button:hover,
+	.rfb_Navbar_Main .nav-link-button:focus-visible{
+		background-color: #8A7333;
+		border-color: #8A7333;
+		color: #fff !important;
+	}
+	.rfb_Navbar_Main.sticky .navbar-nav .nav-link,
+	.rfb_Navbar_Main.sticky .nav-link-button{
+		color: #fff;
+	}
+	.rfb_Navbar_Main.sticky .nav-link-button{
+		border-color: #fff;
+	}
+	.rfb_Navbar_Main.sticky .navbar-toggler-icon{
+		filter: invert(1);
+	}
+	.rfb_Navbar_Main.sticky .nav-link-button:hover,
+	.rfb_Navbar_Main.sticky .nav-link-button:focus-visible{
+		background-color: #fff;
+		border-color: #fff;
+		color: #151515 !important;
+	}
+}
+
 section{
 	padding: 40px 4px;
 	overflow: clip;
@@ -836,7 +873,7 @@ p.f-18{
 	outline: 3px solid #fff !important;
 	outline-offset: 4px;
 }
-@media (hover: none){
+@media (hover: none) and (max-width: 991.98px){
 	.rfb_HomeServices .rfb_Servicecard p{
 		max-height: 120px;
 		margin-bottom: 4px;

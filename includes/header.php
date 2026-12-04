@@ -112,7 +112,7 @@
           </ul>
         </li> -->
         <li class="nav-item">
-          <a class="nav-link" href="<?=$url_path?>about.php">About us</a>
+          <a class="nav-link" href="<?=$url_path?>about.php">About</a>
         </li>
         <li class="nav-item">
           <a class="nav-link" href="<?=$url_path?>services.php">Services</a>
