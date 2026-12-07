@@ -1,7 +1,7 @@
 <?php
  include 'includes/header.php'; ?>
 
-<section class="rfb_Blogbanner">
+<section class="rfb_Blogbanner rfb_InsightsHero">
 	<div class="container-fluid">
 		<div class="row g-5 align-items-center">
 			<div class="col-12 col-lg-6 order-lg-2">

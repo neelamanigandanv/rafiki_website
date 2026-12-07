@@ -144,23 +144,13 @@
 		</div>
 		<div class="row rfb_AboutTeamIntro justify-content-between">
 			<div class="col-12 col-lg-6">
-				<p class="mb-0">Experienced leaders guiding Rafiki Forex Bureau with integrity, compliance and customer focus.</p>
+				<p class="rfb_SectionIntro mb-0">Experienced leaders guiding Rafiki Forex Bureau with integrity, compliance and customer focus.</p>
 			</div>
 		</div>
 		<div class="row">
 			<div class="col-12">
-				<div class="swiper swiper1">
-					<div class="rfb_TeamControls" role="group" aria-label="Leadership profiles">
-						<button class="rfb_TeamNav rfb_TeamCarouselPrev" type="button" aria-label="Previous leaders">
-							<i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
-						</button>
-						<button class="rfb_TeamNav rfb_TeamCarouselNext" type="button" aria-label="Next leaders">
-							<i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-						</button>
-					</div>
-					<div class="rfb_Ourteam_Slider" data-slides-desktop="3" data-slides-tablet="3" data-slides-tab-mob="1.8">
-				        <div class="swiper-wrapper">
-				            <div class="swiper-slide">
+				<div class="rfb_TeamGrid" role="group" aria-label="Leadership profiles">
+				            <div class="rfb_TeamGrid__item">
 				            	<article class="rfb_Team_Slide_Card" tabindex="0" aria-label="Mr Kalokora Ishengoma Bwesha, Chairman">
 					            	<img src="assets/images/leader-kalokora-bwesha-portrait.jpg" alt="Portrait of Mr Kalokora Ishengoma Bwesha">
 					            	<div class="rfb_TeamTeaser" aria-hidden="true">
@@ -176,7 +166,7 @@
 					            	</div>
 					            </article>
 				            </div>
-				            <div class="swiper-slide">
+				            <div class="rfb_TeamGrid__item">
 				            	<article class="rfb_Team_Slide_Card" tabindex="0" aria-label="Dr Pramodh Menon V K, Managing Director">
 					            	<img src="assets/images/leader-pramodh-menon-portrait.jpg" alt="Portrait of Dr Pramodh Menon V K">
 					            	<div class="rfb_TeamTeaser" aria-hidden="true">
@@ -192,7 +182,7 @@
 					            	</div>
 					            </article>
 				            </div>
-				            <div class="swiper-slide">
+				            <div class="rfb_TeamGrid__item">
 				            	<article class="rfb_Team_Slide_Card" tabindex="0" aria-label="Mr Elibariki Huruma Aligawesa, Chief Account Officer">
 					            	<img src="assets/images/leader-elibariki-aligawesa-portrait.jpg" alt="Portrait of Mr Elibariki Huruma Aligawesa">
 					            	<div class="rfb_TeamTeaser" aria-hidden="true">
@@ -208,7 +198,7 @@
 					            	</div>
 					            </article>
 				            </div>
-				            <div class="swiper-slide">
+				            <div class="rfb_TeamGrid__item">
 				            	<article class="rfb_Team_Slide_Card" tabindex="0" aria-label="Ms Shazin Jaffer, AGM and Head of Operations">
 					            	<img src="assets/images/leader-shazin-jaffer-portrait.jpg" alt="Portrait of Ms Shazin Jaffer">
 					            	<div class="rfb_TeamTeaser" aria-hidden="true">
@@ -224,7 +214,7 @@
 					            	</div>
 					            </article>
 				            </div>
-				            <div class="swiper-slide">
+				            <div class="rfb_TeamGrid__item">
 				            	<article class="rfb_Team_Slide_Card" tabindex="0" aria-label="Ms Nazina Shariff, Branch Manager, Dar es Salaam">
 					            	<img src="assets/images/leader-nazina-shariff-portrait.jpg" alt="Portrait of Ms Nazina Shariff">
 					            	<div class="rfb_TeamTeaser" aria-hidden="true">
@@ -240,7 +230,7 @@
 					            	</div>
 					            </article>
 				            </div>
-				            <div class="swiper-slide">
+				            <div class="rfb_TeamGrid__item">
 				            	<article class="rfb_Team_Slide_Card" tabindex="0" aria-label="Mr Juhudi Athumani, Branch Manager, Zanzibar">
 					            	<img src="assets/images/leader-juhudi-athumani-portrait.jpg" alt="Portrait of Mr Juhudi Athumani">
 					            	<div class="rfb_TeamTeaser" aria-hidden="true">
@@ -256,8 +246,6 @@
 					            	</div>
 					            </article>
 				            </div>
-				        </div>
-				    </div>
 				</div>
 			</div>
 		</div>
@@ -271,7 +259,7 @@
 				<h2 class="rfb_Customtitle mb-32 mb-lg-32">Disrupting the forex <br> status quo.</h2>
 			</div>
 			<div class="col-12 col-lg-6 col-xl-6">
-					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
+					<p class="rfb_SectionIntro">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
 
 					<div class="accordion accordion-flush" id="accordionFlushExample">
 	                  <div class="accordion-item">
@@ -670,63 +658,6 @@
 	</div>
 </section>
 
-<section class="rfb_CsrSection">
-	<div class="container-fluid">
-		<div class="row mb-32">
-			<div class="col-12 col-lg-8">
-				<h2 class="rfb_Customtitle mb-20">Corporate Social Responsibility</h2>
-				<p class="f-18 mb-0">We believe in giving back to the communities we serve. Our CSR initiatives focus on:</p>
-			</div>
-		</div>
-		<div class="row g-1 rfb_CsrMosaic">
-			<div class="col-12 col-lg-6">
-				<article class="rfb_CsrCard rfb_CsrCard--large">
-					<img src="assets/images/career-value-1.png" alt="A young woman studying and writing notes while using a laptop">
-					<span class="rfb_CsrCardIcon" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></span>
-					<div class="rfb_CsrCardContent">
-						<h3>Education</h3>
-						<p>Supporting learning and skills development in local communities.</p>
-					</div>
-				</article>
-			</div>
-			<div class="col-12 col-lg-6">
-				<div class="row g-1">
-					<div class="col-12">
-						<article class="rfb_CsrCard rfb_CsrCard--wide">
-							<img src="assets/images/value-empowerment.png" alt="Young people working together on a project">
-							<span class="rfb_CsrCardIcon" aria-hidden="true"><i class="fa-solid fa-children"></i></span>
-							<div class="rfb_CsrCardContent">
-								<h3>Youth Empowerment</h3>
-								<p>Creating opportunities for a brighter future.</p>
-							</div>
-						</article>
-					</div>
-					<div class="col-12 col-sm-6">
-						<article class="rfb_CsrCard rfb_CsrCard--small rfb_CsrCard--environment">
-							<img src="assets/images/csr-environment.jpg" alt="Hands holding a young seedling">
-							<span class="rfb_CsrCardIcon" aria-hidden="true"><i class="fa-solid fa-seedling"></i></span>
-							<div class="rfb_CsrCardContent">
-								<h3>Environmental Sustainability</h3>
-								<p>Promoting responsible business practices and a cleaner environment.</p>
-							</div>
-						</article>
-					</div>
-					<div class="col-12 col-sm-6">
-						<article class="rfb_CsrCard rfb_CsrCard--small">
-							<img src="assets/images/value-teams.png" alt="Colleagues collaborating around a table">
-							<span class="rfb_CsrCardIcon" aria-hidden="true"><i class="fa-solid fa-hands-holding-circle"></i></span>
-							<div class="rfb_CsrCardContent">
-								<h3>Community Support</h3>
-								<p>Partnering in social and humanitarian initiatives.</p>
-							</div>
-						</article>
-					</div>
-				</div>
-			</div>
-		</div>
-	</div>
-</section>
-
 <section class="rfb_HomeCareer">
 	<div class="container-fluid">
 		<div class="row align-items-center justify-content-between g-5">
@@ -740,9 +671,7 @@
 			</div>
 			<div class="col-12 col-lg-6">
 				<div class="rfb_HomeCareerGallery">
-					<img class="rfb_HomeCareerGallery__image rfb_HomeCareerGallery__image--one" src="assets/images/join-our-team1.svg" alt="Rafiki team member" loading="lazy">
-					<img class="rfb_HomeCareerGallery__image rfb_HomeCareerGallery__image--two" src="assets/images/join-our-team2.svg" alt="Rafiki team member" loading="lazy">
-					<img class="rfb_HomeCareerGallery__image rfb_HomeCareerGallery__image--three" src="assets/images/join-our%20team3.svg" alt="Rafiki team member" loading="lazy">
+					<img class="rfb_HomeCareerGallery__image" src="assets/images/career-section.svg" alt="Rafiki team collaborating at work" loading="lazy">
 				</div>
 			</div>
 		</div>

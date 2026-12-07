@@ -75,8 +75,7 @@ h1, h2, h3, h4, h5, h6, h1 span, h2 span, h3 span, h4 span, h5 span, h6 span{
 	color: #dddddd;
 }
 .nav-link-button:hover {
-	background-color: #fffbf5;
-	color: #000 !important;
+	background-color: transparent;
 }
 .nav-link-button:hover img{
 	transform: rotate(36deg);
@@ -183,7 +182,10 @@ h1, h2, h3, h4, h5, h6, h1 span, h2 span, h3 span, h4 span, h5 span, h6 span{
 		color: #151515;
 		border-color: #8A7333;
 	}
-	.rfb_Navbar_Main .nav-link-button:hover,
+	.rfb_Navbar_Main .nav-link-button:hover{
+		background-color: transparent;
+		border-color: #8A7333;
+	}
 	.rfb_Navbar_Main .nav-link-button:focus-visible{
 		background-color: #8A7333;
 		border-color: #8A7333;
@@ -199,7 +201,10 @@ h1, h2, h3, h4, h5, h6, h1 span, h2 span, h3 span, h4 span, h5 span, h6 span{
 	.rfb_Navbar_Main.sticky .navbar-toggler-icon{
 		filter: invert(1);
 	}
-	.rfb_Navbar_Main.sticky .nav-link-button:hover,
+	.rfb_Navbar_Main.sticky .nav-link-button:hover{
+		background-color: transparent;
+		border-color: #fff;
+	}
 	.rfb_Navbar_Main.sticky .nav-link-button:focus-visible{
 		background-color: #fff;
 		border-color: #fff;
@@ -222,7 +227,7 @@ section{
 	font-weight: 500;
 }
 .rfb_HomeTrust{
-	padding-top: 20px;
+	padding-top: 80px;
 }
 .rfb_HomeTrust__visual{
 	position: relative;
@@ -233,31 +238,6 @@ section{
 	height: 520px;
 	object-fit: cover;
 	border-radius: 10px;
-}
-.rfb_HomeTrust__tagline{
-	position: absolute;
-	right: 20px;
-	bottom: 20px;
-	display: flex;
-	flex-direction: column;
-	align-items: stretch;
-	gap: 6px;
-	width: max-content;
-	max-width: calc(100% - 40px);
-	margin: 0;
-	color: #d21034;
-	font-size: clamp(18px, 2.4vw, 30px);
-	font-weight: 700;
-	line-height: 1.2;
-	text-align: right;
-	text-shadow: 0 2px 6px rgba(0, 0, 0, .8);
-}
-.rfb_HomeTrust__taglineLine{
-	display: block;
-	align-self: center;
-	width: calc(100% - 16px);
-	height: 4px;
-	background-color: #FFCC00;
 }
 .rfb_Homebanner{
 	min-height: 100vh;
@@ -497,10 +477,14 @@ p.f-18{
 	color: #d21034;
 }
 .rfb_Customtitle{
-	font-size: 24px;
-	line-height: 32px;
-	font-weight: 500;
+	font-size: 36px;
+	line-height: 48px;
+	font-weight: 600;
 	text-transform: capitalize;
+}
+.rfb_Customtitle + p,
+.rfb_SectionIntro{
+	font-size: 20px;
 }
 .rfb_Valuedelivertab{
 	flex-direction: column;
@@ -595,14 +579,20 @@ p.f-18{
 .bg-fffbf5.rfb_HomeBlogs{
 	background-color: #FFFBF5;
 	color: #151220;
+	padding-top: clamp(72px, 8svh, 92px);
 }
 .rfb_HomeBlogs .rfb_Customtitle{
 	color: #151220;
 }
+.rfb_HomeFooterCta{
+	min-height: 440px;
+	padding-top: 60px;
+	padding-bottom: 60px;
+}
 .rfb_HomeFooterCta__title{
 	margin-bottom: 12px;
 	color: #fff;
-	font-weight: 700;
+	font-weight: 600;
 }
 .rfb_HomeFooterCta__copy{
 	max-width: 520px;
@@ -627,16 +617,31 @@ p.f-18{
 	flex-direction: column;
 	height: 100%;
 	color: #151220;
+	border-radius: 10px;
+}
+.rfb_HomeBlogs__intro{
+	display: -webkit-box;
+	max-width: 600px;
+	margin-bottom: 0;
+	overflow: hidden;
+	color: #151220;
+	font-size: 16px;
+	line-height: 1.5;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
 }
 .rfb_HomeBlogs .rfb_NewsCard__imageStage{
 	display: flex;
 	align-items: flex-end;
 	height: 420px;
 	margin-bottom: 18px;
+	overflow: hidden;
+	border-radius: 10px;
 }
 .rfb_HomeBlogs .rfb_NewsCard__imageStage img{
 	display: block;
 	width: 100%;
+	border-radius: 10px;
 	object-fit: cover;
 }
 .rfb_HomeBlogs .rfb_NewsCard--short img{
@@ -655,10 +660,14 @@ p.f-18{
 	line-height: 1.45;
 }
 .rfb_HomeBlogs .rfb_NewsCard p{
+	display: -webkit-box;
 	margin-bottom: 16px;
+	overflow: hidden;
 	color: #151220;
 	font-size: 15px;
 	line-height: 1.55;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
 }
 .rfb_HomeBlogs .rfb_NewsCard__link{
 	display: inline-flex;
@@ -719,6 +728,18 @@ p.f-18{
 .rfb_ServiceNews .rfb_NewsCard__link{
 	color: #151220;
 }
+.rfb_ServiceNews .rfb_NewsCard{
+	border-radius: 10px;
+}
+.rfb_ServiceNews .rfb_NewsCard__imageStage img{
+	border-radius: 10px;
+}
+@media (min-width: 576px){
+	.rfb_HomeFooterCta{
+		padding-top: 100px;
+		padding-bottom: 100px;
+	}
+}
 	.rfb_HomeCareer{
 		overflow: hidden;
 		background: #fff;
@@ -726,16 +747,16 @@ p.f-18{
 	.rfb_HomeCareer h2{
 		margin-bottom: 20px;
 		color: #151220;
-		font-size: 24px;
-		line-height: 32px;
-		font-weight: 500;
+		font-size: 36px;
+		line-height: 48px;
+		font-weight: 600;
 		text-transform: capitalize;
 	}
 	.rfb_HomeCareer p{
 		max-width: 520px;
 		margin-bottom: 16px;
 		color: #22273c;
-		font-size: 17px;
+		font-size: 20px;
 		line-height: 1.65;
 	}
 	.rfb_HomeCareer__row{
@@ -769,49 +790,15 @@ p.f-18{
 		transform: translateX(4px);
 	}
 	.rfb_HomeCareerGallery{
-		display: grid;
-		grid-template-columns: repeat(3, minmax(0, 1fr));
-		align-items: start;
-		gap: 16px;
-		height: 530px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
 	}
 	.rfb_HomeCareerGallery__image{
 		display: block;
 		width: 100%;
-		object-fit: cover;
-	}
-	.rfb_HomeCareerGallery__image--one{
-		height: 330px;
-		margin-top: 65px;
+		height: auto;
 		border-radius: 10px;
-		overflow: hidden;
-	}
-	.rfb_HomeCareerGallery__image--two{
-		height: 420px;
-		margin-top: 110px;
-		border-radius: 10px;
-		overflow: hidden;
-	}
-	.rfb_HomeCareerGallery__image--three{
-		height: 390px;
-		border-radius: 10px;
-		overflow: hidden;
-	}
-	@media (max-width: 991.98px){
-		.rfb_HomeCareerGallery{
-			height: 420px;
-		}
-		.rfb_HomeCareerGallery__image--one{
-			height: 270px;
-			margin-top: 48px;
-		}
-		.rfb_HomeCareerGallery__image--two{
-			height: 360px;
-			margin-top: 60px;
-		}
-		.rfb_HomeCareerGallery__image--three{
-			height: 330px;
-		}
 	}
 	@media (max-width: 575.98px){
 		.rfb_HomeCareer h2{
@@ -822,21 +809,6 @@ p.f-18{
 		}
 		.rfb_HomeCareer__row{
 			row-gap: 12px;
-		}
-		.rfb_HomeCareerGallery{
-			gap: 8px;
-			height: 290px;
-		}
-		.rfb_HomeCareerGallery__image--one{
-			height: 190px;
-			margin-top: 16px;
-		}
-		.rfb_HomeCareerGallery__image--two{
-			height: 250px;
-			margin-top: 20px;
-		}
-		.rfb_HomeCareerGallery__image--three{
-			height: 220px;
 		}
 	}
 	@media (prefers-reduced-motion: reduce){
@@ -857,8 +829,7 @@ p.f-18{
 	text-decoration: none;
 }
 .rfb_HomeServices .rfb_Servicecard__content h3,
-.rfb_HomeServices .rfb_Servicecard__content p,
-.rfb_HomeServices .rfb_Servicecard__content .rfb_Servicecard__action{
+.rfb_HomeServices .rfb_Servicecard__content p{
 	color: #fff;
 }
 .rfb_HomeServices .rfb_Servicecard{
@@ -872,9 +843,9 @@ p.f-18{
 	position: relative;
 	display: block;
 	min-height: 0;
-	aspect-ratio: 5 / 6; /* matches image size; use 4/5 (and new 4:5 art) if you want a taller card with no crop */
+	aspect-ratio: 3 / 4;
 	background: #2a2a24;
-	border-radius: 12px;
+	border-radius: 24px;
 	overflow: hidden;
 }
 .rfb_HomeServices .rfb_Servicecard__image{
@@ -896,7 +867,8 @@ p.f-18{
 	height: 100%;
 	margin: 0;
 	padding: 0;
-	object-fit: cover; /* full image visible because card aspect-ratio matches image */
+	border-radius: inherit;
+	object-fit: cover;
 	object-position: center;
 	background: #2a2a24;
 }
@@ -945,18 +917,6 @@ p.f-18{
 	transform: translateY(8px);
 	transition: max-height .35s ease, opacity .25s ease, transform .25s ease, margin .25s ease;
 }
-.rfb_HomeServices .rfb_Servicecard__action{
-	display: inline-flex;
-	align-items: center;
-	gap: 8px;
-	margin-top: 12px;
-	font-size: 14px;
-	font-weight: 600;
-}
-.rfb_HomeServices--light .rfb_Servicecard__action{
-	margin-top: 12px;
-	padding-top: 0;
-}
 .rfb_HomeServices--light .rfb_Servicecard h3{
 	margin: 0;
 }
@@ -964,13 +924,9 @@ p.f-18{
 	display: none;
 	margin: 0;
 }
-.rfb_HomeServices--light .rfb_Servicecard__link:hover .rfb_Servicecard p,
 .rfb_HomeServices--light .rfb_Servicecard__link:focus-visible .rfb_Servicecard p{
 	display: block;
 	margin-top: 8px;
-}
-.rfb_HomeServices .rfb_Servicecard__action span{
-	transition: transform .25s ease;
 }
 .rfb_HomeServices .rfb_Servicecard__link:hover .rfb_Servicecard__image,
 .rfb_HomeServices .rfb_Servicecard__link:focus-visible .rfb_Servicecard__image{
@@ -987,10 +943,6 @@ p.f-18{
 	opacity: 1;
 	transform: translateY(0);
 }
-.rfb_HomeServices .rfb_Servicecard__link:hover .rfb_Servicecard__action span,
-.rfb_HomeServices .rfb_Servicecard__link:focus-visible .rfb_Servicecard__action span{
-	transform: translateX(4px);
-}
 .rfb_HomeServices .rfb_Servicecard__link:focus-visible{
 	outline: 3px solid #fff !important;
 	outline-offset: 4px;
@@ -1006,8 +958,7 @@ p.f-18{
 @media (prefers-reduced-motion: reduce){
 	.rfb_HomeServices .rfb_Servicecard__image,
 	.rfb_HomeServices .rfb_Servicecard::after,
-	.rfb_HomeServices .rfb_Servicecard p,
-	.rfb_HomeServices .rfb_Servicecard__action span{
+	.rfb_HomeServices .rfb_Servicecard p{
 		transition: none;
 	}
 }
@@ -1036,7 +987,7 @@ p.f-18{
 	flex: 0 0 calc((100% - 72px) / 4);
 	height: 430px;
 	overflow: hidden;
-	border-radius: 0;
+	border-radius: 10px;
 	background: #28231f;
 }
 .rfb_ServiceCustomerRange__card::after{
@@ -1235,7 +1186,7 @@ p.f-18{
 	margin: 0;
 	padding-bottom: 8px;
 	color: #5c5c5c;
-	font-size: 16px;
+	font-size: 20px;
 	line-height: 1.6;
 }
 .rfb_CareerBenefits__list{
@@ -1347,14 +1298,14 @@ p.f-18{
 .rfb_CareerWhy__intro .rfb_Customtitle{
 	max-width: 500px;
 	margin-bottom: 24px;
-	font-size: 28px;
-	line-height: 1.12;
+	font-size: 36px;
+	line-height: 48px;
 }
 .rfb_CareerWhy__intro p{
 	max-width: 500px;
 	margin: 0;
 	color: #000;
-	font-size: 17px;
+	font-size: 20px;
 	line-height: 1.6;
 }
 .rfb_CareerWhy__intro .rfb_Bluetext{
@@ -1496,6 +1447,13 @@ p.f-18{
 	grid-template-columns: repeat(4, minmax(0, 1fr));
 	grid-template-rows: repeat(2, minmax(210px, 1fr));
 	gap: 12px;
+}
+.rfb_AboutStoryHero,
+.rfb_AboutStoryMetric,
+.rfb_AboutStoryPortrait,
+.rfb_Team_Slide_Card,
+.rfb_BranchCard{
+	border-radius: 10px;
 }
 .rfb_AboutStoryHero{
 	position: relative;
@@ -1687,15 +1645,15 @@ p.f-18{
 	}
 }
 .rfb_PurposeSection{
-	background-color: #8A7333;
-	color: #FFF8E7;
+	background-color: transparent;
+	color: #151220;
 }
 .rfb_PurposeLayout{
 	width: 100%;
 }
 .rfb_PurposeHeader h2{
 	margin: 0;
-	color: #FFF8E7;
+	color: #151220;
 	font-size: 28px;
 	font-weight: 500;
 	line-height: 32px;
@@ -1711,12 +1669,19 @@ p.f-18{
 .rfb_PurposeImage{
 	min-width: 0;
 }
+.rfb_PurposeImage{
+	overflow: hidden;
+	border-radius: 10px;
+}
+.rfb_PurposeImage img{
+	border-radius: inherit;
+}
 .rfb_PurposePoint{
 	display: grid;
 	grid-template-columns: 24px minmax(0, 1fr);
 	gap: 24px;
 	padding: 14px 0;
-	border-bottom: 1px solid rgba(255, 254, 250, .55);
+	border-bottom: 1px solid rgba(21, 18, 32, .2);
 }
 .rfb_PurposePoint:first-child{
 	padding-top: 0;
@@ -1727,19 +1692,19 @@ p.f-18{
 }
 .rfb_PurposePoint > i{
 	margin-top: 4px;
-	color: #FFF8E7;
+	color: #151220;
 	font-size: 22px;
 }
 .rfb_PurposePoint h3{
 	margin: 0 0 6px;
-	color: #FFF8E7;
+	color: #151220;
 	font-size: 20px;
 	font-weight: 700;
 	line-height: 1.35;
 }
 .rfb_PurposePoint p{
 	margin: 0;
-	color: #FFF8E7;
+	color: #151220;
 	font-size: 16px;
 	font-weight: 400;
 	line-height: 1.55;
@@ -1787,6 +1752,9 @@ p.f-18{
 	display: grid;
 	grid-template-columns: repeat(5, minmax(0, 1fr));
 	gap: 20px;
+}
+.rfb_AdvantageIntro{
+	font-size: 20px;
 }
 .rfb_AdvantageSlide{
 	position: relative;
@@ -2036,7 +2004,7 @@ p.f-18{
 .rfb_CsrHero{
 	position: relative;
 	display: flex;
-	min-height: 560px;
+	min-height: 90vh;
 	align-items: center;
 	padding-top: 140px;
 	padding-bottom: 32px;
@@ -2059,7 +2027,7 @@ url("../images/career-banner.png") center 42% / cover no-repeat;
 	max-width: 520px;
 	margin: 0;
 	color: #fff;
-	font-size: 18px;
+	font-size: 20px;
 	line-height: 1.55;
 }
 .rfb_CsrIntro{
@@ -2078,24 +2046,24 @@ url("../images/career-banner.png") center 42% / cover no-repeat;
 	color: #020407;
 }
 .rfb_CsrIntro p{
-	margin: 0;
+	margin: 24px 0 0;
 	padding-left: 24px;
 	border-left: 2px solid #151220;
 	color: #50515a;
-	font-size: 15px;
+	font-size: 20px;
 	line-height: 1.7;
 }
 .rfb_CsrCommitment{
 	padding-top: 88px;
 	padding-bottom: 88px;
-	background: #8A7333;
-	color: #fff;
+	background: transparent;
+	color: #151220;
 }
 .rfb_CsrCommitment .row{
 	flex-direction: column;
-	align-items: center;
+	align-items: flex-start;
 	gap: 0 !important;
-	text-align: center;
+	text-align: left;
 }
 .rfb_CsrCommitment .row > div{
 	flex: 0 0 100%;
@@ -2104,32 +2072,23 @@ url("../images/career-banner.png") center 42% / cover no-repeat;
 }
 .rfb_CsrCommitment h2{
 	max-width: 820px;
-	margin: 0 auto;
-	color: #fff;
+	margin: 0;
+	color: #151220;
 	font-size: clamp(30px, 4vw, 42px);
 	font-weight: 600;
 	line-height: 1.35;
 }
-.rfb_CsrCommitment h2::after{
-	display: block;
-	width: 56px;
-	height: 3px;
-	margin: 24px auto 0;
-	border-radius: 2px;
-	background: #fff;
-	content: "";
-}
 .rfb_CsrCommitment p{
 	max-width: 760px;
-	margin: 24px auto 0;
-	color: rgba(255, 255, 255, .92);
-	font-size: 15px;
+	margin: 24px 0 0;
+	color: #50515a;
+	font-size: 20px;
 	line-height: 1.7;
 }
 .rfb_CsrPrograms{
 	padding-top: 64px;
 	padding-bottom: 72px;
-	background: #FFFBF5;
+	background: transparent;
 }
 .rfb_CsrProgramsHeading{
 	margin: 0 0 24px;
@@ -2140,7 +2099,7 @@ url("../images/career-banner.png") center 42% / cover no-repeat;
 	display: grid;
 	grid-template-columns: repeat(4, minmax(0, 1fr));
 	gap: 18px;
-	margin-bottom: 40px;
+	margin-bottom: 24px;
 	padding-bottom: 8px;
 	border-bottom: 0;
 }
@@ -2163,6 +2122,7 @@ url("../images/career-banner.png") center 42% / cover no-repeat;
 	border-bottom-color:#8A7333;
 	background: transparent;
 	color: #8A7333;
+	font-weight: 600;
 }
 .rfb_CsrTabs .nav-link:focus-visible{
 	outline: 2px solid #8A7333 !important;
@@ -2172,11 +2132,9 @@ url("../images/career-banner.png") center 42% / cover no-repeat;
 	display: block;
 }
 .rfb_CsrProgramCopy{
-	display: grid;
-	grid-template-columns: repeat(2, minmax(0, 1fr));
-	gap: 40px;
+	max-width: 760px;
 	margin-bottom: 24px;
-	padding-top: 24px;
+	padding-top: 8px;
 }
 .rfb_CsrProgramCopy h3{
 	margin: 0 0 16px;
@@ -2188,9 +2146,6 @@ url("../images/career-banner.png") center 42% / cover no-repeat;
 	color: #50515a;
 	font-size: 14px;
 	line-height: 1.65;
-}
-.rfb_CsrProgramCopy > p{
-	padding-top: 40px;
 }
 .rfb_CsrTabContent .tab-pane > img{
 	display: block;
@@ -2206,7 +2161,7 @@ url("../images/career-banner.png") center 42% / cover no-repeat;
 		margin-left: -12px;
 	}
 	.rfb_CsrHero{
-		min-height: 460px;
+		min-height: 90vh;
 		padding-top: 120px;
 		padding-bottom: 32px;
 	}
@@ -2229,13 +2184,6 @@ url("../images/career-banner.png") center 42% / cover no-repeat;
 	.rfb_CsrTabs .nav-link{
 		font-size: 13px;
 		line-height: 1.4;
-	}
-	.rfb_CsrProgramCopy{
-		grid-template-columns: 1fr;
-		gap: 16px;
-	}
-	.rfb_CsrProgramCopy > p{
-		padding-top: 0;
 	}
 	.rfb_CsrTabContent .tab-pane > img{
 		max-height: none;
@@ -2782,7 +2730,7 @@ footer{
 	color: #dddddd;
 }
 .rfb_Aboutbanner{
-	min-height: 80vh;
+	min-height: 90vh;
 	padding-top: 88px;
 	align-content: end;
 }
@@ -2853,9 +2801,9 @@ footer{
 	overflow: hidden;
 	width: 100%;
 	height: 420px;
-	border: 1px solid rgba(21, 18, 32, .08);
-	background: #fffbf5;
-	box-shadow: 0 12px 28px rgba(21, 18, 32, .2);
+	border: 8px solid #fff;
+	background: #fff;
+	box-shadow: 0 0 0 1px #e8e7ef, 0 12px 28px rgba(21, 18, 32, .16);
 }
 .rfb_Team_Slide_Card img{
 	position: absolute;
@@ -2865,6 +2813,7 @@ footer{
 	height: 100%;
 	max-width: none;
 	max-height: none;
+	border: 1px solid #e8e7ef;
 	object-fit: cover;
 	object-position: center 20%;
 	transition: transform .3s ease;
@@ -2883,14 +2832,31 @@ footer{
 	transition: opacity .25s ease, visibility .25s ease;
 }
 .rfb_AboutTeamIntro{
-	margin-bottom: 5px;
+	margin-bottom: 20px;
+}
+.rfb_TeamGrid{
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 24px;
+}
+.rfb_TeamGrid__item{
+	min-width: 0;
 }
 .rfb_AboutTeam{
 	padding-top: 64px;
 }
+@media (max-width: 991.98px){
+	.rfb_TeamGrid{
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
 @media (max-width: 575.98px){
 	.rfb_AboutTeam{
 		padding-top: 40px;
+	}
+	.rfb_TeamGrid{
+		grid-template-columns: minmax(0, 280px);
+		justify-content: center;
 	}
 }
 .infinite-slider .swiper-wrapper {
@@ -2911,7 +2877,7 @@ footer{
 	line-height: 1.25;
 }
 .rfb_Team_Design{
-	color: #f0a2b3;
+	color: #ffffff;
 	font-weight: 600;
 	font-size: 12px;
 	line-height: 1.35;
@@ -2954,11 +2920,6 @@ footer{
 .rfb_TeamNav.swiper-button-disabled{
 	opacity: .4;
 	cursor: not-allowed;
-}
-@media (max-width: 575.98px){
-	.rfb_Ourteam_Slider .swiper-slide{
-		width: 280px;
-	}
 }
 .rfb_Found_Value{
 	display: flex;
@@ -3286,18 +3247,20 @@ footer{
 	height: 100%;
 	padding: 30px;
 	border: 1px solid #e8e2d9;
-	border-radius: 0;
+	border-radius: 10px;
 	background-color: #fff;
 	box-shadow: 0 12px 32px rgba(21, 18, 32, .06);
 }
 .rfb_ContactForm{
 	width: 100%;
+	border-radius: 10px;
 }
 .rfb_ContactForm .form-control,
 .rfb_ContactForm .form-select{
-	border: 1px solid #dedede;
-	border-radius: 6px;
-	background-color: #fff !important;
+	border: 0;
+	border-bottom: 1px solid #dedede;
+	border-radius: 0;
+	background-color: transparent !important;
 	color: #151220;
 }
 .rfb_ContactForm .form-floating > .form-control,
@@ -3307,8 +3270,8 @@ footer{
 }
 .rfb_ContactForm .form-floating > .form-control:focus,
 .rfb_ContactForm .form-floating > .form-select:focus{
-	border-color: #d21034;
-	box-shadow: 0 0 0 .15rem rgba(210, 16, 52, .12);
+	border-bottom-color: #d21034;
+	box-shadow: none;
 }
 .rfb_ContactForm .form-floating > .form-select ~ label{
 	font-size: 14px;
@@ -3350,7 +3313,7 @@ footer{
 	justify-content: flex-start;
 	padding: 28px;
 	border: 1px solid #e8e2d9;
-	border-radius: 0;
+	border-radius: 10px;
 	background-color: #f5f1ea;
 	color: #151220;
 	box-shadow: 0 12px 32px rgba(21, 18, 32, .04);
@@ -3393,6 +3356,7 @@ footer{
 	gap: 12px;
 	padding: 12px 14px;
 	border: 1px solid rgba(21, 18, 32, .14);
+	border-radius: 10px;
 	background-color: rgba(255, 255, 255, .5);
 }
 .rfb_ContactGuide__steps li > span{
@@ -3422,6 +3386,9 @@ footer{
 }
 .rfb_BranchNetwork--contact{
 	padding-top: 16px;
+}
+.rfb_BranchNetwork--contact .rfb_BranchCard{
+	border-radius: 10px;
 }
 .rfb_BranchNetwork--contact .rfb_BranchCard > img{
 	height: 240px;
@@ -4074,220 +4041,84 @@ form h3, .modal-dialog-side h3 {
 	color: #fff;
 	background-color: #e6002b;
 }
-.rfb_ServiceTabs{
-	position: sticky;
-  	top: 64px; /* or adjust if you have a fixed header, e.g. top: 70px */
-  	z-index: 1000;
-  	background-color: #fffbf5;
-}
-.rfb_ServiceTabs-wrap{
-  	background-color: #fffbf5;
-	padding-top: 12px;
-}
-.rfb_ServiceTab{
-	border: none;
-	width: 100%;
-	gap: 40px;
-	border-bottom: 1px solid #e5e1db;
-}
-.rfb_ServiceTab .nav-link{
-	border: none;
-	padding: 0;
-	padding-bottom: 8px;
-	font-size: 16px;
-	line-height: 22px;
-	font-weight: 500;
-	color: #000;
-	/*border-bottom: 3px solid #e6002b;
-	border-width: 70%;*/
-	position: relative;
-	transition: .3s;
-}
-.rfb_ServiceTab .nav-link.active{
-	font-size: 16px;
-	font-weight: 500;
-	color: #e6002b;
-}
-.rfb_ServiceTab .nav-link img, .rfb_ServiceTab .nav-link svg{
-	width: 20px;
-	height: 20px;
-	transition: .3s;
-}
-.rfb_ServiceTab .nav-link:hover{
-	color: #e6002b;
-}
-.rfb_ServiceTab .nav-link svg path{
-	transition: .3s;
-}
-.rfb_ServiceTab .nav-link:hover svg path, .rfb_ServiceTab .nav-link.active svg path{
-	fill: #e6002b;
-}
-.rfb_ServiceTab .nav-link:after{
-	content: '';
-	transition: .3s;
-}
-.rfb_ServiceTab .nav-link:hover:after, .rfb_ServiceTab .nav-link.active:after{
-	position: absolute;
-	bottom: 0;
-	left: 0%;
-	width: 100%;
-	height: 1px;
-	background-color: #e6002b;
-	border-radius: 20px;
-}
-.rfb_ServiceTabs{
-	position: static;
-	top: auto;
-	z-index: auto;
-	background: transparent;
-}
-.rfb_ServiceTabs #myTab{
-	display: none !important;
-}
-.rfb_ServiceGallery__track{
-	display: flex;
-	gap: 16px;
-	width: 100%;
-	margin: 0;
-	padding: 0;
-	overflow: hidden;
+.rfb_ServiceStack{
+	margin: clamp(36px, 6svh, 64px) 0 0;
+	padding: 0 0 clamp(80px, 12svh, 120px);
 	list-style: none;
-	scroll-snap-type: x mandatory;
-	scrollbar-width: none;
-	cursor: default;
-	user-select: none;
-	touch-action: pan-y;
 }
-.rfb_ServiceGallery__track.is-aligning{
-	scroll-snap-type: none;
+.rfb_ServiceStack__item{
+	position: sticky;
+	top: 96px;
+	z-index: 1;
+	height: min(70svh, 640px);
+	min-height: 460px;
+	margin-bottom: clamp(72px, 12svh, 112px);
 }
-.rfb_ServiceGallery__track::-webkit-scrollbar{
-	display: none;
-}
-.rfb_ServiceGallery__track::after{
-	flex: 0 0 76%;
-	content: "";
-}
-.rfb_ServiceGallery__item{
-	flex: 0 0 calc((100% - 32px) / 4);
-	height: 430px;
-	scroll-snap-align: start;
-	transition: flex-basis .4s ease;
-}
-.rfb_ServiceGallery__item--featured{
-	flex-basis: calc((100% - 32px) / 2);
-}
-.rfb_ServiceGallery__card{
-	position: relative;
-	display: block;
+.rfb_ServiceStack__card{
+	display: grid;
+	grid-template-columns: minmax(0, 1.18fr) minmax(0, .82fr);
+	gap: clamp(24px, 3vw, 48px);
 	width: 100%;
 	height: 100%;
+	padding: 14px;
+	border: 1px solid #e8e7ef;
+	border-radius: 10px;
+	background: #FFFBF5;
+	box-shadow: 0 16px 48px rgba(21, 18, 32, .08);
+}
+.rfb_ServiceStack__media{
+	display: grid;
+	place-items: center;
+	min-width: 0;
+	min-height: 0;
 	overflow: hidden;
-	background: #3b3219;
-	color: #fff;
-	text-decoration: none;
+	padding: 0;
+	border-radius: 10px;
+	background: transparent;
 }
-.rfb_ServiceGallery__card::after{
-	position: absolute;
-	inset: 0;
-	background: linear-gradient(180deg, rgba(20, 17, 9, .04) 25%, rgba(20, 17, 9, .78) 100%);
-	content: "";
-}
-.rfb_ServiceGallery__card img{
+.rfb_ServiceStack__media img{
 	display: block;
 	width: 100%;
 	height: 100%;
 	object-fit: cover;
 	pointer-events: none;
-	transition: transform .4s ease;
-	-webkit-user-drag: none;
 }
-.rfb_ServiceGallery__card span{
-	position: absolute;
-	right: 24px;
-	bottom: 24px;
-	left: 24px;
-	z-index: 1;
-	color: #fff;
-	font-size: 22px;
-	font-weight: 500;
-	line-height: 1.3;
-}
-.rfb_ServiceGallery__card:hover img,
-.rfb_ServiceGallery__card:focus-visible img{
-	transform: scale(1.04);
-}
-.rfb_ServiceGallery__indicators{
+.rfb_ServiceStack__content{
 	display: flex;
-	justify-content: flex-end;
-	gap: 8px;
-	padding-top: 20px;
+	flex-direction: column;
+	align-items: flex-start;
+	justify-content: flex-start;
+	padding: clamp(32px, 5vw, 64px) clamp(20px, 4vw, 48px) 24px 0;
 }
-.rfb_ServiceGallery__indicators button{
-	position: relative;
-	display: grid;
-	place-items: center;
-	width: 24px;
-	height: 24px;
-	padding: 0;
-	border: 0;
-	border-radius: 50%;
-	background: transparent;
-	cursor: pointer;
+.rfb_ServiceStack__content h3{
+	margin: 0 0 18px;
+	color: #151220;
+	font-size: clamp(28px, 3.2vw, 42px);
+	font-weight: 600;
+	letter-spacing: -.03em;
+	line-height: 1.12;
 }
-.rfb_ServiceGallery__indicators button::before{
-	width: 8px;
-	height: 8px;
-	border-radius: 50%;
-	background: #151220;
-	content: "";
-	transition: width .2s ease, height .2s ease, background-color .2s ease;
-}
-.rfb_ServiceGallery__indicators button:hover::before{
-	background: #8A7333;
-}
-.rfb_ServiceGallery__indicators button.active::before{
-	width: 16px;
-	height: 16px;
-	border: 1px solid #151220;
-	background: transparent;
-}
-.rfb_ServiceGallery__indicators button.active::after{
-	position: absolute;
-	top: 50%;
-	left: 50%;
-	width: 6px;
-	height: 6px;
-	border-radius: 50%;
-	background: #151220;
-	content: "";
-	transform: translate(-50%, -50%);
-}
-.rfb_ServiceGallery__indicators button:focus-visible{
-	outline: 2px solid #151220;
-	outline-offset: 3px;
+.rfb_ServiceStack__content p{
+	max-width: 480px;
+	margin: 0;
+	color: #777982;
+	font-size: clamp(16px, 1.45vw, 19px);
+	line-height: 1.55;
 }
 .rfb_ServiceTargetImage{
 	position: relative;
 	display: block;
 	width: 100%;
-	height: 100vh;
-	height: 100svh;
+	height: 90vh;
+	height: 90svh;
 	margin: 0;
 	padding: 0;
 	overflow: hidden;
-	background-color: #FFFBF5;
 }
 .rfb_ServiceTargetImage__visual{
 	position: absolute;
 	inset: 0;
 	overflow: hidden;
-}
-.rfb_ServiceTargetImage__visual::before{
-	position: absolute;
-	inset: 0;
-	background: linear-gradient(90deg, #20251f 0%, #5b4b32 31%, #681c25 62%, #4c0e18 100%);
-	content: "";
 }
 #service-overview{
 	padding-top: 40px;
@@ -4320,11 +4151,6 @@ form h3, .modal-dialog-side h3 {
 	flex-direction: column;
 	align-items: flex-start;
 }
-.rfb_ServiceTargetImage__logo{
-	display: block;
-	width: clamp(140px, 14vw, 210px);
-	height: auto;
-}
 .rfb_ServiceTargetImage__message{
 	display: none;
 }
@@ -4346,9 +4172,6 @@ form h3, .modal-dialog-side h3 {
 		bottom: 12%;
 		left: 8%;
 		gap: 16px;
-	}
-	.rfb_ServiceTargetImage__logo{
-		width: clamp(100px, 24vw, 150px);
 	}
 	.rfb_ServiceTargetImage__message{
 		display: block;
@@ -4379,54 +4202,56 @@ form h3, .modal-dialog-side h3 {
 	}
 }
 @media (max-width: 991.98px){
-	.rfb_ServiceGallery__track::after{
-		flex-basis: 62%;
+	.rfb_ServiceStack__item{
+		top: 84px;
+		height: min(68svh, 580px);
+		min-height: 420px;
 	}
-	.rfb_ServiceGallery__item{
-		flex-basis: 38%;
-		height: 350px;
+	.rfb_ServiceStack__card{
+		grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr);
+		gap: 20px;
 	}
-	.rfb_ServiceGallery__item--featured{
-		flex-basis: 54%;
+	.rfb_ServiceStack__content{
+		padding-top: 28px;
+		padding-right: 20px;
 	}
 }
-@media (max-width: 575.98px){
+@media (max-width: 767.98px){
 	#service-overview{
 		padding-top: 24px;
-		padding-bottom: 64px;
+		padding-bottom: 48px;
 	}
-	.rfb_ServiceGallery__track{
-		gap: 12px;
+	.rfb_ServiceStack{
+		margin-top: 28px;
+		padding-bottom: 24px;
 	}
-	.rfb_ServiceGallery__track::after{
-		flex-basis: 18%;
+	.rfb_ServiceStack__item{
+		position: static;
+		height: auto;
+		min-height: 0;
+		margin-bottom: 24px;
 	}
-	.rfb_ServiceGallery__item{
-		flex-basis: 82%;
-		height: 280px;
+	.rfb_ServiceStack__card{
+		grid-template-columns: minmax(0, 1fr);
+		gap: 0;
+		height: auto;
+		padding: 10px;
+		border-radius: 10px;
 	}
-	.rfb_ServiceGallery__item--featured{
-		flex-basis: 88%;
+	.rfb_ServiceStack__media{
+		height: clamp(260px, 72vw, 360px);
+		padding: 0;
+		border-radius: 10px;
 	}
-	.rfb_ServiceGallery__card span{
-		right: 18px;
-		bottom: 18px;
-		left: 18px;
-		font-size: 22px;
+	.rfb_ServiceStack__content{
+		padding: 24px 16px 26px;
 	}
-}
-@media (prefers-reduced-motion: reduce){
-	.rfb_ServiceGallery__item{
-		transition: none;
+	.rfb_ServiceStack__content h3{
+		margin-bottom: 12px;
+		font-size: 28px;
 	}
-	.rfb_ServiceGallery__card img{
-		transition: none;
-	}
-	.rfb_ServiceGallery__indicators button::before{
-		transition: none;
-	}
-	.rfb_ServiceGallery__track{
-		scroll-behavior: auto;
+	.rfb_ServiceStack__content p{
+		font-size: 16px;
 	}
 }
 .rfb_Testimonialwrap{
@@ -4450,6 +4275,9 @@ form h3, .modal-dialog-side h3 {
 	min-height: 80vh;
 	color: #fff;
 	align-content: end;
+}
+.rfb_InsightsHero{
+	min-height: 90vh;
 }
 .rfb_Blogbanner h1{
 	font-size: 40px;
@@ -4630,8 +4458,8 @@ form h3, .modal-dialog-side h3 {
 		font-size: 40px;
 	}
 	.rfb_Customtitle{
-		font-size: 28px;
-		line-height: 42px;
+		font-size: 36px;
+		line-height: 48px;
 	}
 	.rfb_Value_Highlighter{
 		font-size: 14px;
@@ -4727,7 +4555,7 @@ form h3, .modal-dialog-side h3 {
 		padding-bottom: 32px;
 	}
 	.rfb_HomeTrust{
-		padding-top: 32px;
+		padding-top: 114px;
 	}
 	.rfb_Homebanner{
 		align-content: end;
@@ -5519,8 +5347,8 @@ form h3, .modal-dialog-side h3 {
         line-height: 80px;
 	}
 	.rfb_Customtitle{
-		font-size: 38px;
-		line-height: 50px;
+		font-size: 36px;
+		line-height: 48px;
 	}
 	.rfb_Valuedelivertab .nav-item .nav-link.active{
 		font-size: 64px;
@@ -5588,8 +5416,8 @@ form h3, .modal-dialog-side h3 {
     	font-size: 20px;
     }
     .rfb_Customtitle {
-        font-size: 32px;
-        line-height: 44px;
+        font-size: 36px;
+        line-height: 48px;
     }
     .rfb_Value_Highlighters h3 {
     	font-size: 24px;
@@ -5623,16 +5451,61 @@ form h3, .modal-dialog-side h3 {
 	.rfb_Navbar_Main--light .rfb_Navbar_Main__logo--dark-bg{ display: none; }
 }
 .rfb_OfferScroll{position:relative;padding-top:0!important;padding-bottom:0!important}
-.rfb_OfferScroll__pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:92px 0 16px}
-.rfb_OfferScroll__head{max-width:1400px}
-.rfb_OfferScroll__head p{font-size:20px;font-weight:300;line-height:1.8}
-.js .rfb_OfferScroll__head{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
-.js .rfb_OfferScroll__head.is-in{opacity:1;transform:none}
-.rfb_OfferScroll__track{display:flex;gap:24px;padding-inline:92px;width:max-content;will-change:transform;align-items:stretch}
-.rfb_OfferScroll__item{flex:0 0 clamp(260px,24vw,360px)}
+.rfb_OfferScroll__intro{padding:clamp(72px,8svh,92px) 0 0;padding-left:12px}
+.rfb_OfferScroll__pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:flex;flex-direction:column;padding:clamp(28px,3svh,44px) 0 clamp(24px,4.3svh,32px)}
+.rfb_OfferScroll__head{max-width:1400px;margin-bottom:0}
+.rfb_OfferScroll__head p{width:60%;margin-bottom:0;font-size:20px;font-weight:300;line-height:1.8}
+.rfb_OfferScroll__head.will-animate > div{opacity:0;transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rfb_OfferScroll__head.will-animate > div{transform:translateY(36px)}
+.rfb_OfferScroll__head.will-animate > div:last-child{transition-delay:.12s}
+.rfb_OfferScroll__head.will-animate.is-in > div{opacity:1;transform:none}
+.rfb_OfferScroll__track{display:flex;flex:1 1 0;gap:20px;min-height:0;padding-inline:16px;width:max-content;will-change:transform;align-items:center}
+.rfb_OfferScroll:not(.is-static) .rfb_OfferScroll__track{position:relative;top:clamp(10px,2svh,16px)}
+.rfb_OfferScroll__item{flex:0 0 var(--rfb-offer-card-width,clamp(0px,min(38.4vw,calc(60svh - 57.6px)),512px))}
 .rfb_OfferScroll__item .rfb_Servicecard__link{display:block;height:100%}
-.rfb_OfferScroll.is-static .rfb_OfferScroll__pin{position:static;height:auto;padding-block:48px}
-.rfb_OfferScroll.is-static .rfb_OfferScroll__track{width:auto;overflow-x:auto;scroll-snap-type:x mandatory;transform:none!important;padding-bottom:12px}
-.rfb_OfferScroll.is-static .rfb_OfferScroll__item{scroll-snap-align:start;flex-basis:min(86vw,360px)}
+.rfb_OfferScroll:not(.is-static) .rfb_Servicecard{height:auto;aspect-ratio:3 / 4}
+.rfb_OfferScroll .rfb_Servicecard{border-radius:10px;background:transparent;transform:perspective(1000px) rotateX(var(--rfb-card-tilt-x,0deg)) rotateY(var(--rfb-card-tilt-y,0deg));transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease}
+.rfb_OfferScroll .rfb_Servicecard__image{z-index:0;border-radius:inherit;background:transparent;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.rfb_OfferScroll .rfb_Servicecard:hover,
+.rfb_OfferScroll .rfb_Servicecard:focus-within{transform:perspective(1000px) rotateX(var(--rfb-card-tilt-x,0deg)) rotateY(var(--rfb-card-tilt-y,0deg)) translateY(-4px) scale(1.012);box-shadow:0 12px 30px rgba(36,4,4,.12)}
+.rfb_OfferScroll .rfb_Servicecard::before{
+	position:absolute;
+	inset:0;
+	z-index:1;
+	border-radius:inherit;
+	background:radial-gradient(ellipse 54% 44% at var(--rfb-pointer-x,50%) var(--rfb-pointer-y,50%),rgba(255,255,255,.24),rgba(255,255,255,.07) 36%,transparent 74%),linear-gradient(125deg,transparent 22%,rgba(255,255,255,.1) 48%,transparent 70%);
+	content:"";
+	opacity:0;
+	pointer-events:none;
+	transition:opacity .4s ease;
+}
+.rfb_OfferScroll .rfb_Servicecard:hover::before,
+.rfb_OfferScroll .rfb_Servicecard:focus-within::before{opacity:.85}
+.rfb_OfferScroll .rfb_Servicecard__link:hover .rfb_Servicecard__image,
+.rfb_OfferScroll .rfb_Servicecard__link:focus-visible .rfb_Servicecard__image{transform:scale(1.025)}
+.rfb_OfferScroll .rfb_Servicecard__content{z-index:3}
+.rfb_OfferScroll .rfb_Servicecard__content h3{color:#fff;font-weight:600}
+.rfb_OfferScroll .rfb_Servicecard__content p{color:#fff;font-weight:600}
+.rfb_OfferScroll .rfb_Servicecard::after{z-index:4;border-radius:inherit;background:none;box-shadow:inset 0 0 0 .5px #ebe9e5}
+.rfb_OfferScroll.is-static .rfb_OfferScroll__pin{position:static;height:auto;padding:24px 0 48px}
+.rfb_OfferScroll.is-static .rfb_OfferScroll__track{flex:none;min-height:auto;width:auto;overflow-x:auto;scroll-snap-type:x mandatory;transform:none!important;padding-bottom:12px;align-items:stretch}
+.rfb_OfferScroll.is-static .rfb_OfferScroll__item{height:auto;scroll-snap-align:start;flex-basis:min(68.8vw,288px)}
 .rfb_OfferScroll.is-static .rfb_OfferScroll__head{opacity:1;transform:none}
-@media (max-width: 991.98px){.rfb_OfferScroll__track{padding-inline:16px;gap:16px}.rfb_OfferScroll__item{flex-basis:min(82vw,340px)}}
+@media (max-width: 991.98px){.rfb_OfferScroll__track{padding-inline:16px;gap:16px}}
+@media (min-width: 761px) and (max-width: 991.98px){
+	.rfb_OfferScroll__head p{font-size:clamp(14px,1.8vw,18px);line-height:1.5}
+}
+@media (max-width: 760px){
+	.rfb_OfferScroll__head p{width:100%}
+	.rfb_OfferScroll.is-static .rfb_OfferScroll__item{flex-basis:min(65.6vw,272px)}
+}
+@media (prefers-reduced-motion: reduce){
+	.rfb_OfferScroll__head.will-animate > div{opacity:1;transform:none;transition:none}
+	.rfb_OfferScroll .rfb_Servicecard{transform:none;transition:none}
+	.rfb_OfferScroll .rfb_Servicecard::before{display:none}
+	.rfb_OfferScroll .rfb_Servicecard:hover,
+	.rfb_OfferScroll .rfb_Servicecard:focus-within{transform:none;box-shadow:none}
+	.rfb_OfferScroll .rfb_Servicecard__image{transition:none}
+	.rfb_OfferScroll .rfb_Servicecard__link:hover .rfb_Servicecard__image,
+	.rfb_OfferScroll .rfb_Servicecard__link:focus-visible .rfb_Servicecard__image{transform:none}
+}
