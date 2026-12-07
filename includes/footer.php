@@ -21,7 +21,7 @@
             </div>
             <div class="col-12 col-lg-6">
                 <div class="row">
-                    <div class="col-6 col-lg-4">
+                    <div class="col-6 col-lg-3">
                         <ul class="rfb_Footlist">
                             <li>Company</li>
                             <li><a href="<?=$url_path?>about.php">About</a></li>
@@ -30,7 +30,7 @@
                             <li><a href="<?=$url_path?>careers.php">Careers</a></li>
                         </ul>
                     </div>
-                    <div class="col-6 col-lg-4">
+                    <div class="col-6 col-lg-3">
                         <ul class="rfb_Footlist">
                             <li>Services</li>
                             <li><a href="<?=$url_path?>services.php#service-post-intro">Buy</a></li>
@@ -38,12 +38,15 @@
                             <li><a href="<?=$url_path?>services.php#service-post-1">Agency Banking</a></li>
                         </ul>
                     </div>
-                    <div class="col-6 col-lg-4">
+                    <div class="col-12 col-lg-6">
                         <ul class="rfb_Footlist">
-                            <li>Other</li>
-                            <li><a href="#">lorem ipsum 1</a></li>
-                            <li><a href="#">lorem ipsum 2</a></li>
-                            <li><a href="#">lorem ipsum 3</a></li>
+                            <li>Contact</li>
+                            <li><strong>Phone</strong></li>
+                            <li>Corporate Office: <a href="tel:+255698527676">+255698527676</a></li>
+                            <li>Dar es Salaam: <a href="tel:+255714511810">+255 714 511 810</a></li>
+                            <li>Zanzibar: <a href="tel:+255715586344">+255 715 586 344</a></li>
+                            <li><strong>Email</strong></li>
+                            <li><a href="mailto:info@rafikiforex.co.tz">info@rafikiforex.co.tz</a></li>
                         </ul>
                     </div>
                 </div>
