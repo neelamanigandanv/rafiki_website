@@ -97,7 +97,7 @@
 		</div>
 	</div>
 </section>
-<section class="position-relative rfb_PurposeSection">
+<section class="bg-fffbf5 position-relative rfb_PurposeSection">
 	<div class="container-fluid">
 		<div class="rfb_PurposeLayout">
 			<header class="rfb_PurposeHeader">
@@ -256,46 +256,46 @@
 		<div class="row justify-content-between">
 			<div class="col-12 col-lg-5 col-xl-5">
 				<span class="rfb_Highlighter">What makes Rafiki different</span>
-				<h2 class="rfb_Customtitle mb-32 mb-lg-32">Disrupting the forex <br> status quo.</h2>
+				<h2 class="rfb_Customtitle mb-32 mb-lg-32">A better way to <br> exchange currency.</h2>
 			</div>
 			<div class="col-12 col-lg-6 col-xl-6">
-					<p class="rfb_SectionIntro">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
+					<p class="rfb_SectionIntro">We combine competitive rates, compliant processes, and friendly service to make every currency exchange simple, secure, and convenient.</p>
 
 					<div class="accordion accordion-flush" id="accordionFlushExample">
 	                  <div class="accordion-item">
 	                    <h3 class="accordion-header">
 	                      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="true" aria-controls="flush-collapseOne">
-	                        Regulated & Secure
+	                        Licensed &amp; Compliant
 	                      </button>
 	                    </h3>
 	                    <div id="flush-collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionFlushExample">
 	                      <div class="accordion-body">
-	                        <p>Trade with confidence knowing your funds are held in segregated accounts and our operations are overseen by top-tier regulators including the [Regulator 1, Regulator 2], and [Regulator 3].</p>
+	                        <p>We operate in line with Bank of Tanzania regulations and follow strict KYC and AML procedures, so every transaction is handled safely and professionally.</p>
 	                      </div>
 	                    </div>
 	                  </div>
 	                  <div class="accordion-item">
 	                    <h3 class="accordion-header">
 	                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
-	                        Transparency & Low Cost
+	                        Transparent &amp; Competitive Rates
 
 	                      </button>
 	                    </h3>
 	                    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
 	                      <div class="accordion-body">
-	                        <p>Access industry-leading platforms like [Platform 1, Platform 2], and our own award-winning mobile app, designed for fast execution and powerful analysis.</p>
+	                        <p>We offer clear pricing with no hidden charges, helping you get fair value whether you are buying, selling, or transferring money.</p>
 	                      </div>
 	                    </div>
 	                  </div>
 	                  <div class="accordion-item">
 	                    <h3 class="accordion-header">
 	                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
-	                        Expert Support
+	                        Personal, Customer-First Service
 	                      </button>
 	                    </h3>
 	                    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
 	                      <div class="accordion-body">
-	                        <p>Our dedicated team is here to provide guidance and support whenever you need it.</p>
+	                        <p>Our experienced team takes the time to understand your needs and provide fast, friendly support at our Dar es Salaam and Zanzibar branches.</p>
 	                      </div>
 	                    </div>
 	                  </div>
@@ -625,6 +625,7 @@
 					<div class="rfb_BranchCardContent">
 						<h3>Dar es Salaam</h3>
 						<p>2098/05, Sea View, Obama Drive, Dar Es Salaam, Tanzania</p>
+						<p><a class="rfb_BranchCardPhone" href="tel:+255714511810"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>+255 714 511 810</span></a></p>
 					</div>
 				</article>
 			</div>
@@ -634,6 +635,7 @@
 					<div class="rfb_BranchCardContent">
 						<h3>Zanzibar</h3>
 						<p>Muzzamil Centre, Zanzibar, Tanzania</p>
+						<p><a class="rfb_BranchCardPhone" href="tel:+255715586344"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>+255 715 586 344</span></a></p>
 					</div>
 				</article>
 			</div>

@@ -1,257 +1,160 @@
-<?php
- include 'includes/header.php'; ?>
+<?php include 'includes/header.php'; ?>
 
- <style>
-    /*.rfb_Navbar_Main{
-        background-color: #151515;
-    }
-    .nav-link{
-        color: #000;
-    }
-    .nav-link:hover {
-        color: #7b7b7b;
-    }
-    .nav-link-button{
-        color: #000;
-        border-color: #000;
-    }
-    .rfb_Navbar_Main.sticky .nav-link{
-        color: #fff;
-    }
-    .rfb_Navbar_Main.sticky .nav-link:hover {
-        color: #7b7b7b;
-    }
-    .rfb_Navbar_Main.sticky .nav-link-button{
-        color: #fff;
-        border-color: #fff;
-    }*/
- </style>
-
-<section class="rfb_Career_Detailbanner careers bg-fffbf5">
-    <div class="container-fluid">
-        <div class="row justify-content-center">
-            <div class="col-12 col-lg-9 text-center">
-                <img class="w-100 mb-32" src="assets/images/sales-manager.png">
-            </div>
-
-        </div>
-    </div>
+<section class="rfb_CareerDetailHero bg-fffbf5">
+	<div class="container-fluid">
+		<div class="row align-items-center g-4 g-lg-5">
+			<div class="col-12 col-lg-6 order-lg-2">
+				<div class="rfb_CareerDetailHero__media">
+					<img src="assets/images/sales-manager.png" alt="Marketing Manager role at Rafiki Forex Bureau">
+				</div>
+			</div>
+			<div class="col-12 col-lg-6 order-lg-1">
+				<div class="rfb_CareerDetailHero__meta">
+					<a class="rfb_InsightBack" href="careers.php#open-positions"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i><span>Back to Careers</span></a>
+					<span class="rfb_InsightTag">Marketing</span>
+					<h1 class="rfb_CareerDetailTitle">Marketing Manager</h1>
+					<ul class="rfb_CareerDetailMeta">
+						<li><i class="fa-regular fa-clock" aria-hidden="true"></i><span>Full-time</span></li>
+						<li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Dar es Salaam, Tanzania</span></li>
+						<li><i class="fa-regular fa-building" aria-hidden="true"></i><span>Rafiki Forex Bureau</span></li>
+					</ul>
+					<p class="rfb_CareerDetailLead">Help grow the Rafiki brand by leading marketing initiatives that connect people and businesses to trusted foreign exchange services across Tanzania.</p>
+				</div>
+			</div>
+		</div>
+	</div>
 </section>
-<section class="bg-fffbf5 pb-0">
-    <div class="container-fluid">
-        <div class="row justify-content-center">
-            <div class="col-12 col-lg-9 mb-32">
-                <h1 class="rfb_Careertitle">Marketing Manager</h1>
-                <div class="rfb_Career_Box">
-                    <ul>
-                        <li>
-                            <img class="icon" src="assets/images/time-ico.svg">
-                            Full-time
-                        </li>
-                        <li>
-                            <img class="icon" src="assets/images/address-ico.svg">
-                            Dar es Salaam, Tanzania
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <div class="col-12 col-lg-9">
-                <div class="rfb_Insight_Section" id="section-1">
-                    <span class="rfb_Highlighter">Overview</span>
-                    
-                    <p>Lorem ipsum dolor sit amet consectetur. Tristique porttitor eu ipsum sed gravida mi est auctor. A rutrum metus faucibus dictumst nam ut dui. Adipiscing nisl in leo metus facilisis interdum ut et amet. Vivamus praesent malesuada volutpat adipiscing. Id etiam dictum quis gravida egestas. Pellentesque lectus natoque risus tristique placerat vel pharetra tempor.</p>
-                    <p>Lorem ipsum dolor sit amet consectetur. Tristique porttitor eu ipsum sed gravida mi est auctor. A rutrum metus faucibus dictumst nam ut dui. Adipiscing nisl in leo metus facilisis interdum ut et amet.</p>
-                    <br>
-                    
-                    <span class="rfb_Highlighter">Responsibilities</span>
-                    <ul class="rfb_Bloglist">
-                        <li>Lorem ipsum dolor sit amet consectetur. Tristique porttitor eu ipsum sed gravida mi est auctor</li>
-                        <li>Lorem ipsum dolor sit amet consectetur. Tristique porttitor eu ipsum sed</li>
-                        <li>Lorem ipsum dolor sit amet consectetur. Tristique porttitor eu ipsum sed gravida mi est auctor</li>
-                        <li>Lorem ipsum dolor sit amet consectetur. Tristique porttitor eu ipsum sed</li>
-                        <li>Lorem ipsum dolor sit amet consectetur. Tristique porttitor eu ipsum sed</li>
 
-                        <li>Lorem ipsum dolor sit amet consectetur. Tristique porttitor eu ipsum sed gravida mi est auctor</li>
-                        <li>Lorem ipsum dolor sit amet consectetur. Tristique porttitor eu ipsum sed</li>
-                        <li>Lorem ipsum dolor sit amet consectetur. Tristique porttitor eu ipsum sed gravida mi est auctor</li>
-                        <li>Lorem ipsum dolor sit amet consectetur. Tristique porttitor eu ipsum sed</li>
-                        <li>Lorem ipsum dolor sit amet consectetur. Tristique porttitor eu ipsum sed</li>
-                    </ul>
-                </div>
+<section class="rfb_CareerDetailBody bg-fffbf5">
+	<div class="container-fluid">
+		<div class="row justify-content-between">
+			<div class="col-12 col-lg-7">
+				<div class="rfb_CareerDetailContent">
+					<div class="rfb_CareerDetailBlock">
+						<span class="rfb_Highlighter">Overview</span>
+						<h2>About the role</h2>
+						<p>Rafiki Forex Bureau is looking for a Marketing Manager to plan and execute marketing activities that strengthen our brand presence and support business growth. You will work closely with the leadership and branch teams to promote our currency exchange and money transfer services to individuals, businesses, and partners.</p>
+						<p>This role is ideal for a creative, hands-on marketer who understands the local market and can turn insights into campaigns that build trust and attract customers.</p>
+					</div>
 
-                <div class="rfb_Insight_Section" id="section-2">
-                    <span class="rfb_Highlighter">Qualification</span>
-                    <ul class="rfb_Bloglist">
-                        <li>Lorem ipsum dolor sit amet consectetur. Tristique porttitor eu ipsum sed gravida mi est auctor</li>
-                        <li>Lorem ipsum dolor sit amet consectetur. Tristique porttitor eu ipsum sed</li>
-                        <li>Lorem ipsum dolor sit amet consectetur. Tristique porttitor eu ipsum sed gravida mi est auctor</li>
-                        <li>Lorem ipsum dolor sit amet consectetur. Tristique porttitor eu ipsum sed</li>
-                        <li>Lorem ipsum dolor sit amet consectetur. Tristique porttitor eu ipsum sed</li>
-                    </ul>
+					<div class="rfb_CareerDetailBlock">
+						<span class="rfb_Highlighter">Responsibilities</span>
+						<h2>What you will do</h2>
+						<ul class="rfb_CareerDetailList">
+							<li>Develop and implement marketing plans to promote Rafiki's products and services across Dar es Salaam and Zanzibar.</li>
+							<li>Manage digital channels, including social media, website content, and online campaigns.</li>
+							<li>Create clear, engaging marketing materials that communicate our rates, services, and brand values.</li>
+							<li>Coordinate promotions, events, and partnerships to increase brand awareness and customer acquisition.</li>
+							<li>Monitor market trends, competitor activity, and customer feedback to inform marketing decisions.</li>
+							<li>Track campaign performance and prepare regular reports with insights and recommendations.</li>
+							<li>Work with branch teams to ensure consistent brand messaging and a great customer experience.</li>
+						</ul>
+					</div>
 
-                </div>
-            </div>
-            <!-- <div class="col-12 col-lg-4 rfb_Insight_Toc"> -->
-                    <!-- <span class="rfb_Highlighter">Application</span> -->
-                    <!-- <form class="white contact-form" id="contactForm">
-                            <div class="row">
-                                
-                                <div class="col-lg-12">
-                                    <div class="form-floating mb-3">
-                                      <input type="text" class="form-control" name="name" id="name" placeholder="Jhon">
-                                        <div class="error" id="name-error"></div>
-                                      <label for="name">Name<span class="important">*</span></label>
-                                    </div>
-                                </div>
-                                <div class="col-lg-12">
-                                    <div class="form-floating mb-3">
-                                      <input type="text" class="form-control" name="email" id="email" placeholder="name@example.com">
-                                        <div class="error" id="email-error"></div>
-                                      <label for="email">Email address<span class="important">*</span></label>
-                                    </div>
-                                </div>
-                                <div class="col-lg-12">
-                                    <div class="form-floating mb-4">
-                                      <input type="text" class="form-control" id="linkedin" placeholder="9656832156">
-                                        <div class="error" id="linkedin-error"></div>
-                                        <label for="linkedin">Linkedin profile</label>
-                                    </div>
-                                </div>
-                                <div class="col-lg-12 mb-3">
-                                  <input class="form-control" type="file" id="formFile">
-                                </div>
-                                <div class="col-lg-12">
-                                    <div class="form-floating mb-4">
-                                      <input type="text" class="form-control" id="message" placeholder="your message">
-                                        <div class="error" id="message-error"></div>
-                                      <label for="message">Tell us more about you</label>
-                                    </div>
-                                </div>
-                                <div class="col-lg-12">
-                                    <div class="form-check mb-4">
-                                      <input class="form-check-input" type="checkbox" value="" id="privacyEnable" onchange="document.getElementById('submitButton').disabled = !this.checked;">
-                                      <label class="form-check-label" for="privacyEnable">
-                                        Lorem ipsum dolor sit amet consectetur. Tristique porttitor
-                                      </label>
-                                    </div>
-                                </div>
-                                <div class="col-lg-12">
-                                    <button type="submit" id="submitButton" class="btn rfb_Border_Custombtn" disabled>Submit</button>
-                                </div>
+					<div class="rfb_CareerDetailBlock">
+						<span class="rfb_Highlighter">Qualifications</span>
+						<h2>What we are looking for</h2>
+						<ul class="rfb_CareerDetailList">
+							<li>Bachelor's degree in Marketing, Business, Communications, or a related field.</li>
+							<li>3+ years of experience in marketing, preferably in financial services, banking, or a customer-focused industry.</li>
+							<li>Strong communication skills in English and Swahili.</li>
+							<li>Practical experience with digital marketing and social media management.</li>
+							<li>Creative thinking with the ability to manage multiple projects and meet deadlines.</li>
+							<li>A customer-first mindset and high standards of professionalism and integrity.</li>
+						</ul>
+					</div>
+				</div>
+			</div>
 
-                            </div>
-                    </form> -->
-                    <!-- <div class="rfb_Career_Box">
-                        <ul>
-                            <li class="mb-12 align-items-center">
-                                <img class="icon" src="assets/images/address-ico.svg">
-                                Dar es Salaam, Tanzania
-                            </li>
-                            <li>
-                                <span class="sub-info">Please send us your detailed CV to apply for this job post.</span>
-                            </li>
-                            <li></li>
-                            <li></li>
-                        </ul>
-
-
-                         <ul>
-                            <li>
-                                <img class="icon" src="assets/images/mail-ico.svg">
-                                <div>
-                                    career@gmail.com
-                                    <span class="sub-info">E-mail</span>
-                                </div>
-                            </li>
-                            <li>
-                                <img class="icon" src="assets/images/address-ico.svg">
-                                <div>
-                                     Full-time
-                                    <span class="sub-info">Job type</span>
-                                </div>
-                            </li>
-                            <li>
-                                <img class="icon" src="assets/images/address-ico.svg">
-                                <div>
-                                    Marketing
-                                    <span class="sub-info">Job category</span>
-                                </div>
-                            </li>
-                            <li>
-                                <img class="icon" src="assets/images/phone-ico.svg">
-                                <div>
-                                    24 Sep 2023
-                                    <span class="sub-info">Posted</span>
-                                </div>
-                            </li>
-                            <li></li>
-                        </ul>
-                        <a class="btn rfb_Border_Custombtn" href="#form-apply">Apply for this job</a>
-                    </div> -->
-            <!-- </div> -->
-        </div>
-    </div>
+			<div class="col-12 col-lg-4">
+				<aside class="rfb_CareerDetailAside">
+					<div class="rfb_CareerDetailSummary">
+						<h3>Job summary</h3>
+						<dl>
+							<div>
+								<dt>Position</dt>
+								<dd>Marketing Manager</dd>
+							</div>
+							<div>
+								<dt>Location</dt>
+								<dd>Dar es Salaam, Tanzania</dd>
+							</div>
+							<div>
+								<dt>Employment type</dt>
+								<dd>Full-time</dd>
+							</div>
+							<div>
+								<dt>Department</dt>
+								<dd>Marketing &amp; Communications</dd>
+							</div>
+							<div>
+								<dt>Apply by</dt>
+								<dd>Send your CV and cover letter</dd>
+							</div>
+						</dl>
+						<a class="btn rfb_Border_Custombtn" href="#apply-form">Apply for this job</a>
+					</div>
+				</aside>
+			</div>
+		</div>
+	</div>
 </section>
-<section class="bg-fffbf5 rfb_Contactwrap" id="form-apply">
-    <div class="container-fluid">
-        <div class="row align-items-center justify-content-center">
-            <div class="col-12 col-lg-9">
-                <div class="rfb_Contactwrapitem careers">
-                    <span class="rfb_Highlighter">Application Form</span>
-                    <!-- <p>Lorem ipsum dolor sit amet consectetur. Tristique porttitor eu ipsum sed gravida.</p> -->
-                    <br>
-                    <form class="white contact-form" id="contactForm">
-                            <div class="row">
-                                
-                                <div class="col-lg-12">
-                                    <div class="form-floating mb-3">
-                                      <input type="text" class="form-control" name="name" id="name" placeholder="Jhon">
-                                        <div class="error" id="name-error"></div>
-                                      <label for="name">Name<span class="important">*</span></label>
-                                    </div>
-                                </div>
-                                <div class="col-lg-12">
-                                    <div class="form-floating mb-3">
-                                      <input type="text" class="form-control" name="email" id="email" placeholder="name@example.com">
-                                        <div class="error" id="email-error"></div>
-                                      <label for="email">Email address<span class="important">*</span></label>
-                                    </div>
-                                </div>
-                                <div class="col-lg-12">
-                                    <div class="form-floating mb-4">
-                                      <input type="text" class="form-control" id="linkedin" placeholder="9656832156">
-                                        <div class="error" id="linkedin-error"></div>
-                                        <label for="linkedin">Linkedin profile</label>
-                                    </div>
-                                </div>
-                                <div class="col-lg-12 mb-3">
-                                  <input class="form-control" type="file" id="formFile">
-                                </div>
-                                <div class="col-lg-12">
-                                    <div class="form-floating mb-4">
-                                      <input type="text" class="form-control" id="message" placeholder="your message">
-                                        <div class="error" id="message-error"></div>
-                                      <label for="message">Tell us more about you</label>
-                                    </div>
-                                </div>
-                                <div class="col-lg-12">
-                                    <div class="form-check mb-4">
-                                      <input class="form-check-input" type="checkbox" value="" id="privacyEnable" onchange="document.getElementById('submitButton').disabled = !this.checked;">
-                                      <label class="form-check-label" for="privacyEnable">
-                                        I consent to the terms stated in the Employment Candidate Privacy Notice and Consent.
-                                      </label>
-                                    </div>
-                                </div>
-                                <div class="col-lg-12">
-                                    <button type="submit" id="submitButton" class="btn rfb_Border_Custombtn" disabled>Submit</button>
-                                </div>
 
-                            </div>
-                    </form>
-                    
-                </div>
-            </div>
-        </div>
-    </div>
+<section class="rfb_CareerApply bg-fffbf5" id="apply-form">
+	<div class="container-fluid">
+		<div class="row justify-content-center">
+			<div class="col-12 col-lg-9">
+				<div class="rfb_CareerApplyCard">
+					<span class="rfb_Highlighter">Application Form</span>
+					<h2 class="rfb_CareerApplyCard__title">Apply for Marketing Manager</h2>
+					<p class="rfb_CareerApplyCard__lead">Fill in your details below and our team will get back to you. You can also email your CV to <a href="mailto:inquiries@rafikiforex.co.tz">inquiries@rafikiforex.co.tz</a>.</p>
+					<form class="contact-form" id="contactForm" novalidate>
+						<div class="row">
+							<div class="col-12 col-md-6 mb-3">
+								<label class="form-label" for="name">Full name <span class="text-danger">*</span></label>
+								<input type="text" class="form-control" name="name" id="name" placeholder="Your full name" required>
+								<div class="error" id="name-error"></div>
+							</div>
+							<div class="col-12 col-md-6 mb-3">
+								<label class="form-label" for="email">Email address <span class="text-danger">*</span></label>
+								<input type="email" class="form-control" name="email" id="email" placeholder="you@example.com" required>
+								<div class="error" id="email-error"></div>
+							</div>
+							<div class="col-12 col-md-6 mb-3">
+								<label class="form-label" for="phone">Phone number</label>
+								<input type="tel" class="form-control" name="phone" id="phone" placeholder="+255 ...">
+							</div>
+							<div class="col-12 col-md-6 mb-3">
+								<label class="form-label" for="linkedin">LinkedIn profile</label>
+								<input type="url" class="form-control" name="linkedin" id="linkedin" placeholder="https://linkedin.com/in/...">
+								<div class="error" id="linkedin-error"></div>
+							</div>
+							<div class="col-12 mb-3">
+								<label class="form-label" for="formFile">Upload CV / Resume</label>
+								<input class="form-control" type="file" id="formFile" name="resume">
+							</div>
+							<div class="col-12 mb-3">
+								<label class="form-label" for="message">Tell us about yourself</label>
+								<textarea class="form-control" id="message" name="message" rows="5" placeholder="A short note about your experience and why you'd be a great fit..."></textarea>
+								<div class="error" id="message-error"></div>
+							</div>
+							<div class="col-12 mb-4">
+								<div class="form-check">
+									<input class="form-check-input" type="checkbox" value="1" id="privacyEnable" onchange="document.getElementById('submitButton').disabled = !this.checked;">
+									<label class="form-check-label" for="privacyEnable">
+										I consent to Rafiki Forex Bureau processing my information for this job application.
+									</label>
+								</div>
+							</div>
+							<div class="col-12">
+								<button type="submit" id="submitButton" class="btn rfb_Border_Custombtn" disabled>Submit application</button>
+							</div>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
 </section>
+
 <?php include 'includes/footer.php'; ?>

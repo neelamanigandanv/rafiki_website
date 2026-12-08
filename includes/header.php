@@ -32,7 +32,7 @@
     <link rel="stylesheet" href="<?=$url_path?>assets/css/style.css?v=<?=filemtime(__DIR__ . '/../assets/css/style.css')?>">
 
 
-<?php $rfb_nav_light = in_array(basename($_SERVER['PHP_SELF']), ['privacy-policy.php', 'terms-and-conditions.php']); ?>
+<?php $rfb_base = basename($_SERVER['PHP_SELF']); $rfb_nav_light = in_array($rfb_base, ['privacy-policy.php', 'terms-and-conditions.php', 'insight-details.php', 'careers.php']) || strpos($rfb_base, 'career-') === 0 || strpos($rfb_base, 'insight-') === 0 || strpos(str_replace('\\', '/', $_SERVER['PHP_SELF']), '/insights/') !== false; ?>
 <nav class="navbar navbar-expand-lg rfb_Navbar_Main fixed-top<?= $rfb_nav_light ? ' rfb_Navbar_Main--light' : '' ?>">
   <div class="container-fluid">
     <a class="navbar-brand" href="<?=$url_path?>index.php">

@@ -225,7 +225,7 @@
             </div>
             <div class="col-12 col-lg-6">
                 <div class="rfb_HomeTrust__visual">
-                    <img class="img-fluid" src="assets/images/trust-section2.svg">
+                    <img class="img-fluid" src="assets/images/trust-section2.svg" alt="Your Trust. Our Priority." width="773" height="650">
                 </div>
             </div>
         </div>
@@ -290,7 +290,7 @@
 					</div>
 					<h3>A Simpler Way to Exchange Foreign Currency</h3>
 					<p>Find out what to expect when exchanging foreign currency at a Rafiki counter, including clear steps and guidance.</p>
-					<a href="insight-details.php" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+					<a href="insights/buying-foreign-currency" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
 				</article>
 			</div>
 			<div class="col-12 col-md-6 col-lg-4">
@@ -300,7 +300,7 @@
 					</div>
 					<h3>Plan Your Foreign Currency Before You Travel</h3>
 					<p>Plan ahead by checking currency availability, identification needs and transaction requirements before you travel.</p>
-					<a href="insight-details.php" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+					<a href="insights/selling-foreign-currency" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
 				</article>
 			</div>
 			<div class="col-12 col-md-6 col-lg-4">
@@ -310,7 +310,7 @@
 					</div>
 					<h3>Know What to Check Before You Exchange</h3>
 					<p>Learn what to review during a currency exchange and how to keep transaction details for your records.</p>
-					<a href="insight-details.php" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+					<a href="insights/international-money-transfer" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
 				</article>
 			</div>
 		</div>
@@ -320,7 +320,7 @@
 <section class="rfb_HomeCareer">
 	<div class="container-fluid">
 		<div class="row align-items-center justify-content-between g-4 rfb_HomeCareer__row">
-			<div class="col-12 col-lg-5">
+			<div class="col-12 col-lg-6">
 				<span class="rfb_Highlighter">Careers</span>
 				<h2 class="rfb_Customtitle mb-8 mb-lg-20">Join the Team. <span class="rfb_Bluetext">Shape the Future.</span></h2>
 				<p>Explore career opportunities and help us make foreign exchange services more convenient for customers across Tanzania.</p>
@@ -330,7 +330,7 @@
 			</div>
 			<div class="col-12 col-lg-6">
 				<div class="rfb_HomeCareerGallery">
-					<img class="rfb_HomeCareerGallery__image" src="assets/images/career-section.svg" alt="Rafiki team collaborating at work" loading="lazy">
+					<img class="rfb_HomeCareerGallery__image" src="assets/images/career-section.svg" alt="Rafiki team collaborating at work" width="2243" height="1916" loading="lazy">
 				</div>
 			</div>
 		</div>

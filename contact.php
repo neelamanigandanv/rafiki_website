@@ -5,7 +5,7 @@
 	<div class="container-fluid">
 		<div class="row g-5 align-items-center">
 			<div class="col-12 col-lg-6 order-lg-2">
-				<img class="img-fluid rfb_Aboutbanner_Img w-100" src="assets/images/contact-banner.png">
+				<img class="img-fluid rfb_Aboutbanner_Img w-100" src="assets/images/contact-banner-old.jpg">
 			</div>
 			<div class="col-12 col-lg-6 order-lg-1">
 				<h1>Talk to our experts.</h1>
@@ -30,26 +30,26 @@
             <div class="col-12 col-lg-6">
                 <div class="rfb_Contactwrapitem rfb_ContactFormCard">
 
-                    <form class="white contact-form rfb_ContactForm" id="contactForm">
+                    <form class="white contact-form rfb_ContactForm" id="contactForm" novalidate>
                             <div class="row">
                                 
                                 <div class="col-lg-12">
                                     <div class="form-floating mb-3">
-                                      <input type="text" class="form-control" name="name" id="name" placeholder="Your name">
+                                      <input type="text" class="form-control" name="name" id="name" placeholder="Your name" required>
                                         <div class="error" id="name-error"></div>
                                       <label for="name">Name <span class="important">*</span></label>
                                     </div>
                                 </div>
                                 <div class="col-lg-12">
                                     <div class="form-floating mb-3">
-                                      <input type="tel" class="form-control" name="phone" id="phone" placeholder="Your phone number">
+                                      <input type="tel" class="form-control" name="phone" id="phone" placeholder="Your phone number" required>
                                         <div class="error" id="phone-error"></div>
                                       <label for="phone">Phone <span class="important">*</span></label>
                                     </div>
                                 </div>
                                 <div class="col-lg-12">
                                     <div class="form-floating mb-3">
-                                      <input type="email" class="form-control" name="email" id="email" placeholder="name@example.com">
+                                      <input type="email" class="form-control" name="email" id="email" placeholder="name@example.com" required>
                                         <div class="error" id="email-error"></div>
                                       <label for="email">Email address <span class="important">*</span></label>
                                     </div>
@@ -64,6 +64,7 @@
                                         <option value="agency-banking">Agency Banking Services (Wakala)</option>
                                         <option value="fx-advisory">Foreign Exchange (FX) Advisory</option>
                                       </select>
+                                        <div class="error" id="service-error"></div>
                                       <label for="service">Service of interest <span class="important">*</span></label>
                                     </div>
                                 </div>
@@ -154,6 +155,7 @@
 					<div class="rfb_BranchCardContent">
 						<h3>Dar es Salaam</h3>
 						<p>2098/05, Sea View, Obama Drive, Dar Es Salaam, Tanzania</p>
+						<p><a class="rfb_BranchCardPhone" href="tel:+255714511810"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>+255 714 511 810</span></a></p>
 					</div>
 				</article>
 			</div>
@@ -163,6 +165,7 @@
 					<div class="rfb_BranchCardContent">
 						<h3>Zanzibar</h3>
 						<p>Muzzamil Centre, Zanzibar, Tanzania</p>
+						<p><a class="rfb_BranchCardPhone" href="tel:+255715586344"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>+255 715 586 344</span></a></p>
 					</div>
 				</article>
 			</div>

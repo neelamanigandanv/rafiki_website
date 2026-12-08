@@ -1,0 +1,5 @@
+RewriteEngine On
+RewriteRule ^insights/buying-foreign-currency/?$ insights/buying-foreign-currency.php [L,NC]
+RewriteRule ^insights/selling-foreign-currency/?$ insights/selling-foreign-currency.php [L,NC]
+RewriteRule ^insights/international-money-transfer/?$ insights/international-money-transfer.php [L,NC]
+RewriteRule ^insights/([a-z0-9-]+)/?$ insight-details.php?article=$1 [QSA,L,NC]

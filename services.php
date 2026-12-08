@@ -123,52 +123,25 @@
 
 <section class="rfb_HomeServices rfb_ServiceCustomerRange" aria-labelledby="rfbServiceCustomerRangeTitle">
     <div class="container-fluid">
-        <div class="row justify-content-between mb-lg-32 rfb_HomeServicesIntro">
-            <div class="col-12 col-lg-8">
-                <h2 class="rfb_Customtitle" id="rfbServiceCustomerRangeTitle">We Serve a Wide Range of Customers</h2>
+        <div class="row align-items-center g-4 g-lg-5">
+            <div class="col-12 col-lg-5">
+                <div class="rfb_ServiceCustomerRange__copy">
+                    <p class="rfb_ServiceCustomerRange__eyebrow">CUSTOMER SEGMENTS</p>
+                    <h2 class="rfb_Customtitle" id="rfbServiceCustomerRangeTitle">We Serve a Wide Range of Customers</h2>
+                    <ul class="rfb_ServiceCustomerRange__list" id="rfbCustomerRangeList">
+                        <li>Corporates</li>
+                        <li>SME/MSME &ndash; Manufacturing</li>
+                        <li>Mining</li>
+                        <li>Importers, exporters and eligible traders / commercial customers</li>
+                        <li>Retail customers exchanging foreign currency</li>
+                        <li>Transport, logistics, hospitality and tourism sector</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-12 col-lg-7">
+                <img class="rfb_ServiceCustomerRange__image" id="rfbCustomerRangeImage" src="<?=$url_path?>assets/images/serve-industry-transparent.png" alt="Collage representing Rafiki customers across mining, manufacturing, trade, hospitality and foreign exchange" loading="lazy">
             </div>
         </div>
-        <div class="rfb_ServiceCustomerRange__viewport">
-            <div class="rfb_ServiceCustomerRange__track" role="list" aria-label="Customer types">
-                <article class="rfb_ServiceCustomerRange__card" role="listitem">
-                    <img src="<?=$url_path?>assets/images/customer-corporate-team.png" alt="Corporate colleagues collaborating over a laptop in an office" loading="lazy">
-                    <div class="rfb_ServiceCustomerRange__content">
-                        <h3>Corporates</h3>
-                    </div>
-                </article>
-                <article class="rfb_ServiceCustomerRange__card rfb_ServiceCustomerRange__card--manufacturing" role="listitem">
-                    <img src="<?=$url_path?>assets/images/customer-sme-manufacturing.jpeg" alt="Factory workers in safety equipment on a production floor" loading="lazy">
-                    <div class="rfb_ServiceCustomerRange__content">
-                        <h3>SME/MSME &ndash; Manufacturing</h3>
-                    </div>
-                </article>
-                <article class="rfb_ServiceCustomerRange__card" role="listitem">
-                    <img src="<?=$url_path?>assets/images/customer-mining-operations.png" alt="Excavator loading a haul truck at an open-pit mine" loading="lazy">
-                    <div class="rfb_ServiceCustomerRange__content">
-                        <h3>Mining</h3>
-                    </div>
-                </article>
-                <article class="rfb_ServiceCustomerRange__card" role="listitem">
-                    <img src="<?=$url_path?>assets/images/customer-import-export-trade.png" alt="Trade professionals reviewing cargo shipments at a port" loading="lazy">
-                    <div class="rfb_ServiceCustomerRange__content">
-                        <h3>Importers, exporters and eligible traders / commercial customers</h3>
-                    </div>
-                </article>
-                <article class="rfb_ServiceCustomerRange__card" role="listitem">
-                    <img src="<?=$url_path?>assets/images/customer-retail-foreign-exchange.jpeg" alt="Customers exchanging foreign currency across a counter" loading="lazy">
-                    <div class="rfb_ServiceCustomerRange__content">
-                        <h3>Retail customers exchanging foreign currency</h3>
-                    </div>
-                </article>
-                <article class="rfb_ServiceCustomerRange__card" role="listitem">
-                    <img src="<?=$url_path?>assets/images/customer-transport-logistics-hospitality-tourism.webp" alt="Group travelers riding in a Sprinter van for hotel transportation" loading="lazy">
-                    <div class="rfb_ServiceCustomerRange__content">
-                        <h3>Transport, logistics, hospitality and tourism sector</h3>
-                    </div>
-                </article>
-            </div>
-        </div>
-        <div class="rfb_ServiceCustomerRange__indicators" role="group" aria-label="Choose a group of customers"></div>
     </div>
 </section>
 
@@ -186,9 +159,9 @@
 					<div class="rfb_NewsCard__imageStage">
 						<img src="assets/images/blog-1.png" alt="Customer being assisted at a currency exchange counter">
 					</div>
-					<h3>Lorem ipsum dolor sit consectetur adipiscing elit consectetur 1</h3>
-					<p>Lorem ipsum dolor sit consectetur adipis 1...</p>
-					<a href="insight-details.php" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+					<h3>A Simpler Way to Exchange Foreign Currency</h3>
+					<p>Find out what to expect when exchanging foreign currency at a Rafiki counter, including clear steps and guidance.</p>
+					<a href="insights/buying-foreign-currency" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
 				</article>
 			</div>
 			<div class="col-12 col-md-6 col-lg-4">
@@ -196,9 +169,9 @@
 					<div class="rfb_NewsCard__imageStage">
 						<img src="assets/images/blog-2.png" alt="Traveler walking through a city">
 					</div>
-					<h3>Lorem ipsum dolor sit consectetur adipiscing elit consectetur 2</h3>
-					<p>Lorem ipsum dolor sit consectetur adipis 2...</p>
-					<a href="insight-details.php" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+					<h3>Plan Your Foreign Currency Before You Travel</h3>
+					<p>Plan ahead by checking currency availability, identification needs and transaction requirements before you travel.</p>
+					<a href="insights/selling-foreign-currency" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
 				</article>
 			</div>
 			<div class="col-12 col-md-6 col-lg-4">
@@ -206,9 +179,9 @@
 					<div class="rfb_NewsCard__imageStage">
 						<img src="assets/images/blog-3.png" alt="Hands exchanging a US dollar bill">
 					</div>
-					<h3>Lorem ipsum dolor sit consectetur adipiscing elit consectetur 3</h3>
-					<p>Lorem ipsum dolor sit consectetur adipis 3...</p>
-					<a href="insight-details.php" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+					<h3>Know What to Check Before You Exchange</h3>
+					<p>Learn what to review during a currency exchange and how to keep transaction details for your records.</p>
+					<a href="insights/international-money-transfer" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
 				</article>
 			</div>
 		</div>
@@ -308,85 +281,6 @@
     </div>
 </section>
 
-<script>
-document.addEventListener("DOMContentLoaded", () => {
-  const customerTrack = document.querySelector(".rfb_ServiceCustomerRange__track");
-  const customerCards = Array.from(document.querySelectorAll(".rfb_ServiceCustomerRange__card"));
-  const customerIndicators = document.querySelector(".rfb_ServiceCustomerRange__indicators");
 
-  if (!customerTrack || !customerCards.length || !customerIndicators) {
-    return;
-  }
-
-  let visibleCustomerCount = 0;
-  let currentCustomerPage = 0;
-
-  const getCurrentCustomerStart = () => {
-    if (!visibleCustomerCount) {
-      return 0;
-    }
-    const pageCount = Math.ceil(customerCards.length / visibleCustomerCount);
-    return currentCustomerPage === pageCount - 1
-      ? Math.max(0, customerCards.length - visibleCustomerCount)
-      : currentCustomerPage * visibleCustomerCount;
-  };
-
-  const updateCustomerCarousel = () => {
-    const pageCount = Math.ceil(customerCards.length / visibleCustomerCount);
-    const start = currentCustomerPage === pageCount - 1
-      ? Math.max(0, customerCards.length - visibleCustomerCount)
-      : currentCustomerPage * visibleCustomerCount;
-    const gap = parseFloat(window.getComputedStyle(customerTrack).gap) || 0;
-    const cardStep = customerCards[0].getBoundingClientRect().width + gap;
-    customerTrack.style.transform = `translateX(-${start * cardStep}px)`;
-
-    Array.from(customerIndicators.children).forEach((indicator, index) => {
-      const isActive = index === currentCustomerPage;
-      indicator.classList.toggle("active", isActive);
-      if (isActive) {
-        indicator.setAttribute("aria-current", "true");
-      } else {
-        indicator.removeAttribute("aria-current");
-      }
-    });
-  };
-
-  const renderCustomerCarousel = () => {
-    const previousStart = getCurrentCustomerStart();
-    visibleCustomerCount = window.matchMedia("(max-width: 575.98px)").matches
-      ? 1
-      : window.matchMedia("(max-width: 991.98px)").matches
-        ? 2
-        : 4;
-
-    const pageCount = Math.ceil(customerCards.length / visibleCustomerCount);
-    currentCustomerPage = Math.min(
-      Math.floor(previousStart / visibleCustomerCount),
-      pageCount - 1
-    );
-    customerIndicators.replaceChildren();
-
-    for (let page = 0; page < pageCount; page += 1) {
-      const start = page === pageCount - 1
-        ? Math.max(0, customerCards.length - visibleCustomerCount)
-        : page * visibleCustomerCount;
-      const end = Math.min(start + visibleCustomerCount, customerCards.length);
-      const indicator = document.createElement("button");
-      indicator.type = "button";
-      indicator.setAttribute("aria-label", `Show customers ${start + 1} to ${end}`);
-      indicator.addEventListener("click", () => {
-        currentCustomerPage = page;
-        updateCustomerCarousel();
-      });
-      customerIndicators.appendChild(indicator);
-    }
-
-    updateCustomerCarousel();
-  };
-
-  renderCustomerCarousel();
-  window.addEventListener("resize", renderCustomerCarousel);
-});
-</script>
 
 <?php include 'includes/footer.php'; ?>

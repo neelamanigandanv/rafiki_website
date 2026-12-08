@@ -45,21 +45,21 @@
 						<h3>Youth Empowerment Activities</h3>
 						<p>We equip young people with mentorship, practical skills and opportunities for personal and professional growth. By encouraging ambition, confidence and leadership, our initiatives help youth prepare for the future, realize their potential and contribute to stronger communities.</p>
 					</div>
-					<img src="assets/images/career-value-3.png" alt="A young professional using a tablet" loading="lazy">
+					<img src="assets/images/youth-empowernment-csr.jpeg" alt="An adult mentoring young people as they learn woodworking skills" loading="lazy">
 				</div>
 				<div class="tab-pane fade" id="csr-environment" role="tabpanel" aria-labelledby="csr-environment-tab" tabindex="0">
 					<div class="rfb_CsrProgramCopy">
 						<h3>Environmental Sustainability</h3>
 						<p>We promote responsible practices that protect natural resources and support healthier communities. Through awareness, local participation and practical actions, we encourage cleaner habits, reduce environmental impact and help build a more sustainable future for generations to come.</p>
 					</div>
-					<img src="assets/images/csr-environment.jpg" alt="Hands nurturing a seedling with the message, Stronger Communities. A Brighter Future." loading="lazy">
+					<img src="assets/images/environment-substainability2-csr.jpeg" alt="A woman holding a young seedling in a green environment" loading="lazy">
 				</div>
 				<div class="tab-pane fade" id="csr-community" role="tabpanel" aria-labelledby="csr-community-tab" tabindex="0">
 					<div class="rfb_CsrProgramCopy">
 						<h3>Community Support</h3>
 						<p>We work alongside communities and local partners to respond to real needs and strengthen wellbeing, inclusion and resilience. Through practical support and outreach, our initiatives build meaningful partnerships and create positive, lasting impact for the people we serve.</p>
 					</div>
-					<img src="assets/images/value-teams.png" alt="Colleagues collaborating around a table" loading="lazy">
+					<img src="assets/images/community-support-csr.jpeg" alt="Community volunteers holding signs to support local initiatives" loading="lazy">
 				</div>
 			</div>
 		</div>

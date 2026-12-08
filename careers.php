@@ -1,10 +1,5 @@
 <?php
  include 'includes/header.php'; ?>
-<style>
- 	.rfb_Navbar_Main{
- 		background-color: #151515;
- 	}
- </style>
 <!-- <section style="height: 100vh;" class="bg-fffbf5"></section> -->
 <section class="rfb_Careerbanner bg-fffbf5">
 	<div class="container-fluid">
@@ -32,7 +27,7 @@
 			</div>
 			<div class="col-12 col-lg-6 order-lg-1">
 				<h1>See the world differently. <br> <span class="rfb_Bluetext"> Be seen differently.</span></h1>
-				<p class="mb-40">Lorem ipsum dolor sit amet, consectetur. consectetur adipiscing elit. Vestibulum vel lacus at neque ullamcorper convallis.</p>
+				<p class="mb-40">Join a team that connects people, businesses, and communities across Tanzania through trusted foreign exchange services. At Rafiki, your work makes a real impact every day.</p>
                 <a class="btn rfb_Border_Custombtn" href="#open-positions">View Open positions</a>
 			</div>
 		</div>
@@ -44,32 +39,32 @@
 		<div class="row justify-content-between">
 			<div class="col-12 col-lg-6">
 				<h2 class="rfb_Customtitle mb-12">Our values</h2>
-				<p class="mb-40">Lorem ipsum dolor sit amet, consectetur. consectetur adipiscing elit. Vestibulum vel lacus at neque ullamcorper convallis.</p>
+				<p class="mb-40">The principles that guide how we work at Rafiki, shape our culture, and define the way we serve our customers every day.</p>
 			</div>
 		</div>
 		<div class="row g-5 justify-content-between">
 			<div class="col-12 col-lg-4">
 				<div class="rfb_Servicecard values">
-				        <img class="icon" src="assets/images/icons/empowerment.svg" alt="empowerment">
-                        <h3>Empowerment</h3>
-			            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vel lacus at neque ullamcorper convallis. Integer imperdiet, orci sed dictum lacinia, justo felis volutpat neque.</p>
+				        <img class="icon" src="assets/images/icons/empowerment.svg" alt="Customer First">
+                        <h3>Customer First</h3>
+			            <p>We put our clients at the heart of every decision, delivering transparent, reliable foreign exchange services tailored to their needs.</p>
 
 				</div>
 			</div>
 			<div class="col-12 col-lg-4">
 				<div class="rfb_Servicecard values">
-				        <img class="icon" src="assets/images/icons/collaboration.svg" alt="collaboration">
-                        <h3>Collaboration</h3>
-			            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vel lacus at neque ullamcorper convallis. Integer imperdiet, orci sed dictum lacinia, justo felis volutpat neque.</p>
+				        <img class="icon" src="assets/images/icons/collaboration.svg" alt="Integrity and Trust">
+                        <h3>Integrity &amp; Trust</h3>
+			            <p>We uphold the highest ethical standards and regulatory compliance, earning the confidence of our customers, partners, and communities.</p>
 
 				</div>
 			</div>
 			<div class="col-12 col-lg-4">
                 <div class="rfb_Servicecard values">
-				        <img class="icon" src="assets/images/icons/compassion.svg" alt="compassion">
-                        <h3>Compassion</h3>
+				        <img class="icon" src="assets/images/icons/compassion.svg" alt="Innovation">
+                        <h3>Innovation</h3>
 
-			            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vel lacus at neque ullamcorper convallis. Integer imperdiet, orci sed dictum lacinia, justo felis volutpat neque.</p>
+			            <p>We embrace smarter ways of working and new technologies to make currency exchange faster, safer, and more convenient for everyone.</p>
 				</div>
 			</div>
 			<!-- <div class="col-12 col-lg-3">
@@ -117,7 +112,7 @@
 			</div>
 			<div class="col-12 col-lg-4">
                 <article class="rfb_CareerReasons__card">
-                	<img class="rfb_CareerReasons__image" src="assets/images/career-value-3.png" alt="">
+                	<img class="rfb_CareerReasons__image" src="assets/images/career-value-3.jpg" alt="">
                 	<div class="rfb_CareerReasons__content">
                 		<h3>Redefine an industry</h3>
                 	</div>
@@ -129,33 +124,73 @@
 
 <section class="rfb_CareerWhy">
 	<div class="container-fluid">
-		<div class="row g-5">
-			<div class="col-12 col-lg-5">
-				<div class="rfb_CareerWhy__intro">
-					<h2 class="rfb_Customtitle">Why work at <span class="rfb_Bluetext">Rafiki?</span></h2>
-					<p>Lorem ipsum dolor sit amet, consectetur. consectetur adipiscing elit. Vestibulum vel lacus at neque ullamcorper convallis.</p>
+		<div class="rfb_CareerBenefits__intro">
+			<h2 class="rfb_Customtitle">Why work at <span class="rfb_Bluetext">Rafiki?</span></h2>
+		</div>
+		<div class="rfb_CareerBenefits__list">
+			<article class="rfb_CareerBenefits__item">
+				<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/competitive-compensation.svg" alt="" aria-hidden="true"></span>
+				<div>
+					<h4>Competitive compensation</h4>
+					<p>Feel recognized for the expertise and effort you bring.</p>
 				</div>
-			</div>
-			<div class="col-12 col-lg-7">
-				<div class="rfb_CareerWhy__list">
-					<article class="rfb_CareerWhy__card">
-						<span class="rfb_CareerWhy__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M15 9.5c0-1.1-1.3-2-3-2s-3 .9-3 2 1.3 2 3 2 3 .9 3 2-1.3 2-3 2-3-.9-3-2"></path><path d="M12 6.5v11"></path></svg></span>
-						<h3>Competitive compensation</h3>
-					</article>
-					<article class="rfb_CareerWhy__card">
-						<span class="rfb_CareerWhy__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3 19 6v5c0 4.7-3 8-7 10-4-2-7-5.3-7-10V6l7-3Z"></path><path d="m9 12 2 2 4-4"></path></svg></span>
-						<h3>Company Health Insurance</h3>
-					</article>
-					<article class="rfb_CareerWhy__card">
-						<span class="rfb_CareerWhy__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="4" y="4" width="16" height="13" rx="1.5"></rect><path d="M2.5 20h19l-1.5-3h-16l-1.5 3Z"></path></svg></span>
-						<h3>Top of the line equipment</h3>
-					</article>
-					<article class="rfb_CareerWhy__card">
-						<span class="rfb_CareerWhy__icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="4" y="5" width="16" height="16" rx="2"></rect><path d="M8 3v4M16 3v4M4 10h16"></path><path d="m9 15 2 2 4-4"></path></svg></span>
-						<h3>Flexible Vacation Policy</h3>
-					</article>
+			</article>
+			<article class="rfb_CareerBenefits__item">
+				<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/comprehensive-coverage.svg" alt="" aria-hidden="true"></span>
+				<div>
+					<h4>Health coverage</h4>
+					<p>Find support for your health and wellbeing.</p>
 				</div>
-			</div>
+			</article>
+			<article class="rfb_CareerBenefits__item">
+				<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/hybrid-work-model.svg" alt="" aria-hidden="true"></span>
+				<div>
+					<h4>Modern tools and equipment</h4>
+					<p>Use the resources and technology to do your best work.</p>
+				</div>
+			</article>
+			<article class="rfb_CareerBenefits__item">
+				<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/take-time-off.svg" alt="" aria-hidden="true"></span>
+				<div>
+					<h4>Flexible time off</h4>
+					<p>Make time to recharge and maintain balance.</p>
+				</div>
+			</article>
+			<article class="rfb_CareerBenefits__item">
+				<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/care-for-your-family.svg" alt="" aria-hidden="true"></span>
+				<div>
+					<h4>A supportive, inclusive team</h4>
+					<p>Bring your perspective to a team that values collaboration.</p>
+				</div>
+			</article>
+			<article class="rfb_CareerBenefits__item">
+				<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/support-your-community.svg" alt="" aria-hidden="true"></span>
+				<div>
+					<h4>Meaningful work</h4>
+					<p>Help provide reliable foreign exchange services for customers.</p>
+				</div>
+			</article>
+			<article class="rfb_CareerBenefits__item">
+				<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/take-time-off.svg" alt="" aria-hidden="true"></span>
+				<div>
+					<h4>Unlimited time off</h4>
+					<p>Take time off when you need it.</p>
+				</div>
+			</article>
+			<article class="rfb_CareerBenefits__item">
+				<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/care-for-your-family.svg" alt="" aria-hidden="true"></span>
+				<div>
+					<h4>Caregiver leave</h4>
+					<p>Primary caregiver leave to care for your family.</p>
+				</div>
+			</article>
+			<article class="rfb_CareerBenefits__item">
+				<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/support-your-community.svg" alt="" aria-hidden="true"></span>
+				<div>
+					<h4>Volunteer time off</h4>
+					<p>Support your community with time to volunteer.</p>
+				</div>
+			</article>
 		</div>
 	</div>
 </section>
@@ -234,8 +269,8 @@
         	<div class="col-12">
         		<div class="open-position-card">
         			<div class="designation">
-						<h3>Marketing Manager</h3>
-						<p class="">Lorem ipsum dolor sit amet, consectetur. consectetur adipiscing elit. Vestibulum vel lacus at neque ullamcorper convallis.</p>
+						<h3>Teller / Customer Service Officer</h3>
+						<p class="">Serve walk-in customers with currency exchange and remittance transactions, ensuring accuracy, speed, and a friendly experience at the counter.</p>
         			</div>
         			<div class="location">
         				<ul>
@@ -250,14 +285,14 @@
 						</ul>
         			</div>
         			<div class="col-button">
-                		<a class="btn rfb_Border_Custombtn" href="career-details.php">Apply</a>
+                		<a class="btn rfb_Border_Custombtn" href="career-teller-customer-service-officer.php">Apply</a>
         			</div>
         		</div>
         		<div class="open-position-card">
         			
         			<div class="designation">
 						<h3>Branch Manager</h3>
-						<p class="">Lorem ipsum dolor sit amet, consectetur. consectetur adipiscing elit. Vestibulum vel lacus at neque ullamcorper convallis.</p>
+						<p class="">Lead branch operations, guide the team, and uphold compliance and service standards while driving growth and customer satisfaction.</p>
         			</div>
         			<div class="location">
         				<ul>
@@ -272,18 +307,16 @@
 						</ul>
         			</div>
         			<div class="col-button">
-                		<a class="btn rfb_Border_Custombtn" href="career-details.php">Apply</a>
+                		<a class="btn rfb_Border_Custombtn" href="career-branch-manager.php">Apply</a>
         			</div>
         		</div>
         		<div class="open-position-card">
         			
         			<div class="designation">
-						<h3>Marketing Manager</h3>
-						<p class="">Lorem ipsum dolor sit amet, consectetur. consectetur adipiscing elit. Vestibulum vel lacus at neque ullamcorper convallis.</p>
+						<h3>Compliance &amp; AML Officer</h3>
+						<p class="">Support regulatory compliance and AML/KYC processes, helping safeguard our customers and maintain Rafiki's high ethical standards.</p>
         			</div>
         			<div class="location">
-        				<!-- <p>Full time</p>
-        				<p>Dar es Salaam, Tanzania</p> -->
         				<ul>
         					<li>
                             	<img class="icon" src="assets/images/time-ico.svg">
@@ -296,7 +329,7 @@
 						</ul>
         			</div>
         			<div class="col-button">
-                		<a class="btn rfb_Border_Custombtn" href="career-details.php">Apply</a>
+                		<a class="btn rfb_Border_Custombtn" href="career-compliance-aml-officer.php">Apply</a>
         			</div>
         		</div>
 
@@ -372,74 +405,6 @@
 			</div> -->
 		</div>
     </div>
-</section>
-
-<section class="rfb_CareerBenefits">
-	<div class="container-fluid">
-		<div class="row align-items-center g-5">
-			<div class="col-12 col-lg-7">
-				<div class="rfb_CareerBenefits__intro">
-					<h2 class="rfb_Customtitle">Company Benefits</h2>
-					<h3>Support for your work and life</h3>
-					<p>From time to recharge to support for your family, explore the benefits available to our team.</p>
-				</div>
-				<div class="rfb_CareerBenefits__list">
-					<article class="rfb_CareerBenefits__item">
-						<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/take-time-off.svg" alt="" aria-hidden="true"></span>
-						<div>
-							<h4>Unlimited time off</h4>
-							<p>Take time off when you need it.</p>
-						</div>
-					</article>
-					<article class="rfb_CareerBenefits__item">
-						<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/care-for-your-family.svg" alt="" aria-hidden="true"></span>
-						<div>
-							<h4>Caregiver leave</h4>
-							<p>Primary caregiver leave to care for your family.</p>
-						</div>
-					</article>
-					<article class="rfb_CareerBenefits__item">
-						<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/comprehensive-coverage.svg" alt="" aria-hidden="true"></span>
-						<div>
-							<h4>Health coverage</h4>
-							<p>Comprehensive medical, dental, and vision insurance.</p>
-						</div>
-					</article>
-					<article class="rfb_CareerBenefits__item">
-						<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/competitive-compensation.svg" alt="" aria-hidden="true"></span>
-						<div>
-							<h4>Competitive compensation</h4>
-							<p>Includes 401(k), tuition assistance, and HSA contribution.</p>
-						</div>
-					</article>
-					<article class="rfb_CareerBenefits__item">
-						<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/support-your-community.svg" alt="" aria-hidden="true"></span>
-						<div>
-							<h4>Volunteer time off</h4>
-							<p>Support your community with time to volunteer.</p>
-						</div>
-					</article>
-					<article class="rfb_CareerBenefits__item">
-						<span class="rfb_CareerBenefits__icon"><img src="assets/images/icons/hybrid-work-model.svg" alt="" aria-hidden="true"></span>
-						<div>
-							<h4>Hybrid work model</h4>
-							<p>Split time between the office and home.</p>
-						</div>
-					</article>
-				</div>
-			</div>
-			<div class="col-12 col-lg-5">
-				<div class="rfb_CareerBenefits__gallery" aria-label="Rafiki team at work">
-					<img src="assets/images/career-bnr-1.png" alt="Colleagues working together around a laptop" loading="lazy">
-					<img src="assets/images/career-bnr-2.png" alt="Team member sharing ideas with a colleague" loading="lazy">
-					<img src="assets/images/career-bnr-3.png" alt="Colleague working on a laptop" loading="lazy">
-					<img src="assets/images/career-bnr-4.png" alt="Colleagues discussing work together" loading="lazy">
-					<img src="assets/images/career-bnr-5.png" alt="Cash being handled at a service counter" loading="lazy">
-					<img src="assets/images/career-value-4.png" alt="Team collaborating around a table" loading="lazy">
-				</div>
-			</div>
-		</div>
-	</div>
 </section>
 
 <!-- <section class="bg-fffbf5">

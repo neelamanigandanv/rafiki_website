@@ -1,0 +1,160 @@
+<?php include 'includes/header.php'; ?>
+
+<section class="rfb_CareerDetailHero bg-fffbf5">
+	<div class="container-fluid">
+		<div class="row align-items-center g-4 g-lg-5">
+			<div class="col-12 col-lg-6 order-lg-2">
+				<div class="rfb_CareerDetailHero__media">
+					<img src="assets/images/sales-manager.png" alt="Branch Manager role at Rafiki Forex Bureau">
+				</div>
+			</div>
+			<div class="col-12 col-lg-6 order-lg-1">
+				<div class="rfb_CareerDetailHero__meta">
+					<a class="rfb_InsightBack" href="careers.php#open-positions"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i><span>Back to Careers</span></a>
+					<span class="rfb_InsightTag">Branch Operations</span>
+					<h1 class="rfb_CareerDetailTitle">Branch Manager</h1>
+					<ul class="rfb_CareerDetailMeta">
+						<li><i class="fa-regular fa-clock" aria-hidden="true"></i><span>Full-time</span></li>
+						<li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Dar es Salaam, Tanzania</span></li>
+						<li><i class="fa-regular fa-building" aria-hidden="true"></i><span>Rafiki Forex Bureau</span></li>
+					</ul>
+					<p class="rfb_CareerDetailLead">Lead a Rafiki branch team to deliver exceptional forex services, strong compliance, and sustainable growth while building lasting customer trust.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="rfb_CareerDetailBody bg-fffbf5">
+	<div class="container-fluid">
+		<div class="row justify-content-between">
+			<div class="col-12 col-lg-7">
+				<div class="rfb_CareerDetailContent">
+					<div class="rfb_CareerDetailBlock">
+						<span class="rfb_Highlighter">Overview</span>
+						<h2>About the role</h2>
+						<p>Rafiki Forex Bureau is looking for a Branch Manager to oversee daily branch operations and lead a high-performing team. You will be responsible for service quality, operational controls, regulatory compliance, and achieving branch business targets.</p>
+						<p>This role is suited to a hands-on leader with strong people skills and a solid understanding of forex or financial services operations.</p>
+					</div>
+
+					<div class="rfb_CareerDetailBlock">
+						<span class="rfb_Highlighter">Responsibilities</span>
+						<h2>What you will do</h2>
+						<ul class="rfb_CareerDetailList">
+							<li>Oversee daily branch operations, cash management, and service delivery to ensure a smooth customer experience.</li>
+							<li>Lead, coach, and schedule the branch team, fostering a culture of accountability and customer focus.</li>
+							<li>Ensure compliance with Bank of Tanzania regulations, AML/KYC requirements, and internal policies.</li>
+							<li>Monitor branch performance against targets and implement actions to grow the customer base and revenue.</li>
+							<li>Handle escalated customer issues and maintain strong relationships with key clients and partners.</li>
+							<li>Review daily transactions, reconciliations, and reports to ensure accuracy and control.</li>
+							<li>Coordinate with head office on operations, reporting, marketing activities, and audits.</li>
+						</ul>
+					</div>
+
+					<div class="rfb_CareerDetailBlock">
+						<span class="rfb_Highlighter">Qualifications</span>
+						<h2>What we are looking for</h2>
+						<ul class="rfb_CareerDetailList">
+							<li>Bachelor's degree in Business, Finance, Accounting, or a related field.</li>
+							<li>3+ years of experience in branch operations or team leadership, preferably in forex, banking, or financial services.</li>
+							<li>Good knowledge of foreign exchange operations and regulatory/compliance requirements.</li>
+							<li>Strong leadership, decision-making, and problem-solving skills.</li>
+							<li>Excellent communication and customer relationship skills in English and Swahili.</li>
+							<li>High integrity with the ability to manage cash controls and operational risk.</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+
+			<div class="col-12 col-lg-4">
+				<aside class="rfb_CareerDetailAside">
+					<div class="rfb_CareerDetailSummary">
+						<h3>Job summary</h3>
+						<dl>
+							<div>
+								<dt>Position</dt>
+								<dd>Branch Manager</dd>
+							</div>
+							<div>
+								<dt>Location</dt>
+								<dd>Dar es Salaam, Tanzania</dd>
+							</div>
+							<div>
+								<dt>Employment type</dt>
+								<dd>Full-time</dd>
+							</div>
+							<div>
+								<dt>Department</dt>
+								<dd>Branch Operations</dd>
+							</div>
+							<div>
+								<dt>Apply by</dt>
+								<dd>Send your CV and cover letter</dd>
+							</div>
+						</dl>
+						<a class="btn rfb_Border_Custombtn" href="#apply-form">Apply for this job</a>
+					</div>
+				</aside>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="rfb_CareerApply bg-fffbf5" id="apply-form">
+	<div class="container-fluid">
+		<div class="row justify-content-center">
+			<div class="col-12 col-lg-9">
+				<div class="rfb_CareerApplyCard">
+					<span class="rfb_Highlighter">Application Form</span>
+					<h2 class="rfb_CareerApplyCard__title">Apply for Branch Manager</h2>
+					<p class="rfb_CareerApplyCard__lead">Fill in your details below and our team will get back to you. You can also email your CV to <a href="mailto:inquiries@rafikiforex.co.tz">inquiries@rafikiforex.co.tz</a>.</p>
+					<form class="contact-form" id="contactForm" novalidate>
+						<div class="row">
+							<div class="col-12 col-md-6 mb-3">
+								<label class="form-label" for="name">Full name <span class="text-danger">*</span></label>
+								<input type="text" class="form-control" name="name" id="name" placeholder="Your full name" required>
+								<div class="error" id="name-error"></div>
+							</div>
+							<div class="col-12 col-md-6 mb-3">
+								<label class="form-label" for="email">Email address <span class="text-danger">*</span></label>
+								<input type="email" class="form-control" name="email" id="email" placeholder="you@example.com" required>
+								<div class="error" id="email-error"></div>
+							</div>
+							<div class="col-12 col-md-6 mb-3">
+								<label class="form-label" for="phone">Phone number</label>
+								<input type="tel" class="form-control" name="phone" id="phone" placeholder="+255 ...">
+							</div>
+							<div class="col-12 col-md-6 mb-3">
+								<label class="form-label" for="linkedin">LinkedIn profile</label>
+								<input type="url" class="form-control" name="linkedin" id="linkedin" placeholder="https://linkedin.com/in/...">
+								<div class="error" id="linkedin-error"></div>
+							</div>
+							<div class="col-12 mb-3">
+								<label class="form-label" for="formFile">Upload CV / Resume</label>
+								<input class="form-control" type="file" id="formFile" name="resume">
+							</div>
+							<div class="col-12 mb-3">
+								<label class="form-label" for="message">Tell us about yourself</label>
+								<textarea class="form-control" id="message" name="message" rows="5" placeholder="A short note about your experience and why you'd be a great fit..."></textarea>
+								<div class="error" id="message-error"></div>
+							</div>
+							<div class="col-12 mb-4">
+								<div class="form-check">
+									<input class="form-check-input" type="checkbox" value="1" id="privacyEnable" onchange="document.getElementById('submitButton').disabled = !this.checked;">
+									<label class="form-check-label" for="privacyEnable">
+										I consent to Rafiki Forex Bureau processing my information for this job application.
+									</label>
+								</div>
+							</div>
+							<div class="col-12">
+								<button type="submit" id="submitButton" class="btn rfb_Border_Custombtn" disabled>Submit application</button>
+							</div>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<?php include 'includes/footer.php'; ?>

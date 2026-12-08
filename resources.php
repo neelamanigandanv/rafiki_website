@@ -5,10 +5,10 @@
 	<div class="container-fluid">
 		<div class="row g-5 align-items-center">
 			<div class="col-12 col-lg-6 order-lg-2">
-				<img class="img-fluid rfb_Aboutbanner_Img w-100" src="assets/images/resources-banner.png">
+				<img class="img-fluid rfb_Aboutbanner_Img w-100" src="assets/images/rafiki_insights_banner.svg">
 			</div>
 			<div class="col-12 col-lg-6 order-lg-1">
-				<h1>Stay informed with extensive articles</h1>
+				<h1>Stay informed with news &amp; articles about forex from Rafiki</h1>
 			</div>
 		</div>
 	</div>
@@ -46,29 +46,29 @@
         <div class="row justify-content-between">
             <div class="col-12 col-lg-4">
                 <div class="rfb_Servicecard resources">
-                    <img class="w-100" src="assets/images/resource-1.jpg">
-                        <h3>Lorem ipsum dolor sitamet consectetur</h3>
+                    <img class="w-100" src="assets/images/blog-1.png" alt="Customer being assisted at a currency exchange counter">
+                        <h3>A Simpler Way to Exchange Foreign Currency</h3>
                         
-                        <a class="btn rfb_Border_Custombtn" href="insight-details.php">Read more</a>
+                        <a class="btn rfb_Border_Custombtn" href="insights/buying-foreign-currency">Read more</a>
                 </div>
             </div>
             <div class="col-12 col-lg-4">
                 <div class="rfb_Servicecard resources">
-                        <img class="w-100" src="assets/images/resource-2.jpg">
+                        <img class="w-100" src="assets/images/blog-2.png" alt="Traveler walking through a city">
                     
-                        <h3>Lorem ipsum dolor sitamet consectetur</h3>
+                        <h3>Plan Your Foreign Currency Before You Travel</h3>
                         
-                        <a class="btn rfb_Border_Custombtn" href="insight-details.php">Read more</a>
+                        <a class="btn rfb_Border_Custombtn" href="insights/selling-foreign-currency">Read more</a>
                     
                 </div>
             </div>
             <div class="col-12 col-lg-4">
                 <div class="rfb_Servicecard resources">
-                        <img class="w-100" src="assets/images/resource-3.jpg">
+                        <img class="w-100" src="assets/images/blog-3.png" alt="Hands exchanging a US dollar bill">
                     
-                        <h3>Bank Lorem ipsum dolor sitamet consectetur</h3>
+                        <h3>Know What to Check Before You Exchange</h3>
                         
-                        <a class="btn rfb_Border_Custombtn" href="insight-details.php">Read more</a>
+                        <a class="btn rfb_Border_Custombtn" href="insights/international-money-transfer">Read more</a>
                     
                 </div>
             </div>
