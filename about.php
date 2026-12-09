@@ -666,12 +666,15 @@
 			<div class="col-12 col-lg-5">
 				<span class="rfb_Highlighter">Careers</span>
 				<h2 class="rfb_Customtitle mb-8 mb-lg-20">Join the Team. <span class="rfb_Bluetext">Shape the Future.</span></h2>
+				<div class="rfb_HomeCareerGallery d-lg-none mb-24">
+					<img class="rfb_HomeCareerGallery__image" src="assets/images/career-section.svg" alt="Rafiki team collaborating at work" loading="lazy">
+				</div>
 				<p>Explore career opportunities and help us make foreign exchange services more convenient for customers across Tanzania.</p>
 				<a class="rfb_HomeCareer__link" href="careers.php">
 					Explore Open Positions <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
 				</a>
 			</div>
-			<div class="col-12 col-lg-6">
+			<div class="col-12 col-lg-6 d-none d-lg-block">
 				<div class="rfb_HomeCareerGallery">
 					<img class="rfb_HomeCareerGallery__image" src="assets/images/career-section.svg" alt="Rafiki team collaborating at work" loading="lazy">
 				</div>

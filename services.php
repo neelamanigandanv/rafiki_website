@@ -109,7 +109,10 @@
 </section>
 <section class="rfb_ServiceTargetImage" aria-label="For Every Journey, Every Transaction">
     <div class="rfb_ServiceTargetImage__visual">
-        <img src="<?=$url_path?>assets/images/rafiki_banner2.0.svg" alt="Rafiki banner with a traveler and the words For Every Journey, Every Transaction." loading="lazy">
+        <picture>
+            <source media="(max-width: 767.98px)" srcset="<?=$url_path?>assets/images/journey_banner_mobile.svg">
+            <img src="<?=$url_path?>assets/images/rafiki_banner2.0.svg" alt="Rafiki banner with a traveler and the words For Every Journey, Every Transaction." loading="lazy">
+        </picture>
         <div class="rfb_ServiceTargetImage__composition">
             <div class="rfb_ServiceTargetImage__branding">
                 <div class="rfb_ServiceTargetImage__message" aria-hidden="true">
@@ -124,10 +127,13 @@
 <section class="rfb_HomeServices rfb_ServiceCustomerRange" aria-labelledby="rfbServiceCustomerRangeTitle">
     <div class="container-fluid">
         <div class="row align-items-center g-4 g-lg-5">
-            <div class="col-12 col-lg-5">
+            <div class="col-12 col-lg-5 order-lg-1">
                 <div class="rfb_ServiceCustomerRange__copy">
                     <p class="rfb_ServiceCustomerRange__eyebrow">CUSTOMER SEGMENTS</p>
                     <h2 class="rfb_Customtitle" id="rfbServiceCustomerRangeTitle">We Serve a Wide Range of Customers</h2>
+                    <div class="rfb_ServiceCustomerRange__imageWrap d-lg-none mb-24">
+                        <img class="rfb_ServiceCustomerRange__image" src="<?=$url_path?>assets/images/serve-industry-transparent.png" alt="Collage representing Rafiki customers across mining, manufacturing, trade, hospitality and foreign exchange" loading="lazy">
+                    </div>
                     <ul class="rfb_ServiceCustomerRange__list" id="rfbCustomerRangeList">
                         <li>Corporates</li>
                         <li>SME/MSME &ndash; Manufacturing</li>
@@ -138,7 +144,7 @@
                     </ul>
                 </div>
             </div>
-            <div class="col-12 col-lg-7">
+            <div class="col-12 col-lg-7 order-lg-2 d-none d-lg-block">
                 <img class="rfb_ServiceCustomerRange__image" id="rfbCustomerRangeImage" src="<?=$url_path?>assets/images/serve-industry-transparent.png" alt="Collage representing Rafiki customers across mining, manufacturing, trade, hospitality and foreign exchange" loading="lazy">
             </div>
         </div>
@@ -191,14 +197,15 @@
 <section class="bg-292a2b position-relative rfb_HomeFooterCta">
     <div class="container-fluid">
         <div class="row align-items-center">
-            <div class="col-12 col-lg-6">
+            <div class="col-12 col-lg-6 rfb_HomeFooterCta__content">
                 <h2 class="rfb_Customtitle rfb_HomeFooterCta__title">Talk to Our Team</h2>
                 <p class="rfb_HomeFooterCta__copy">Contact our team today to learn how we can help you make better forex decisions.</p>
                 <a class="btn rfb_Border_Custombtn rfb_HomeFooterCta__button" href="contact.php">Contact us</a>
             </div>
-			<div class="col-12 col-lg-6">
-                    <img class="img-fluid invisible" src="assets/images/service-bank-agency-detail.png">
-                    <img class="right-aligned" src="assets/images/agency-trust2.png">
+			<div class="col-12 col-lg-6 rfb_HomeFooterCta__media">
+                    <img class="img-fluid invisible d-none d-lg-block" src="assets/images/service-bank-agency-detail.png">
+                    <img class="img-fluid w-100 rfb_HomeFooterCta__mobileBanner d-lg-none" src="assets/images/footer-cta-banner-mobile1.svg" alt="Talk to our team">
+                    <img class="right-aligned d-none d-lg-block" src="assets/images/agency-trust2.png" alt="Talk to our team">
             </div>
             
         </div>

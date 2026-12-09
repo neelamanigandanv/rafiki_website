@@ -55,17 +55,20 @@
                                     </div>
                                 </div>
                                 <div class="col-lg-12">
-                                    <div class="form-floating mb-3">
-                                      <select class="form-select" id="service" name="service" required>
-                                        <option value="" selected disabled hidden></option>
-                                        <option value="corporate-forex">Corporate Forex: Account-to-Account</option>
-                                        <option value="cash-at-counter">Counter Foreign Exchange Services</option>
-                                        <option value="digital-cash-exchange">Digital and Cash Currency Exchange</option>
-                                        <option value="agency-banking">Agency Banking Services (Wakala)</option>
-                                        <option value="fx-advisory">Foreign Exchange (FX) Advisory</option>
-                                      </select>
+                                    <div class="form-floating mb-3 rfb_ServiceSelectWrap">
+                                      <input type="hidden" name="service" id="service" value="" required>
+                                      <button type="button" class="form-select rfb_ServiceSelectBtn" id="service_btn" aria-haspopup="listbox" aria-expanded="false">
+                                        <span class="rfb_ServiceSelectValue" id="service_value"></span>
+                                      </button>
+                                      <label for="service_btn" class="rfb_ServiceSelectLabel">Service of interest <span class="important">*</span></label>
+                                      <ul class="rfb_ServiceSelectList" id="service_list" role="listbox" aria-label="Service of interest">
+                                        <li role="option" data-value="corporate-forex">Corporate Forex: Account-to-Account</li>
+                                        <li role="option" data-value="cash-at-counter">Counter Foreign Exchange Services</li>
+                                        <li role="option" data-value="digital-cash-exchange">Digital and Cash Currency Exchange</li>
+                                        <li role="option" data-value="agency-banking">Agency Banking Services (Wakala)</li>
+                                        <li role="option" data-value="fx-advisory">Foreign Exchange (FX) Advisory</li>
+                                      </ul>
                                         <div class="error" id="service-error"></div>
-                                      <label for="service">Service of interest <span class="important">*</span></label>
                                     </div>
                                 </div>
                                 <div class="col-lg-12">

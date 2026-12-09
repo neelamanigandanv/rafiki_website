@@ -1,10 +1,10 @@
-<?php
+﻿<?php
  include 'includes/header.php'; ?>
 <!-- <section style="height: 100vh;" class="bg-fffbf5"></section> -->
 <section class="rfb_Careerbanner bg-fffbf5">
 	<div class="container-fluid">
 		<div class="row g-5 align-items-center">
-			<div class="col-12 col-lg-6 order-lg-2">
+			<div class="col-12 col-lg-6 order-lg-2 d-none d-lg-block">
 				<!-- <img class="img-fluid rfb_Aboutbanner_Img w-100" src="assets/images/career-bnr.png"> -->
 				<img class="img-fluid w-100" src="assets/images/career-bnr.png">
 				<!-- <div class="collage-wrap" id="collage">
@@ -28,6 +28,9 @@
 			<div class="col-12 col-lg-6 order-lg-1">
 				<h1>See the world differently. <br> <span class="rfb_Bluetext"> Be seen differently.</span></h1>
 				<p class="mb-40">Join a team that connects people, businesses, and communities across Tanzania through trusted foreign exchange services. At Rafiki, your work makes a real impact every day.</p>
+				<div class="rfb_Careerbanner__mobileImage d-lg-none mb-24">
+					<img class="img-fluid w-100" src="assets/images/career-bnr.png" alt="Rafiki team careers">
+				</div>
                 <a class="btn rfb_Border_Custombtn" href="#open-positions">View Open positions</a>
 			</div>
 		</div>
@@ -270,7 +273,7 @@
         		<div class="open-position-card">
         			<div class="designation">
 						<h3>Teller / Customer Service Officer</h3>
-						<p class="">Serve walk-in customers with currency exchange and remittance transactions, ensuring accuracy, speed, and a friendly experience at the counter.</p>
+						<p class="">Ideal for young graduates or freshers (0–2 years’ experience) with a flair for customer service, marketing, and sales, ready to learn and grow with Rafiki.</p>
         			</div>
         			<div class="location">
         				<ul>
@@ -288,52 +291,8 @@
                 		<a class="btn rfb_Border_Custombtn" href="career-teller-customer-service-officer.php">Apply</a>
         			</div>
         		</div>
-        		<div class="open-position-card">
-        			
-        			<div class="designation">
-						<h3>Branch Manager</h3>
-						<p class="">Lead branch operations, guide the team, and uphold compliance and service standards while driving growth and customer satisfaction.</p>
-        			</div>
-        			<div class="location">
-        				<ul>
-        					<li>
-                            	<img class="icon" src="assets/images/time-ico.svg">
-                            	Full time
-							</li>
-							<li>
-                            	<img class="icon" src="assets/images/address-ico.svg">
-                            	Dar es Salaam, Tanzania
-							</li>
-						</ul>
-        			</div>
-        			<div class="col-button">
-                		<a class="btn rfb_Border_Custombtn" href="career-branch-manager.php">Apply</a>
-        			</div>
-        		</div>
-        		<div class="open-position-card">
-        			
-        			<div class="designation">
-						<h3>Compliance &amp; AML Officer</h3>
-						<p class="">Support regulatory compliance and AML/KYC processes, helping safeguard our customers and maintain Rafiki's high ethical standards.</p>
-        			</div>
-        			<div class="location">
-        				<ul>
-        					<li>
-                            	<img class="icon" src="assets/images/time-ico.svg">
-                            	Full time
-							</li>
-							<li>
-                            	<img class="icon" src="assets/images/address-ico.svg">
-                            	Dar es Salaam, Tanzania
-							</li>
-						</ul>
-        			</div>
-        			<div class="col-button">
-                		<a class="btn rfb_Border_Custombtn" href="career-compliance-aml-officer.php">Apply</a>
-        			</div>
-        		</div>
 
-        	</div>
+			</div>
 
 
 			<!-- <div class="col-12 col-lg-3">

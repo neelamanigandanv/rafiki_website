@@ -146,18 +146,12 @@
         
     });
 
-    window.onscroll = function () {
+        window.onscroll = function () {
         var header_navbar = document.querySelector(".rfb_Navbar_Main");
-        var sticky = header_navbar.offsetTop + 200;
-
-        if (window.pageYOffset > sticky) {
+        if (!header_navbar) return;
+        if (window.pageYOffset > 10) {
             header_navbar.classList.add("sticky");
-            // logoImage1.addClass('d-none');
-            // logoImage2.removeClass('d-none');
         } else {
             header_navbar.classList.remove("sticky");
-            // logoImage1.removeClass('d-none');
-            // logoImage2.addClass('d-none');
         }
-    };
-</script>
+    };</script>

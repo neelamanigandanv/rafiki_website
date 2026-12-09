@@ -112,13 +112,16 @@ h1, h2, h3, h4, h5, h6, h1 span, h2 span, h3 span, h4 span, h5 span, h6 span{
 }
 .sticky {
   position: fixed;
-  z-index: 1022;
+  z-index: 1030;
   background-color: #151515;
   -webkit-box-shadow: 0px 20px 50px 0px rgba(0, 0, 0, 0.05);
           box-shadow: 0px 20px 50px 0px rgba(0, 0, 0, 0.05);
   -webkit-transition: all 0.3s ease-out 0s;
   transition: all 0.3s ease-out 0s;
   top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
 }
 .rfb_Dropdown_List{
 	list-style: none;
@@ -171,10 +174,14 @@ h1, h2, h3, h4, h5, h6, h1 span, h2 span, h3 span, h4 span, h5 span, h6 span{
 }
 
 @media (max-width: 991.98px) {
-	.rfb_Navbar_Main .rfb_Navbar_Main__logo--light-bg{ display: block; }
-	.rfb_Navbar_Main .rfb_Navbar_Main__logo--dark-bg{ display: none; }
+	.rfb_Navbar_Main .rfb_Navbar_Main__logo--light-bg{ display: none; }
+	.rfb_Navbar_Main .rfb_Navbar_Main__logo--dark-bg{ display: block; }
 	.rfb_Navbar_Main.sticky .rfb_Navbar_Main__logo--light-bg{ display: none; }
 	.rfb_Navbar_Main.sticky .rfb_Navbar_Main__logo--dark-bg{ display: block; }
+	.rfb_Navbar_Main.rfb_Navbar_Main--light:not(.sticky) .rfb_Navbar_Main__logo--light-bg{ display: block; }
+	.rfb_Navbar_Main.rfb_Navbar_Main--light:not(.sticky) .rfb_Navbar_Main__logo--dark-bg{ display: none; }
+	.rfb_Navbar_Main.rfb_Navbar_Main--light.sticky .rfb_Navbar_Main__logo--light-bg{ display: none; }
+	.rfb_Navbar_Main.rfb_Navbar_Main--light.sticky .rfb_Navbar_Main__logo--dark-bg{ display: block; }
 	.rfb_Navbar_Main .navbar-nav .nav-link{
 		color: #151515;
 	}
@@ -214,6 +221,152 @@ h1, h2, h3, h4, h5, h6, h1 span, h2 span, h3 span, h4 span, h5 span, h6 span{
 		background-color: #fff;
 		border-color: #fff;
 		color: #151515 !important;
+	}
+}
+@media (max-width: 767.98px) {
+	.rfb_Navbar_Main,
+	.rfb_Navbar_Main.sticky,
+	.rfb_Navbar_Main.fixed-top,
+	.sticky.rfb_Navbar_Main{
+		position: fixed !important;
+		top: 0 !important;
+		left: 0 !important;
+		right: 0 !important;
+		bottom: auto !important;
+		width: 100% !important;
+		padding: 12px 0 !important;
+		margin: 0 !important;
+		min-height: 72px !important;
+		height: auto !important;
+		max-height: none !important;
+		overflow: visible !important;
+		transform: none !important;
+		-webkit-transform: none !important;
+		transition: background-color .3s ease-out, box-shadow .3s ease-out !important;
+		-webkit-transition: background-color .3s ease-out, box-shadow .3s ease-out !important;
+		display: block !important;
+		box-sizing: border-box !important;
+	}
+	.rfb_Navbar_Main:not(.rfb_Navbar_Main--light):not(.sticky){
+		background-color: transparent !important;
+		box-shadow: none !important;
+	}
+	.rfb_Navbar_Main.sticky,
+	.sticky.rfb_Navbar_Main{
+		background-color: #151515 !important;
+		box-shadow: none !important;
+	}
+	.rfb_Navbar_Main .container-fluid,
+	.rfb_Navbar_Main.sticky .container-fluid,
+	.rfb_Navbar_Main.fixed-top .container-fluid,
+	.sticky.rfb_Navbar_Main .container-fluid{
+		display: flex !important;
+		align-items: center !important;
+		justify-content: flex-start !important;
+		flex-wrap: wrap !important;
+		width: 100% !important;
+		min-height: 48px !important;
+		height: auto !important;
+		padding: 0 12px !important;
+		margin: 0 !important;
+		overflow: visible !important;
+		box-sizing: border-box !important;
+		text-align: left !important;
+		position: relative !important;
+		top: auto !important;
+	}
+	.rfb_Navbar_Main .navbar-brand,
+	.rfb_Navbar_Main .navbar-toggler,
+	.rfb_Navbar_Main.sticky .navbar-brand,
+	.rfb_Navbar_Main.sticky .navbar-toggler,
+	.rfb_Navbar_Main.fixed-top .navbar-brand,
+	.rfb_Navbar_Main.fixed-top .navbar-toggler{
+		display: flex !important;
+		align-items: center !important;
+		margin: 0 !important;
+		padding: 0 !important;
+		align-self: center !important;
+		line-height: 1 !important;
+		height: auto !important;
+		transform: none !important;
+	}
+	.rfb_Navbar_Main .navbar-brand,
+	.rfb_Navbar_Main.sticky .navbar-brand,
+	.rfb_Navbar_Main.fixed-top .navbar-brand{
+		max-width: 160px;
+		overflow: visible !important;
+		margin: 0 auto 0 0 !important;
+		justify-content: flex-start !important;
+		text-align: left !important;
+		position: static !important;
+		left: auto !important;
+		right: auto !important;
+		transform: none !important;
+		flex: 0 0 auto !important;
+	}
+	.rfb_Navbar_Main .navbar-brand img,
+	.rfb_Navbar_Main.sticky .navbar-brand img{
+		max-height: 44px !important;
+		height: auto !important;
+		width: auto !important;
+		object-fit: contain;
+		margin: 0 !important;
+		padding: 0 !important;
+	}
+	.rfb_Navbar_Main .rfb_Navbar_Main__logo--light-bg,
+	.rfb_Navbar_Main.sticky .rfb_Navbar_Main__logo--light-bg{ display: none !important; }
+	.rfb_Navbar_Main .rfb_Navbar_Main__logo--dark-bg,
+	.rfb_Navbar_Main.sticky .rfb_Navbar_Main__logo--dark-bg{ display: block !important; }
+	.rfb_Navbar_Main.rfb_Navbar_Main--light:not(.sticky) .rfb_Navbar_Main__logo--light-bg{ display: block !important; }
+	.rfb_Navbar_Main.rfb_Navbar_Main--light:not(.sticky) .rfb_Navbar_Main__logo--dark-bg{ display: none !important; }
+	.rfb_Navbar_Main:not(.rfb_Navbar_Main--light):not(.sticky),
+	.rfb_Navbar_Main.rfb_Navbar_Main--light:not(.sticky) {
+		background-color: transparent !important;
+		box-shadow: none !important;
+	}
+	.rfb_Navbar_Main.sticky,
+	.sticky.rfb_Navbar_Main{
+		background-color: #151515 !important;
+		box-shadow: none !important;
+	}
+	.rfb_Navbar_Main .rfb_Navbar_Main__logo--light-bg,
+	.rfb_Navbar_Main.sticky .rfb_Navbar_Main__logo--light-bg{ display: none !important; }
+	.rfb_Navbar_Main .rfb_Navbar_Main__logo--dark-bg,
+	.rfb_Navbar_Main.sticky .rfb_Navbar_Main__logo--dark-bg{ display: block !important; }
+	.rfb_Navbar_Main .navbar-toggler-icon{ filter: brightness(0) invert(1); }
+	.rfb_Navbar_Main .navbar-toggler,
+	.rfb_Navbar_Main.sticky .navbar-toggler,
+	.rfb_Navbar_Main.fixed-top .navbar-toggler{
+		margin-left: auto !important;
+		margin-right: 10px !important;
+		padding: 6px 0 !important;
+		flex: 0 0 auto;
+	}
+	.rfb_Navbar_Main .navbar-collapse{
+		padding-left: 8px;
+		padding-top: 12px;
+		width: 100%;
+		flex-basis: 100%;
+	}
+	.rfb_Navbar_Main .navbar-nav .nav-link{
+		font-size: 18px;
+	}
+	.rfb_Navbar_Main:not(.rfb_Navbar_Main--light):not(.sticky) .navbar-nav .nav-link{
+		color: #fff;
+	}
+	.rfb_Navbar_Main .nav-link-button{
+		background-color: #d21034;
+		border: 1px solid #d21034;
+		color: #fff !important;
+		border-radius: 10px;
+		padding: 10px 18px;
+		font-size: 16px;
+	}
+	.rfb_Navbar_Main .nav-link-button:hover,
+	.rfb_Navbar_Main .nav-link-button:focus-visible{
+		background-color: #b50f2d;
+		border-color: #b50f2d;
+		color: #fff !important;
 	}
 }
 
@@ -318,6 +471,11 @@ p.f-18{
     z-index: -1;
     object-position: right;
     filter: brightness(0.7);
+}
+@media (max-width: 767.98px){
+	.homevideo{
+		object-position: center;
+	}
 }
 .rfb_Btngrp_Wrapper{
 	display: flex;
@@ -760,6 +918,57 @@ p.f-18{
 	.rfb_HomeFooterCta{
 		padding-top: 100px;
 		padding-bottom: 100px;
+	}
+}
+@media (max-width: 767.98px){
+	.rfb_HomeFooterCta{
+		min-height: auto;
+		padding-top: 0;
+		padding-bottom: 0;
+		overflow: hidden;
+		background-color: #292a2b;
+	}
+	.rfb_HomeFooterCta .container-fluid{
+		padding-left: 0;
+		padding-right: 0;
+	}
+	.rfb_HomeFooterCta .row{
+		--bs-gutter-x: 0;
+		position: relative;
+	}
+	.rfb_HomeFooterCta__media{
+		padding: 0 !important;
+	}
+	.rfb_HomeFooterCta__content{
+		position: absolute;
+		left: 24px;
+		right: 24px;
+		top: 56%;
+		z-index: 2;
+		padding: 0 !important;
+	}
+	.rfb_HomeFooterCta__title{
+		font-size: 32px;
+		line-height: 1.2;
+		margin-bottom: 14px;
+	}
+	.rfb_HomeFooterCta__copy{
+		font-size: 16px;
+		line-height: 1.6;
+		margin-bottom: 20px;
+		max-width: 320px;
+	}
+	.rfb_HomeFooterCta__button{
+		position: relative;
+		z-index: 3;
+	}
+	.rfb_HomeFooterCta__mobileBanner{
+		display: block;
+		width: 100%;
+		height: auto;
+	}
+	.rfb_HomeFooterCta .invisible{
+		display: none;
 	}
 }
 	.rfb_HomeCareer{
@@ -1644,6 +1853,21 @@ p.f-18{
 		height: 380px;
 	}
 }
+@media (max-width: 767.98px){
+	.rfb_AdvantageGrid{
+		display: flex;
+		overflow-x: auto;
+		gap: 16px;
+		scroll-snap-type: x mandatory;
+		-webkit-overflow-scrolling: touch;
+		padding-bottom: 8px;
+	}
+	.rfb_AdvantageSlide{
+		flex: 0 0 min(78vw, 300px);
+		height: 380px;
+		scroll-snap-align: start;
+	}
+}
 @media (prefers-reduced-motion: reduce){
 	.rfb_AdvantageSlide img{
 		transition: none;
@@ -1969,8 +2193,13 @@ url("../images/career-banner.png") center 42% / cover no-repeat;
 	outline: 2px solid #8A7333 !important;
 	outline-offset: 3px;
 }
-.rfb_CsrTabContent .tab-pane.active{
+.rfb_CsrProgramList{
 	display: block;
+}
+.rfb_CsrProgramItem + .rfb_CsrProgramItem{
+	margin-top: 40px;
+	padding-top: 40px;
+	border-top: 1px solid #E5DED2;
 }
 .rfb_CsrProgramCopy{
 	max-width: 760px;
@@ -1988,7 +2217,8 @@ url("../images/career-banner.png") center 42% / cover no-repeat;
 	font-size: 14px;
 	line-height: 1.65;
 }
-.rfb_CsrTabContent .tab-pane > img{
+.rfb_CsrTabContent .tab-pane > img,
+.rfb_CsrProgramItem > img{
 	display: block;
 	width: 100%;
 	max-height: 420px;
@@ -2012,7 +2242,12 @@ url("../images/career-banner.png") center 42% / cover no-repeat;
 	.rfb_CsrHero{
 		min-height: 90vh;
 		padding-top: 120px;
-		padding-bottom: 32px;
+		padding-bottom: 40px;
+		align-items: flex-end;
+	}
+	.rfb_CsrHeroContent{
+		transform: none;
+		margin-top: 0;
 	}
 	.rfb_CsrCommitment{
 		padding-top: 56px;
@@ -2026,15 +2261,11 @@ url("../images/career-banner.png") center 42% / cover no-repeat;
 	.rfb_CsrIntro p{
 		padding-left: 16px;
 	}
-	.rfb_CsrTabs{
-		grid-template-columns: repeat(2, minmax(0, 1fr));
-		gap: 4px 16px;
+	.rfb_CsrProgramItem + .rfb_CsrProgramItem{
+		margin-top: 32px;
+		padding-top: 32px;
 	}
-	.rfb_CsrTabs .nav-link{
-		font-size: 13px;
-		line-height: 1.4;
-	}
-	.rfb_CsrTabContent .tab-pane > img{
+	.rfb_CsrProgramItem > img{
 		max-height: none;
 	}
 }
@@ -2800,7 +3031,7 @@ footer{
 		padding-top: 40px;
 	}
 	.rfb_TeamGrid{
-		grid-template-columns: minmax(0, 280px);
+		grid-template-columns: minmax(0, 340px);
 		justify-content: center;
 	}
 }
@@ -2892,16 +3123,8 @@ footer{
 	color: #4c4c4c;
 	margin-bottom: 0;
 }
-.rfb_Careerbanner h1{
-	font-weight: 400;
-	font-size: 32px;
-	line-height: 40px;
-	margin-bottom: 16px;
-	color: #000;
-}
 .rfb_Careerbanner .col-12.col-lg-6.order-lg-2 {
   position: relative;
-  min-height: 420px; /* adjust to match your banner height */
 }
 .rfb_Found_Value .item{
 	min-height: 360px;
@@ -2958,8 +3181,16 @@ footer{
 	height: 100%;
 }
 .rfb_Careerbanner{
-	padding-top: 120px;
-	padding-bottom: 16px;
+	padding-top: 110px;
+	padding-bottom: 24px;
+	overflow: hidden;
+}
+.rfb_Careerbanner > .container-fluid{
+	width: 100%;
+}
+.rfb_Careerbanner .row{
+	align-items: center;
+	--bs-gutter-y: 1rem;
 }
 .rfb_Careerbanner .rfb_Border_Custombtn:hover,
 .rfb_Careerbanner .rfb_Border_Custombtn:focus-visible{
@@ -2968,15 +3199,23 @@ footer{
 	color: #fff;
 }
 .rfb_Careerbanner h1{
-	font-weight: 400;
-	font-size: 24px;
-	line-height: 32px;
-	margin-bottom: 16px;
+	font-weight: 600;
+	font-size: clamp(28px, 3.1vw, 44px);
+	line-height: 1.18;
+	margin-bottom: clamp(10px, 1.6vh, 16px);
 }
 .rfb_Careerbanner p{
-	font-size: 18px;
-	line-height: 32px;
-	margin-bottom: 32px;
+	font-size: clamp(15px, 1.2vw, 18px);
+	line-height: 1.65;
+	margin-bottom: clamp(14px, 2.4vh, 28px);
+	max-width: 620px;
+}
+.rfb_Careerbanner .img-fluid{
+	width: 100%;
+	height: auto;
+	max-height: min(62vh, 560px);
+	object-fit: contain;
+	display: block;
 }
 .rfb_Whynexia_Careerwrapper{
 	display: flex;
@@ -3111,6 +3350,28 @@ footer{
 }
 .open-position-card:last-child{
 	border: none;
+}
+@media (max-width: 767.98px){
+	.open-position-card{
+		flex-direction: column;
+		gap: 12px;
+		align-items: flex-start;
+	}
+	.open-position-card .designation,
+	.open-position-card .location,
+	.open-position-card .col-button{
+		width: 100%;
+		padding-top: 0;
+	}
+	.open-position-card .location ul{
+		display: flex;
+		flex-wrap: wrap;
+		gap: 8px 20px;
+		margin-bottom: 0;
+	}
+	.open-position-card .location ul li{
+		margin-bottom: 0;
+	}
 }
 
 .rfb_Arrowcircle, .rfb_Arrowcircletestimonial{
@@ -3288,6 +3549,79 @@ footer{
 	color: #151220;
 }.rfb_ContactForm .form-select option{ color:#151220; }
 .rfb_ContactForm .form-select option[value=""]{ color:#888; }
+
+.rfb_ServiceSelectWrap{ position: relative; }
+.rfb_ServiceSelectBtn{
+	display: flex;
+	align-items: flex-end;
+	width: 100%;
+	min-height: 58px;
+	text-align: left;
+	padding: 1.625rem 2.25rem .5rem .875rem;
+	border: 0;
+	border-bottom: 1px solid #dedede;
+	border-radius: 0;
+	background-color: transparent !important;
+	color: #151220;
+}
+.rfb_ServiceSelectBtn:focus{
+	outline: none;
+	border-bottom-color: #d21034;
+	box-shadow: none;
+}
+.rfb_ServiceSelectBtn.is-invalid{
+	border-bottom-color: #d21034 !important;
+}
+.rfb_ServiceSelectValue{
+	display: block;
+	min-height: 1.2em;
+	line-height: 1.4;
+}
+.rfb_ServiceSelectLabel{
+	color: #000;
+	font-weight: 400;
+}
+.rfb_ServiceSelectWrap:not(.is-filled):not(.is-open) .rfb_ServiceSelectLabel{
+	color: #000;
+	opacity: 1;
+	transform: none;
+}
+.rfb_ServiceSelectWrap.is-filled .rfb_ServiceSelectLabel,
+.rfb_ServiceSelectWrap.is-open .rfb_ServiceSelectLabel{
+	color: #323232;
+	opacity: .65;
+	transform: scale(.85) translateY(-.5rem) translateX(.15rem);
+}
+.rfb_ServiceSelectList{
+	display: none;
+	position: absolute;
+	top: calc(100% + 6px);
+	left: 0;
+	z-index: 30;
+	width: 100%;
+	margin: 0;
+	padding: 8px 0;
+	list-style: none;
+	background: #FFFBF5;
+	border: 1px solid #e6ddd1;
+	border-radius: 10px;
+	box-shadow: 0 10px 24px rgba(21,18,32,.08);
+	overflow: hidden;
+}
+.rfb_ServiceSelectList.show{ display: block; }
+.rfb_ServiceSelectList li{
+	padding: 10px 14px;
+	font-size: 15px;
+	line-height: 1.5;
+	color: #151220;
+	cursor: pointer;
+	background: transparent;
+}
+.rfb_ServiceSelectList li:hover,
+.rfb_ServiceSelectList li.is-selected{
+	background: #f5efe6;
+	color: #151220;
+}
 .contact-form .error{
 	display: none;
 	margin-top: 6px;
@@ -4115,18 +4449,79 @@ form h3, .modal-dialog-side h3 {
 	font-size: 14px;
 	line-height: 22px;
 }
-.rfb_CareerApplyCard .rfb_Border_Custombtn,
-.rfb_CareerApplyCard .rfb_Border_Custombtn:disabled{
+.rfb_CareerApplyCard .rfb_Border_Custombtn{
 	background-color: #d21034;
 	border-color: #d21034;
 	color: #fff;
 	opacity: 1;
 }
-.rfb_CareerApplyCard .rfb_Border_Custombtn:hover,
-.rfb_CareerApplyCard .rfb_Border_Custombtn:focus-visible{
+.rfb_CareerApplyCard .rfb_Border_Custombtn:disabled{
+	background-color: #d8d1c8;
+	border-color: #d8d1c8;
+	color: #8a8480;
+	cursor: not-allowed;
+	opacity: 1;
+	box-shadow: none;
+}
+.rfb_CareerApplyCard .rfb_Border_Custombtn:hover:not(:disabled),
+.rfb_CareerApplyCard .rfb_Border_Custombtn:focus-visible:not(:disabled){
 	background-color: #b50f2d;
 	border-color: #b50f2d;
 	color: #fff;
+}
+
+.rfb_PhoneGroup{ align-items: stretch; }
+.rfb_PhoneCodeWrap{ position: relative; flex: 0 0 108px; }
+.rfb_PhoneCodeBtn{
+	width: 100%;
+	min-height: 52px;
+	border: 1px solid #d8d1c8;
+	border-right: 0;
+	border-radius: 8px 0 0 8px;
+	background-color: #fff !important;
+	color: #151220;
+	padding: 10px 34px 10px 12px;
+	text-align: left;
+	box-shadow: none;
+}
+.rfb_PhoneCodeBtn:focus{
+	outline: none;
+	border-color: #b20d34;
+	box-shadow: 0 0 0 .2rem rgba(178, 13, 52, 0.08);
+}
+.rfb_PhoneCodeList{
+	display: none;
+	position: absolute;
+	top: calc(100% + 6px);
+	left: 0;
+	z-index: 30;
+	width: 220px;
+	margin: 0;
+	padding: 8px 0;
+	list-style: none;
+	background: #FFFBF5;
+	border: 1px solid #e6ddd1;
+	border-radius: 10px;
+	box-shadow: 0 10px 24px rgba(21,18,32,.08);
+	max-height: 260px;
+	overflow-y: auto;
+}
+.rfb_PhoneCodeList.show{ display: block; }
+.rfb_PhoneCodeList li{
+	padding: 10px 14px;
+	font-size: 14px;
+	line-height: 1.4;
+	color: #151220;
+	cursor: pointer;
+}
+.rfb_PhoneCodeList li:hover,
+.rfb_PhoneCodeList li.is-selected{
+	background: #f5efe6;
+	color: #151220;
+}
+.rfb_PhoneGroup .form-control{
+	border-top-left-radius: 0;
+	border-bottom-left-radius: 0;
 }
 @media (max-width: 991.98px){
 	.rfb_CareerDetailHero{
@@ -4686,7 +5081,9 @@ form h3, .modal-dialog-side h3 {
 	padding-top: 40px;
 	padding-bottom: 64px;
 }
-.rfb_ServiceTargetImage__visual > img:first-child{
+.rfb_ServiceTargetImage__visual > img:first-child,
+.rfb_ServiceTargetImage__visual > picture,
+.rfb_ServiceTargetImage__visual > picture > img{
 	position: relative;
 	z-index: 1;
 	display: block;
@@ -4717,7 +5114,8 @@ form h3, .modal-dialog-side h3 {
 	display: none;
 }
 @media (max-width: 991.98px){
-	.rfb_ServiceTargetImage__visual > img:first-child{
+	.rfb_ServiceTargetImage__visual > img:first-child,
+	.rfb_ServiceTargetImage__visual > picture > img{
 		object-fit: cover;
 		object-position: 30% center;
 	}
@@ -4761,6 +5159,27 @@ form h3, .modal-dialog-side h3 {
 @media (max-width: 575.98px){
 	.rfb_ServiceTargetImage__message h2{
 		font-size: clamp(26px, 7vw, 34px);
+	}
+}
+@media (max-width: 767.98px){
+	.rfb_ServiceTargetImage{
+		height: auto;
+		min-height: 0;
+	}
+	.rfb_ServiceTargetImage__visual{
+		position: relative;
+		inset: auto;
+	}
+	.rfb_ServiceTargetImage__visual > img:first-child,
+	.rfb_ServiceTargetImage__visual > picture,
+	.rfb_ServiceTargetImage__visual > picture > img{
+		width: 100%;
+		height: auto;
+		object-fit: contain;
+		object-position: center;
+	}
+	.rfb_ServiceTargetImage__message{
+		display: none;
 	}
 }
 @media (max-width: 991.98px){
@@ -5334,9 +5753,60 @@ form h3, .modal-dialog-side h3 {
 
 
 	.rfb_Careerbanner{
-		padding-bottom: 60px;
+		min-height: 100vh;
+		min-height: 100dvh;
+		display: flex;
+		align-items: center;
+		padding-top: 92px;
+		padding-bottom: 20px;
 	}
-	.rfb_Whynexia_Careerwrapper{
+	.rfb_Careerbanner > .container-fluid{ width: 100%; }
+	.rfb_Careerbanner .row{
+		--bs-gutter-x: clamp(1.25rem, 2.2vw, 2.75rem);
+		--bs-gutter-y: 0.5rem;
+		align-items: center;
+	}
+	.rfb_Careerbanner .col-lg-6.order-lg-2{
+		display: flex;
+		justify-content: flex-end;
+		align-items: center;
+	}
+	.rfb_Careerbanner h1{
+		font-size: clamp(30px, 2.8vw, 42px);
+		margin-bottom: 12px;
+	}
+	.rfb_Careerbanner p{
+		font-size: clamp(15px, 1.15vw, 17px);
+		line-height: 1.6;
+		margin-bottom: clamp(12px, 1.8vh, 22px);
+		max-width: 560px;
+	}
+	.rfb_Careerbanner .img-fluid{
+		max-height: calc(100dvh - 132px);
+		width: min(100%, 600px);
+		margin-left: auto;
+	}
+}
+@media (min-width: 992px) and (max-height: 768px){
+	.rfb_Careerbanner{
+		padding-top: 88px;
+		padding-bottom: 12px;
+	}
+	.rfb_Careerbanner h1{
+		font-size: clamp(28px, 2.5vw, 38px);
+		margin-bottom: 10px;
+	}
+	.rfb_Careerbanner p{
+		font-size: 15px;
+		line-height: 1.55;
+		margin-bottom: 12px;
+		max-width: 540px;
+	}
+	.rfb_Careerbanner .img-fluid{
+		max-height: calc(100dvh - 120px);
+		width: min(100%, 520px);
+	}
+}	.rfb_Whynexia_Careerwrapper{
 		gap: 44px;
 	}
 	.rfb_Whynexia_Careercard{
@@ -6014,13 +6484,24 @@ form h3, .modal-dialog-side h3 {
 	}
 }
 .rfb_Navbar_Main__logo--light-bg{ display: none; }
+.rfb_Navbar_Main__logo--dark-bg{ display: block; }
 .rfb_Navbar_Main--light:not(.sticky) .rfb_Navbar_Main__logo--light-bg{ display: block; }
 .rfb_Navbar_Main--light:not(.sticky) .rfb_Navbar_Main__logo--dark-bg{ display: none; }
+.rfb_Navbar_Main.sticky .rfb_Navbar_Main__logo--light-bg{ display: none !important; }
+.rfb_Navbar_Main.sticky .rfb_Navbar_Main__logo--dark-bg{ display: block !important; }
 @media (max-width: 991.98px) {
-	.rfb_Navbar_Main--light .rfb_Navbar_Main__logo--light-bg{ display: block; }
-	.rfb_Navbar_Main--light .rfb_Navbar_Main__logo--dark-bg{ display: none; }
-	.rfb_Navbar_Main:not(.rfb_Navbar_Main--light):not(.sticky) .rfb_Navbar_Main__logo--light-bg{ display: none; }
-	.rfb_Navbar_Main:not(.rfb_Navbar_Main--light):not(.sticky) .rfb_Navbar_Main__logo--dark-bg{ display: block; }
+	.rfb_Navbar_Main .rfb_Navbar_Main__logo--light-bg{ display: none; }
+	.rfb_Navbar_Main .rfb_Navbar_Main__logo--dark-bg{ display: block; }
+	.rfb_Navbar_Main--light:not(.sticky) .rfb_Navbar_Main__logo--light-bg{ display: block; }
+	.rfb_Navbar_Main--light:not(.sticky) .rfb_Navbar_Main__logo--dark-bg{ display: none; }
+	.rfb_Navbar_Main.sticky .rfb_Navbar_Main__logo--light-bg{ display: none !important; }
+	.rfb_Navbar_Main.sticky .rfb_Navbar_Main__logo--dark-bg{ display: block !important; }
+}
+@media (max-width: 767.98px) {
+	.rfb_Navbar_Main .rfb_Navbar_Main__logo--light-bg,
+	.rfb_Navbar_Main.sticky .rfb_Navbar_Main__logo--light-bg{ display: none !important; }
+	.rfb_Navbar_Main .rfb_Navbar_Main__logo--dark-bg,
+	.rfb_Navbar_Main.sticky .rfb_Navbar_Main__logo--dark-bg{ display: block !important; }
 }
 .rfb_OfferScroll{position:relative;padding-top:0!important;padding-bottom:0!important}
 .rfb_OfferScroll__intro{padding:clamp(72px,8svh,92px) 0 0;padding-left:12px}
@@ -6080,4 +6561,261 @@ form h3, .modal-dialog-side h3 {
 	.rfb_OfferScroll .rfb_Servicecard__image{transition:none}
 	.rfb_OfferScroll .rfb_Servicecard__link:hover .rfb_Servicecard__image,
 	.rfb_OfferScroll .rfb_Servicecard__link:focus-visible .rfb_Servicecard__image{transform:none}
+}
+@media (max-width: 767.98px){
+	.rfb_InsightsCardsRow > .col-12:nth-child(1) .rfb_Servicecard.resources,
+	.rfb_InsightsCardsRow > .col-12:nth-child(2) .rfb_Servicecard.resources{
+		padding-bottom: 24px;
+	}
+}
+
+@media (max-width: 767.98px){
+	.rfb_Navbar_Main,
+	.rfb_Navbar_Main.sticky,
+	.rfb_Navbar_Main.fixed-top,
+	.sticky.rfb_Navbar_Main{
+		position: fixed !important;
+		top: 0 !important;
+		left: 0 !important;
+		right: 0 !important;
+		width: 100% !important;
+		padding: 12px 0 !important;
+		margin: 0 !important;
+		min-height: 72px !important;
+		height: auto !important;
+		transform: none !important;
+		-webkit-transform: none !important;
+		display: block !important;
+	}
+	.rfb_Navbar_Main .container-fluid,
+	.rfb_Navbar_Main.sticky .container-fluid,
+	.rfb_Navbar_Main.fixed-top .container-fluid,
+	.sticky.rfb_Navbar_Main .container-fluid{
+		display: flex !important;
+		align-items: center !important;
+		justify-content: flex-start !important;
+		flex-wrap: wrap !important;
+		width: 100% !important;
+		min-height: 48px !important;
+		padding: 0 12px !important;
+		margin: 0 !important;
+		text-align: left !important;
+	}
+	.rfb_Navbar_Main .navbar-brand,
+	.rfb_Navbar_Main.sticky .navbar-brand,
+	.rfb_Navbar_Main.fixed-top .navbar-brand{
+		display: flex !important;
+		align-items: center !important;
+		justify-content: flex-start !important;
+		margin: 0 auto 0 0 !important;
+		padding: 0 !important;
+		max-width: 160px !important;
+		flex: 0 0 auto !important;
+		position: static !important;
+		transform: none !important;
+		text-align: left !important;
+	}
+	.rfb_Navbar_Main .navbar-toggler,
+	.rfb_Navbar_Main.sticky .navbar-toggler,
+	.rfb_Navbar_Main.fixed-top .navbar-toggler{
+		margin: 0 10px 0 auto !important;
+		padding: 6px 0 !important;
+		flex: 0 0 auto !important;
+		position: static !important;
+		transform: none !important;
+		align-self: center !important;
+	}
+	.rfb_Navbar_Main .navbar-collapse{
+		width: 100%;
+		flex-basis: 100%;
+	}
+	.rfb_Navbar_Main:not(.sticky),
+	.rfb_Navbar_Main.fixed-top:not(.sticky){
+		background-color: transparent !important;
+		box-shadow: none !important;
+	}
+	.rfb_Navbar_Main.sticky,
+	.sticky.rfb_Navbar_Main,
+	.rfb_Navbar_Main.fixed-top.sticky{
+		background-color: #151515 !important;
+		box-shadow: none !important;
+	}
+	.rfb_Navbar_Main .rfb_Navbar_Main__logo--light-bg,
+	.rfb_Navbar_Main.fixed-top .rfb_Navbar_Main__logo--light-bg,
+	.rfb_Navbar_Main.sticky .rfb_Navbar_Main__logo--light-bg,
+	.rfb_Navbar_Main.fixed-top.sticky .rfb_Navbar_Main__logo--light-bg{ display: none !important; }
+	.rfb_Navbar_Main .rfb_Navbar_Main__logo--dark-bg,
+	.rfb_Navbar_Main.fixed-top .rfb_Navbar_Main__logo--dark-bg,
+	.rfb_Navbar_Main.sticky .rfb_Navbar_Main__logo--dark-bg,
+	.rfb_Navbar_Main.fixed-top.sticky .rfb_Navbar_Main__logo--dark-bg{ display: block !important; }
+}
+
+@media (max-width: 767.98px){
+	.rfb_Navbar_Main .container-fluid,
+	.rfb_Navbar_Main.sticky .container-fluid,
+	.rfb_Navbar_Main.fixed-top .container-fluid,
+	.sticky.rfb_Navbar_Main .container-fluid{
+		display: flex !important;
+		flex-wrap: wrap !important;
+		align-items: center !important;
+		justify-content: space-between !important;
+	}
+	.rfb_Navbar_Main .navbar-brand,
+	.rfb_Navbar_Main.sticky .navbar-brand,
+	.rfb_Navbar_Main.fixed-top .navbar-brand{
+		order: 1 !important;
+		margin: 0 !important;
+		margin-right: auto !important;
+		margin-left: 0 !important;
+		padding: 0 !important;
+		position: static !important;
+		left: auto !important;
+		right: auto !important;
+		transform: none !important;
+		flex: 0 0 auto !important;
+		justify-content: flex-start !important;
+		text-align: left !important;
+	}
+	.rfb_Navbar_Main .navbar-toggler,
+	.rfb_Navbar_Main.sticky .navbar-toggler,
+	.rfb_Navbar_Main.fixed-top .navbar-toggler{
+		order: 2 !important;
+		margin: 0 10px 0 auto !important;
+		position: static !important;
+		transform: none !important;
+	}
+	.rfb_Navbar_Main .navbar-collapse{ order: 3 !important; width:100% !important; flex-basis:100% !important; }
+	/* one logo only on mobile */
+	.rfb_Navbar_Main .navbar-brand .rfb_Navbar_Main__logo{ display:none !important; }
+	.rfb_Navbar_Main:not(.rfb_Navbar_Main--light) .navbar-brand .rfb_Navbar_Main__logo--dark-bg,
+	.rfb_Navbar_Main.rfb_Navbar_Main--light.sticky .navbar-brand .rfb_Navbar_Main__logo--dark-bg,
+	.rfb_Navbar_Main.rfb_Navbar_Main--light.fixed-top.sticky .navbar-brand .rfb_Navbar_Main__logo--dark-bg{ display:block !important; }
+	.rfb_Navbar_Main.rfb_Navbar_Main--light:not(.sticky) .navbar-brand .rfb_Navbar_Main__logo--light-bg{ display:block !important; }
+	.rfb_Navbar_Main.rfb_Navbar_Main--light:not(.sticky) .navbar-brand .rfb_Navbar_Main__logo--dark-bg{ display:none !important; }
+}
+
+@media (max-width: 767.98px){
+	.rfb_Navbar_Main,
+	.rfb_Navbar_Main.fixed-top,
+	.rfb_Navbar_Main.sticky,
+	.sticky.rfb_Navbar_Main{
+		position: fixed !important;
+		top: 0 !important;
+		left: 0 !important;
+		right: 0 !important;
+		bottom: auto !important;
+		width: 100% !important;
+		height: auto !important;
+		min-height: 72px !important;
+		max-height: none !important;
+		padding: 12px 0 !important;
+		margin: 0 !important;
+		overflow: visible !important;
+		transform: none !important;
+		-webkit-transform: none !important;
+		transition: background-color .25s ease-out !important;
+		-webkit-transition: background-color .25s ease-out !important;
+		box-sizing: border-box !important;
+	}
+	.rfb_Navbar_Main:not(.sticky),
+	.rfb_Navbar_Main.fixed-top:not(.sticky){ background-color: transparent !important; box-shadow: none !important; }
+	.rfb_Navbar_Main.sticky,
+	.sticky.rfb_Navbar_Main,
+	.rfb_Navbar_Main.fixed-top.sticky{ background-color: #151515 !important; box-shadow: none !important; }
+
+	.rfb_Navbar_Main .container-fluid,
+	.rfb_Navbar_Main.fixed-top .container-fluid,
+	.rfb_Navbar_Main.sticky .container-fluid{
+		display: flex !important;
+		flex-wrap: wrap !important;
+		align-items: center !important;
+		justify-content: flex-start !important;
+		width: 100% !important;
+		min-height: 48px !important;
+		height: auto !important;
+		padding: 0 12px !important;
+		margin: 0 !important;
+		overflow: visible !important;
+		position: relative !important;
+		top: auto !important;
+		transform: none !important;
+		box-sizing: border-box !important;
+	}
+	.rfb_Navbar_Main .navbar-brand,
+	.rfb_Navbar_Main.fixed-top .navbar-brand,
+	.rfb_Navbar_Main.sticky .navbar-brand{
+		order: 1 !important;
+		display: flex !important;
+		align-items: center !important;
+		justify-content: flex-start !important;
+		flex: 0 0 auto !important;
+		width: auto !important;
+		max-width: 160px !important;
+		margin: 0 auto 0 0 !important;
+		padding: 0 !important;
+		position: static !important;
+		left: auto !important;
+		right: auto !important;
+		top: auto !important;
+		transform: none !important;
+		text-align: left !important;
+		overflow: visible !important;
+	}
+	.rfb_Navbar_Main .navbar-brand .rfb_Navbar_Main__logo{
+		max-height: 44px !important;
+		height: auto !important;
+		width: auto !important;
+		margin: 0 !important;
+		padding: 0 !important;
+		object-fit: contain;
+	}
+	.rfb_Navbar_Main .navbar-toggler,
+	.rfb_Navbar_Main.fixed-top .navbar-toggler,
+	.rfb_Navbar_Main.sticky .navbar-toggler{
+		order: 2 !important;
+		display: flex !important;
+		align-items: center !important;
+		justify-content: center !important;
+		flex: 0 0 auto !important;
+		margin: 0 10px 0 auto !important;
+		padding: 6px 0 !important;
+		position: static !important;
+		top: auto !important;
+		transform: none !important;
+	}
+	.rfb_Navbar_Main .navbar-collapse{ order: 3 !important; width:100% !important; flex-basis:100% !important; }
+
+	/* show only one logo at all times on mobile */
+	.rfb_Navbar_Main .navbar-brand .rfb_Navbar_Main__logo--light-bg,
+	.rfb_Navbar_Main .navbar-brand .rfb_Navbar_Main__logo--dark-bg{ display:none !important; }
+	/* default (transparent/black header on non-light pages): white logo */
+	.rfb_Navbar_Main:not(.rfb_Navbar_Main--light) .navbar-brand .rfb_Navbar_Main__logo--dark-bg{ display:block !important; }
+	/* light pages before scroll: dark logo */
+	.rfb_Navbar_Main.rfb_Navbar_Main--light:not(.sticky) .navbar-brand .rfb_Navbar_Main__logo--light-bg{ display:block !important; }
+	.rfb_Navbar_Main.rfb_Navbar_Main--light:not(.sticky) .navbar-brand .rfb_Navbar_Main__logo--dark-bg{ display:none !important; }
+	/* light pages after scroll: white logo */
+	.rfb_Navbar_Main.rfb_Navbar_Main--light.sticky .navbar-brand .rfb_Navbar_Main__logo--dark-bg{ display:block !important; }
+	.rfb_Navbar_Main.rfb_Navbar_Main--light.sticky .navbar-brand .rfb_Navbar_Main__logo--light-bg{ display:none !important; }
+}
+
+@media (max-width: 767.98px){
+	/* career (light) pages: black hamburger icon */
+	.rfb_Navbar_Main.rfb_Navbar_Main--light:not(.sticky) .navbar-toggler-icon{
+		filter: none !important;
+	}
+	.rfb_Navbar_Main.rfb_Navbar_Main--light.sticky .navbar-toggler-icon{
+		filter: brightness(0) invert(1) !important;
+	}
+
+	/* mobile dropdown menu background black */
+	.rfb_Navbar_Main .navbar-collapse{
+		background-color: #151515 !important;
+		margin-top: 12px;
+		padding: 12px 16px !important;
+		border-radius: 10px;
+	}
+	.rfb_Navbar_Main .navbar-collapse .nav-link,
+	.rfb_Navbar_Main .navbar-collapse .nav-link-button{
+		color: #fff !important;
+	}
 }

@@ -323,12 +323,15 @@
 			<div class="col-12 col-lg-6">
 				<span class="rfb_Highlighter">Careers</span>
 				<h2 class="rfb_Customtitle mb-8 mb-lg-20">Join the Team. <span class="rfb_Bluetext">Shape the Future.</span></h2>
+				<div class="rfb_HomeCareerGallery d-lg-none mb-24">
+					<img class="rfb_HomeCareerGallery__image" src="assets/images/career-section.svg" alt="Rafiki team collaborating at work" width="2243" height="1916" loading="lazy">
+				</div>
 				<p>Explore career opportunities and help us make foreign exchange services more convenient for customers across Tanzania.</p>
 				<a class="rfb_HomeCareer__link" href="careers.php">
 					Explore Open Positions <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
 				</a>
 			</div>
-			<div class="col-12 col-lg-6">
+			<div class="col-12 col-lg-6 d-none d-lg-block">
 				<div class="rfb_HomeCareerGallery">
 					<img class="rfb_HomeCareerGallery__image" src="assets/images/career-section.svg" alt="Rafiki team collaborating at work" width="2243" height="1916" loading="lazy">
 				</div>
@@ -407,14 +410,15 @@
 <section class="bg-292a2b position-relative rfb_HomeFooterCta">
     <div class="container-fluid">
         <div class="row align-items-center">
-            <div class="col-12 col-lg-6">
+            <div class="col-12 col-lg-6 rfb_HomeFooterCta__content">
                 <h2 class="rfb_Customtitle rfb_HomeFooterCta__title">Talk to Our Team</h2>
                 <p class="rfb_HomeFooterCta__copy">Contact our team today to learn how we can help you make better forex decisions.</p>
                 <a class="btn rfb_Border_Custombtn rfb_HomeFooterCta__button" href="contact.php">Contact us</a>
             </div>
-			<div class="col-12 col-lg-6">
-                    <img class="img-fluid invisible" src="assets/images/service-bank-agency-detail.png">
-                    <img class="right-aligned" src="assets/images/agency-trust2.png">
+			<div class="col-12 col-lg-6 rfb_HomeFooterCta__media">
+                    <img class="img-fluid invisible d-none d-lg-block" src="assets/images/service-bank-agency-detail.png">
+                    <img class="img-fluid w-100 rfb_HomeFooterCta__mobileBanner d-lg-none" src="assets/images/footer-cta-banner-mobile1.svg" alt="Talk to our team">
+                    <img class="right-aligned d-none d-lg-block" src="assets/images/agency-trust2.png" alt="Talk to our team">
             </div>
             
         </div>
@@ -430,9 +434,9 @@
 			<div class="col-12 col-lg-5">
 				<span class="rfb_Highlighter">Careers</span>
 				<h2 class="rfb_Customtitle mb-8 mb-lg-20">Join the Team. <span class="rfb_Bluetext"> Shape the Future.</span></h2>
-				<p class="mb-32 mb-lg-40">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
 
-				<img class="img-fluid d-lg-none w-100 mb-42 mb-lg-40" src="assets/images/about-career.png">
+				<img class="img-fluid d-lg-none w-100 mb-24 mb-lg-40" src="assets/images/about-career.png">
+				<p class="mb-32 mb-lg-40">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
 
 				<a class="btn rfb_Border_Custombtn" href="<?=$url_path?>careers.php"> Explore Open Positions</a>
 

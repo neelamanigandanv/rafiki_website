@@ -5,7 +5,10 @@
 	<div class="container-fluid">
 		<div class="row g-5 align-items-center">
 			<div class="col-12 col-lg-6 order-lg-2">
-				<img class="img-fluid rfb_Aboutbanner_Img w-100" src="assets/images/rafiki_insights_banner.svg">
+				<picture>
+					<source media="(max-width: 767.98px)" srcset="assets/images/rafiki_insights_banner_mobile (2).svg">
+					<img class="img-fluid rfb_Aboutbanner_Img w-100" src="assets/images/rafiki_insights_banner.svg" alt="Rafiki insights">
+				</picture>
 			</div>
 			<div class="col-12 col-lg-6 order-lg-1">
 				<h1>Stay informed with news &amp; articles about forex from Rafiki</h1>
@@ -43,7 +46,7 @@
                 </div>
             </div>
         </div> -->
-        <div class="row justify-content-between">
+        <div class="row justify-content-between rfb_InsightsCardsRow">
             <div class="col-12 col-lg-4">
                 <div class="rfb_Servicecard resources">
                     <img class="w-100" src="assets/images/blog-1.png" alt="Customer being assisted at a currency exchange counter">

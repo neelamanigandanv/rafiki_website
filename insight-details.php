@@ -33,7 +33,6 @@ include 'includes/header.php';
 		<div class="row justify-content-center">
 			<div class="col-12 col-lg-10 col-xl-8">
 				<a class="rfb_InsightBack" href="resources.php"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i><span>Back to Resources</span></a>
-				<span class="rfb_InsightTag">Forex Guide</span>
 				<h1 class="rfb_InsightHeroTitle">Understanding Foreign Exchange Rates: A Simple Guide for Everyday Transactions</h1>
 				<div class="rfb_InsightMeta">
 					<span><i class="fa-regular fa-calendar" aria-hidden="true"></i>December 8, 2026</span>

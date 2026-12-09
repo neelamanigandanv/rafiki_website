@@ -196,9 +196,96 @@
             var e = err(id), f = field(id);
             if (e) { e.textContent = msg; e.classList.toggle('show', !!msg); }
             if (f && f.classList) f.classList.toggle('is-invalid', !!msg);
+            if (id === 'service') {
+              var sb = field('service_btn');
+              if (sb && sb.classList) sb.classList.toggle('is-invalid', !!msg);
+            }
           }
           function clearError(id) { setError(id, ''); }
           function val(id) { var f = field(id); return f ? f.value.trim() : ''; }
+
+          var phoneCode = field('phone_code');
+          var phoneCodeBtn = field('phone_code_btn');
+          var phoneCodeList = field('phone_code_list');
+          var syncFlag = function () {};
+          if (phoneCode && phoneCodeBtn && phoneCodeList) {
+            var setCode = function (val) {
+              phoneCode.value = val;
+              phoneCodeBtn.textContent = val;
+              phoneCodeList.querySelectorAll('li[data-value]').forEach(function (li) {
+                li.classList.toggle('is-selected', li.getAttribute('data-value') === val);
+              });
+            };
+            syncFlag = function () { setCode(phoneCode.value || '+255'); };
+            phoneCodeBtn.addEventListener('click', function (e) {
+              e.preventDefault();
+              var open = phoneCodeList.classList.toggle('show');
+              phoneCodeBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            });
+            phoneCodeList.querySelectorAll('li[data-value]').forEach(function (li) {
+              li.addEventListener('click', function () {
+                setCode(li.getAttribute('data-value'));
+                phoneCodeList.classList.remove('show');
+                phoneCodeBtn.setAttribute('aria-expanded', 'false');
+              });
+            });
+            document.addEventListener('click', function (e) {
+              if (!phoneCodeList.classList.contains('show')) return;
+              if (phoneCodeBtn.contains(e.target) || phoneCodeList.contains(e.target)) return;
+              phoneCodeList.classList.remove('show');
+              phoneCodeBtn.setAttribute('aria-expanded', 'false');
+            });
+            syncFlag();
+          }
+
+          var serviceInput = field('service');
+          var serviceBtn = field('service_btn');
+          var serviceList = field('service_list');
+          var serviceValue = field('service_value');
+          var syncService = function () {};
+          if (serviceInput && serviceBtn && serviceList && serviceValue) {
+            var serviceWrap = serviceBtn.closest('.rfb_ServiceSelectWrap');
+            var setService = function (val, label) {
+              serviceInput.value = val || '';
+              serviceValue.textContent = label || '';
+              if (serviceWrap) serviceWrap.classList.toggle('is-filled', !!val);
+              serviceList.querySelectorAll('li[data-value]').forEach(function (li) {
+                li.classList.toggle('is-selected', li.getAttribute('data-value') === val);
+              });
+              clearError('service');
+            };
+            syncService = function () {
+              var selected = serviceList.querySelector('li.is-selected[data-value]') || serviceList.querySelector('li[data-value="' + (serviceInput.value || '') + '"]');
+              if (selected) setService(selected.getAttribute('data-value'), selected.textContent.trim());
+              else setService('', '');
+              serviceList.classList.remove('show');
+              serviceBtn.setAttribute('aria-expanded', 'false');
+              if (serviceWrap) serviceWrap.classList.remove('is-open');
+              serviceBtn.classList.remove('is-invalid');
+            };
+            serviceBtn.addEventListener('click', function (e) {
+              e.preventDefault();
+              var open = serviceList.classList.toggle('show');
+              serviceBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+              if (serviceWrap) serviceWrap.classList.toggle('is-open', open);
+            });
+            serviceList.querySelectorAll('li[data-value]').forEach(function (li) {
+              li.addEventListener('click', function () {
+                setService(li.getAttribute('data-value'), li.textContent.trim());
+                serviceList.classList.remove('show');
+                serviceBtn.setAttribute('aria-expanded', 'false');
+                if (serviceWrap) serviceWrap.classList.remove('is-open');
+              });
+            });
+            document.addEventListener('click', function (e) {
+              if (!serviceList.classList.contains('show')) return;
+              if (serviceBtn.contains(e.target) || serviceList.contains(e.target)) return;
+              serviceList.classList.remove('show');
+              serviceBtn.setAttribute('aria-expanded', 'false');
+              if (serviceWrap) serviceWrap.classList.remove('is-open');
+            });
+            syncService();
+          }
 
           function validate() {
             var ok = true;
@@ -252,6 +339,11 @@
             if (btn) { btn.disabled = true; btn.textContent = btnText.indexOf('Apply') > -1 ? 'Submit application' : 'Submit'; }
             form.querySelectorAll('.is-invalid').forEach(function (el) { el.classList.remove('is-invalid'); });
             form.querySelectorAll('.error.show').forEach(function (el) { el.classList.remove('show'); el.textContent = ''; });
+            if (typeof syncFlag === 'function') syncFlag();
+            if (typeof syncService === 'function') syncService();
+          });
+          form.addEventListener('reset', function () {
+            setTimeout(function () { if (typeof syncFlag === 'function') syncFlag(); if (typeof syncService === 'function') syncService(); }, 0);
           });
 
           form.querySelectorAll('input, select, textarea').forEach(function (el) {
