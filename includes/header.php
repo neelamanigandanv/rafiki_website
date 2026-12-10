@@ -55,12 +55,12 @@
                           <li> 
                             UI/UX Designing </li>
                           <li> 
-                            <a class="dropdown-item" href="<?=$url_path?>services">User Research & Insights </a> </li>
+                            <a class="dropdown-item" href="<?=$url_path?>services.php">User Research & Insights </a> </li>
                           <li>
-                            <a class="dropdown-item" href="<?=$url_path?>services">Wireframing & Prototyping </a>
+                            <a class="dropdown-item" href="<?=$url_path?>services.php">Wireframing & Prototyping </a>
                           </li>
                           <li> 
-                            <a class="dropdown-item" href="<?=$url_path?>services">Interaction Design </a>
+                            <a class="dropdown-item" href="<?=$url_path?>services.php">Interaction Design </a>
                           </li>
                       </ul>
                   </div>
@@ -69,15 +69,15 @@
                           <li> 
                             Development </li>
                           <li> 
-                            <a class="dropdown-item" href="<?=$url_path?>services">Frontend Development </a> </li>
+                            <a class="dropdown-item" href="<?=$url_path?>services.php">Frontend Development </a> </li>
                           <li>
-                            <a class="dropdown-item" href="<?=$url_path?>services">Backend Integration </a>
+                            <a class="dropdown-item" href="<?=$url_path?>services.php">Backend Integration </a>
                           </li>
                           <li> 
-                            <a class="dropdown-item" href="<?=$url_path?>services">Responsive Design </a>
+                            <a class="dropdown-item" href="<?=$url_path?>services.php">Responsive Design </a>
                           </li>
                           <li> 
-                            <a class="dropdown-item" href="<?=$url_path?>services">Performance Optimization </a>
+                            <a class="dropdown-item" href="<?=$url_path?>services.php">Performance Optimization </a>
                           </li>
                       </ul>
                   </div>
@@ -86,15 +86,15 @@
                           <li> 
                             Marketing </li>
                           <li> 
-                            <a class="dropdown-item" href="<?=$url_path?>services">Social Media Marketing </a> </li>
+                            <a class="dropdown-item" href="<?=$url_path?>services.php">Social Media Marketing </a> </li>
                           <li>
-                            <a class="dropdown-item" href="<?=$url_path?>services">Content Strategy </a>
+                            <a class="dropdown-item" href="<?=$url_path?>services.php">Content Strategy </a>
                           </li>
                           <li> 
-                            <a class="dropdown-item" href="<?=$url_path?>services">SEO & Analytics </a>
+                            <a class="dropdown-item" href="<?=$url_path?>services.php">SEO & Analytics </a>
                           </li>
                           <li> 
-                            <a class="dropdown-item" href="<?=$url_path?>services">Brand Development </a>
+                            <a class="dropdown-item" href="<?=$url_path?>services.php">Brand Development </a>
                           </li>
                       </ul>
                   </div>

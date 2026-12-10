@@ -82,23 +82,23 @@
 		<div class="row g-4 mt-1">
 			<div class="col-12 col-md-6 col-lg-4">
 				<article class="rfb_InsightCard">
-					<a class="rfb_InsightCard__media" href="buying-foreign-currency"><img class="w-100" src="../assets/images/blog-1.png" alt="Currency exchange counter"></a>
+					<a class="rfb_InsightCard__media" href="buying-foreign-currency.php"><img class="w-100" src="../assets/images/blog-1.png" alt="Currency exchange counter"></a>
 					<div class="rfb_InsightCard__body">
 						<span class="rfb_InsightCard__tag">Currency Exchange</span>
-						<h3><a href="buying-foreign-currency">A Simpler Way to Exchange Foreign Currency</a></h3>
+						<h3><a href="buying-foreign-currency.php">A Simpler Way to Exchange Foreign Currency</a></h3>
 						<p>What to expect when exchanging currency at a Rafiki counter.</p>
-						<a class="rfb_InsightCard__link" href="buying-foreign-currency">Read more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+						<a class="rfb_InsightCard__link" href="buying-foreign-currency.php">Read more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
 					</div>
 				</article>
 			</div>
 			<div class="col-12 col-md-6 col-lg-4">
 				<article class="rfb_InsightCard">
-					<a class="rfb_InsightCard__media" href="international-money-transfer"><img class="w-100" src="../assets/images/blog-3.png" alt="Checking money during exchange"></a>
+					<a class="rfb_InsightCard__media" href="international-money-transfer.php"><img class="w-100" src="../assets/images/blog-3.png" alt="Checking money during exchange"></a>
 					<div class="rfb_InsightCard__body">
 						<span class="rfb_InsightCard__tag">Tips</span>
-						<h3><a href="international-money-transfer">Know What to Check Before You Exchange</a></h3>
+						<h3><a href="international-money-transfer.php">Know What to Check Before You Exchange</a></h3>
 						<p>Key things to review during a currency exchange for peace of mind.</p>
-						<a class="rfb_InsightCard__link" href="international-money-transfer">Read more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+						<a class="rfb_InsightCard__link" href="international-money-transfer.php">Read more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
 					</div>
 				</article>
 			</div>

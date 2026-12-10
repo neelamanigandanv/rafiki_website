@@ -82,23 +82,23 @@
 		<div class="row g-4 mt-1">
 			<div class="col-12 col-md-6 col-lg-4">
 				<article class="rfb_InsightCard">
-					<a class="rfb_InsightCard__media" href="buying-foreign-currency"><img class="w-100" src="../assets/images/blog-1.png" alt="Currency exchange counter"></a>
+					<a class="rfb_InsightCard__media" href="buying-foreign-currency.php"><img class="w-100" src="../assets/images/blog-1.png" alt="Currency exchange counter"></a>
 					<div class="rfb_InsightCard__body">
 						<span class="rfb_InsightCard__tag">Currency Exchange</span>
-						<h3><a href="buying-foreign-currency">A Simpler Way to Exchange Foreign Currency</a></h3>
+						<h3><a href="buying-foreign-currency.php">A Simpler Way to Exchange Foreign Currency</a></h3>
 						<p>What to expect when exchanging currency at a Rafiki counter.</p>
-						<a class="rfb_InsightCard__link" href="buying-foreign-currency">Read more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+						<a class="rfb_InsightCard__link" href="buying-foreign-currency.php">Read more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
 					</div>
 				</article>
 			</div>
 			<div class="col-12 col-md-6 col-lg-4">
 				<article class="rfb_InsightCard">
-					<a class="rfb_InsightCard__media" href="selling-foreign-currency"><img class="w-100" src="../assets/images/blog-2.png" alt="Traveler planning currency"></a>
+					<a class="rfb_InsightCard__media" href="selling-foreign-currency.php"><img class="w-100" src="../assets/images/blog-2.png" alt="Traveler planning currency"></a>
 					<div class="rfb_InsightCard__body">
 						<span class="rfb_InsightCard__tag">Travel</span>
-						<h3><a href="selling-foreign-currency">Plan Your Foreign Currency Before You Travel</a></h3>
+						<h3><a href="selling-foreign-currency.php">Plan Your Foreign Currency Before You Travel</a></h3>
 						<p>Check currency availability and requirements before your trip.</p>
-						<a class="rfb_InsightCard__link" href="selling-foreign-currency">Read more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+						<a class="rfb_InsightCard__link" href="selling-foreign-currency.php">Read more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
 					</div>
 				</article>
 			</div>
