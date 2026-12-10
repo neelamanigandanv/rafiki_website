@@ -52,7 +52,7 @@
                     <img class="w-100" src="assets/images/blog-1.png" alt="Customer being assisted at a currency exchange counter">
                         <h3>A Simpler Way to Exchange Foreign Currency</h3>
                         
-                        <a class="btn rfb_Border_Custombtn" href="insights/buying-foreign-currency">Read more</a>
+                        <a class="btn rfb_Border_Custombtn" href="insights/buying-foreign-currency.php">Read more</a>
                 </div>
             </div>
             <div class="col-12 col-lg-4">
@@ -61,7 +61,7 @@
                     
                         <h3>Plan Your Foreign Currency Before You Travel</h3>
                         
-                        <a class="btn rfb_Border_Custombtn" href="insights/selling-foreign-currency">Read more</a>
+                        <a class="btn rfb_Border_Custombtn" href="insights/selling-foreign-currency.php">Read more</a>
                     
                 </div>
             </div>
@@ -71,7 +71,7 @@
                     
                         <h3>Know What to Check Before You Exchange</h3>
                         
-                        <a class="btn rfb_Border_Custombtn" href="insights/international-money-transfer">Read more</a>
+                        <a class="btn rfb_Border_Custombtn" href="insights/international-money-transfer.php">Read more</a>
                     
                 </div>
             </div>

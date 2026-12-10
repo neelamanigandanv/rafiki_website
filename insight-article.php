@@ -210,40 +210,40 @@ include 'includes/header.php';
 		<div class="row g-4 mt-1">
 			<div class="col-12 col-md-6 col-lg-4">
 				<article class="rfb_InsightCard">
-					<a class="rfb_InsightCard__media" href="<?= $url_path ?>insights/buying-foreign-currency">
+					<a class="rfb_InsightCard__media" href="<?= $url_path ?>insights/buying-foreign-currency.php">
 						<img class="w-100" src="<?= $url_path ?>assets/images/service-buy.png" alt="Buying foreign currency">
 					</a>
 					<div class="rfb_InsightCard__body">
 						<span class="rfb_InsightCard__tag">Tips</span>
-						<h3><a href="<?= $url_path ?>insights/buying-foreign-currency">5 Smart Tips Before You Buy Foreign Currency</a></h3>
+						<h3><a href="<?= $url_path ?>insights/buying-foreign-currency.php">5 Smart Tips Before You Buy Foreign Currency</a></h3>
 						<p>Simple steps to help you plan ahead and get the best value when buying USD, EUR, GBP and more.</p>
-						<a class="rfb_InsightCard__link" href="<?= $url_path ?>insights/buying-foreign-currency">Read more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+						<a class="rfb_InsightCard__link" href="<?= $url_path ?>insights/buying-foreign-currency.php">Read more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
 					</div>
 				</article>
 			</div>
 			<div class="col-12 col-md-6 col-lg-4">
 				<article class="rfb_InsightCard">
-					<a class="rfb_InsightCard__media" href="<?= $url_path ?>insights/selling-foreign-currency">
+					<a class="rfb_InsightCard__media" href="<?= $url_path ?>insights/selling-foreign-currency.php">
 						<img class="w-100" src="<?= $url_path ?>assets/images/blog-2.png" alt="Selling foreign currency">
 					</a>
 					<div class="rfb_InsightCard__body">
 						<span class="rfb_InsightCard__tag">Guide</span>
-						<h3><a href="<?= $url_path ?>insights/selling-foreign-currency">How to Sell Foreign Currency Safely and Confidently</a></h3>
+						<h3><a href="<?= $url_path ?>insights/selling-foreign-currency.php">How to Sell Foreign Currency Safely and Confidently</a></h3>
 						<p>What to bring, what to check, and how Rafiki makes selling your foreign currency quick and transparent.</p>
-						<a class="rfb_InsightCard__link" href="<?= $url_path ?>insights/selling-foreign-currency">Read more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+						<a class="rfb_InsightCard__link" href="<?= $url_path ?>insights/selling-foreign-currency.php">Read more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
 					</div>
 				</article>
 			</div>
 			<div class="col-12 col-md-6 col-lg-4">
 				<article class="rfb_InsightCard">
-					<a class="rfb_InsightCard__media" href="<?= $url_path ?>insights/international-money-transfer">
+					<a class="rfb_InsightCard__media" href="<?= $url_path ?>insights/international-money-transfer.php">
 						<img class="w-100" src="<?= $url_path ?>assets/images/blog-3.png" alt="Money transfer services">
 					</a>
 					<div class="rfb_InsightCard__body">
 						<span class="rfb_InsightCard__tag">Money Transfer</span>
-						<h3><a href="<?= $url_path ?>insights/international-money-transfer">What to Know Before Sending Money Abroad</a></h3>
+						<h3><a href="<?= $url_path ?>insights/international-money-transfer.php">What to Know Before Sending Money Abroad</a></h3>
 						<p>A quick guide to safe, fast international transfers with the right documents and trusted support.</p>
-						<a class="rfb_InsightCard__link" href="<?= $url_path ?>insights/international-money-transfer">Read more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+						<a class="rfb_InsightCard__link" href="<?= $url_path ?>insights/international-money-transfer.php">Read more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
 					</div>
 				</article>
 			</div>

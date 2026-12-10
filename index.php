@@ -290,7 +290,7 @@
 					</div>
 					<h3>A Simpler Way to Exchange Foreign Currency</h3>
 					<p>Find out what to expect when exchanging foreign currency at a Rafiki counter, including clear steps and guidance.</p>
-					<a href="insights/buying-foreign-currency" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+					<a href="insights/buying-foreign-currency.php" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
 				</article>
 			</div>
 			<div class="col-12 col-md-6 col-lg-4">
@@ -300,7 +300,7 @@
 					</div>
 					<h3>Plan Your Foreign Currency Before You Travel</h3>
 					<p>Plan ahead by checking currency availability, identification needs and transaction requirements before you travel.</p>
-					<a href="insights/selling-foreign-currency" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+					<a href="insights/selling-foreign-currency.php" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
 				</article>
 			</div>
 			<div class="col-12 col-md-6 col-lg-4">
@@ -310,7 +310,7 @@
 					</div>
 					<h3>Know What to Check Before You Exchange</h3>
 					<p>Learn what to review during a currency exchange and how to keep transaction details for your records.</p>
-					<a href="insights/international-money-transfer" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+					<a href="insights/international-money-transfer.php" class="rfb_NewsCard__link">Learn more <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
 				</article>
 			</div>
 		</div>
